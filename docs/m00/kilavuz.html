@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giriş Kılavuz · Eğitime Başlarken</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/ikon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="ust">
+  <a href="../index.html"><img class="logo logo-dark" src="../assets/logo.png" alt="Novarge"><img class="logo logo-light" src="../assets/logo-beyaz.png" alt="Novarge"></a>
+  <div class="baslik">Giriş · Eğitime Başlarken<small>Çekim kılavuzu · 10 dakika · 2 ders</small></div>
+  <div class="araclar">
+    <a class="btn kirmizi" href="sunum.html" target="sunum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7.75a.75.75 0 0 1 1.142-.638l3.664 2.249a.75.75 0 0 1 0 1.278l-3.664 2.25a.75.75 0 0 1-1.142-.64z" /> <path d="M12 17v4" /> <path d="M8 21h8" /> <rect x="2" y="3" width="20" height="14" rx="2" /></svg>Sunumu aç</a>
+    <button class="btn" data-fs="-1" type="button" title="Yazıyı küçült">A−</button>
+    <button class="btn" data-fs="1" type="button" title="Yazıyı büyüt">A+</button>
+    <button class="btn" id="tema" type="button" title="Açık / koyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></button>
+    <button class="btn" onclick="window.print()" type="button" title="Yazdır"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></button>
+  </div>
+</header>
+<div class="kilavuz-duzen">
+<aside class="yan"><h4>Dersler</h4><ol><li><a href="#d0-1"><b>0.1</b><span>Hoş geldin: bu eğitimde ne yapacağız?</span><i>5 dk</i></a></li><li><a href="#d0-2"><b>0.2</b><span>Eğitim bittiğinde elinde ne olacak?</span><i>5 dk</i></a></li></ol>
+    <h4>Sayfa</h4><ol><li><a href="#hazirlik"><b>✓</b><span>Çekim hazırlığı</span><i></i></a></li></ol></aside>
+<main class="icerik">
+  <h1>Giriş: Eğitime Başlarken</h1>
+  <p class="giris-metni">Eğitimin amacı, kimler için olduğu, modüllerin sırası, kullanılacak araçlar ve eğitim sonunda elde edilecek çalışmalar tanıtılır. Örnek marka &quot;Köpük Atölyesi&quot; ilk kez burada gösterilir.<br><b>Araçlar:</b> Sunum ekranı, örnek çalışmalar klasörü · <b>Süre:</b> 10 dakika</p>
+  <div class="lejant"><span style="background:var(--b-soyle);color:var(--c-soyle);border:1px solid var(--line)">SÖYLE: aynen oku</span><span style="background:var(--b-yap);color:var(--c-yap)">YAP: ekranda uygula</span><span style="background:var(--b-goster);color:var(--c-goster)">GÖSTER: sunumda bu slaytı aç</span><span style="background:var(--b-sonuc);color:var(--c-sonuc)">BEKLENEN SONUÇ</span><span style="background:var(--b-dikkat);color:var(--c-dikkat)">DİKKAT</span></div>
+  <div class="modul-hazirlik" id="hazirlik"><h3>Çekimden önce hazırla</h3><ul class="kontrol-listesi"><li><label><input type="checkbox" data-k="h0"><span>Kamera ve mikrofonu test et; sessiz bir ortamda çek.</span></label></li><li><label><input type="checkbox" data-k="h1"><span>Bilgisayarda bildirimleri kapat (Windows: Odaklanma yardımı, Mac: Odak / Rahatsız Etme).</span></label></li><li><label><input type="checkbox" data-k="h2"><span>Sunumu kaydedilen ekranda aç ve <b>F</b> tuşuyla tam ekran yap.</span></label></li><li><label><input type="checkbox" data-k="h3"><span><b>0.2 dersini en son çek.</b> Göstereceğin örnekleri eğitim boyunca üreteceksin.</span></label></li><li><label><input type="checkbox" data-k="h4"><span>0.2 için örnek dosyaları <b>docs/assets/ornek/</b> klasörüne şu adlarla koy: 01-logo.jpg, 02-maskot.jpg, 03-gonderi.jpg, 04-animasyon.jpg, 05-video.jpg, 06-site.jpg. Video ve animasyon için videodan bir kare (ekran görüntüsü) koy; videoların kendisini ayrıca oynatacaksın.</span></label></li><li><label><input type="checkbox" data-k="h5"><span>0.2 için oynatılacak iki video dosyasını masaüstünde hazır tut: konuşan maskot videosu (Modül 7) ve 15–20 saniyelik ürün videosu (Modül 8). Sitenin adresini de tarayıcıda bir sekmede açık tut (Modül 11).</span></label></li></ul>
+    <p style="margin:10px 0 0"><button class="btn" id="listeyi-sifirla" type="button">İşaretleri temizle</button></p></div>
+<section class="ders" id="d0-1">
+  <div class="ders-bas"><span class="ders-no">0.1</span><div><h2>Hoş geldin: bu eğitimde ne yapacağız?</h2>
+  <div class="ders-meta">5 dakika · Araçlar: Sunum</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#1" target="sunum">Slayt 1 · Tek Kişilik Stüdyo</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Merhaba, Tek Kişilik Stüdyo eğitimine hoş geldin.</p><p>Bu eğitimde yapay zekâ ile tasarım yapmayı, görselleri hareketlendirmeyi, video üretmeyi ve sosyal medya için içerik tasarlamayı öğreneceksin.</p><p>Baştan söyleyeyim: Tasarım programı bilmene, montaj yapmana ya da kod yazmana gerek yok. Bilgisayar ya da telefon kullanabiliyorsan yeterli. Her şeyi yapay zekâ araçlarına Türkçe yazarak yaptıracağız.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#2" target="sunum">Slayt 2 · Kaydırmayı durduran içerikler üretmek</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bu eğitimin asıl hedefi şu: Sosyal medyada insanların kaydırmayı bırakıp durduğu, sonuna kadar izlediği, beğenip arkadaşına gönderdiği içerikler üretmek.</p><p>Yani sadece güzel görünen değil, etkileşim alan görseller, animasyonlar ve videolar.</p><p>Ekrandaki üç kelimeyi aklında tut: Durdur, izlet, paylaştır. Eğitim boyunca ürettiğimiz her içeriği bu üç kelimeyle ölçeceğiz.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#3" target="sunum">Slayt 3 · Tek başına küçük bir ajans gibi çalışmak isteyenler</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bu eğitim kimler için? İnternetten ürün satanlar, küçük bir işletmesi olanlar, markasının sosyal medyasını kendisi yönetenler ve içerik üreticiliğine başlamak isteyenler için.</p><p>Tek başına küçük bir ajans gibi çalışabilmen için hazırlandı. Eğitimin adı da buradan geliyor: Tek Kişilik Stüdyo.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#4" target="sunum">Slayt 4 · Giriş ve 12 modül</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Eğitim, bu giriş bölümünden sonra on iki modülden oluşuyor.</p><p>Önce yapay zekânın nasıl çalıştığını anlayacağız. Sonra araçlarımızı tanıyıp hesaplarımızı açacağız ve yapay zekâyla doğru konuşmayı öğreneceğiz.</p><p>Ardından markamızı kuracağız: logo, renkler ve bir maskot karakteri.</p><p>Sonra asıl üretim başlıyor. Ekranda koyu renkle gördüğün dört modül eğitimin kalbi: görseller, sosyal medya tasarımları, animasyonlar ve videolar.</p><p>Daha sonra bunları e-ticarete uyarlayacağız, işin bir kısmını otomatiğe bağlayacağız ve bir web sitesi kurup yayınlayacağız. En sonda da güvenlik, kişisel veriler, telif ve reklam kurallarını konuşacağız.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#5" target="sunum">Slayt 5 · Her iş için, o işi en iyi yapan araç</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Kullanacağımız araçları bu eğitim için tek tek araştırarak seçtim. Her iş için, o işi en iyi yapan ve ücretsiz denenebilen aracı aldım.</p><p>Yazı ve fikir için ChatGPT ve Claude. Görsel için ChatGPT, Gemini ve Canva. Ürün fotoğrafları için Photoroom.</p><p>Video için Google Flow ve Kling. Türkçe seslendirme için ElevenLabs; müzik için Suno ve Instagram'ın kendi ses koleksiyonu. Maskotu konuşturmak için Hedra, insan görünümlü sunucu videoları için HeyGen.</p><p>Web sitesi için Lovable ve ikas; paylaşımları planlamak için de Meta Business Suite ve Buffer.</p><p>Bu liste gözünü korkutmasın. Her aracı ayrı bir derste, sıfırdan göstereceğim. Neredeyse hepsine ücretsiz başlayabilirsin; hangisinin ne zaman ücretli olduğunu da ayrıca konuşacağız.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#6" target="sunum">Slayt 6 · İzleyerek değil, yaparak öğreneceksin</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Peki nasıl çalışacağız? Her derste önce ne yapacağımızı kısaca anlatacağım, sonra ekranımda adım adım yapacağım.</p><p>Sen de videoyu durdur ve aynı adımları kendi hesabında uygula. Bu eğitimde izleyerek değil, yaparak öğreneceksin.</p><p>Yapay zekâya yazdığım talimatları, eğitimle birlikte verilen dosyada bulacaksın. Kopyalayıp kendi ürününe göre değiştirerek kullanabilirsin.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#7" target="sunum">Slayt 7 · Düğmeler değişir, mantık aynı kalır.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bir de önemli bir uyarı: Yapay zekâ araçları çok hızlı değişiyor. Bir düğmenin yeri ya da adı, benim bu videoyu çektiğim günden farklı olabilir.</p><p>Böyle bir durumda telaşlanma. Düğmeler değişir ama mantık aynı kalır. Ben sana bu eğitimde mantığı öğreteceğim. Mantığı bilen, düğmeyi her yerde bulur.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>&quot;Talimatları eğitimle birlikte verilen dosyada bulacaksın&quot; cümlesi, eğitim platformuna kopyala-kullan istek dosyası eklenecek varsayımıyla yazıldı. Dosya eklenmeyecekse bu cümleyi atla.</p></div>
+</section>
+<section class="ders" id="d0-2">
+  <div class="ders-bas"><span class="ders-no">0.2</span><div><h2>Eğitim bittiğinde elinde ne olacak?</h2>
+  <div class="ders-meta">5 dakika · Araçlar: Sunum, örnek dosyalar</div></div></div>
+  <div class="blok hazirlik"><div class="etiket">DERS ÖNCESİ HAZIRLIK</div><ul><li>Bu dersi bütün modüller çekildikten sonra çek.</li><li>Örnek görseller docs/assets/ornek/ klasöründe olmalı; yoksa galeri slaytında boş çerçeve görünür.</li><li>Konuşan maskot videosu ve ürün videosu masaüstünde, site adresi tarayıcıda açık olsun.</li></ul></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#8" target="sunum">Slayt 8 · Köpük Atölyesi</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Eğitim boyunca her şeyi tek bir örnek marka üzerinde yapacağız. Böylece her ders, bir öncekinin üstüne kurulacak.</p><p>Örnek markamızın adı Köpük Atölyesi. El yapımı, doğal sabunlar satan küçük bir işletme. Instagram'da, bir pazaryeri mağazasında ve kendi sitesinde satış yapıyor.</p><p>Bu marka hayali; ben örnek olarak seçtim. Sen her adımı kendi markan ya da kendi ürünün için yapabilirsin. Hatta bunu özellikle öneriyorum: Eğitim bittiğinde elinde kendi markanın içerikleri olsun.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#9" target="sunum">Slayt 9 · Elinde neler olacak?</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Peki eğitim bittiğinde elinde neler olacak? Bir bakalım.</p><p>Markanın logosu, renkleri ve yazı tipleri. Markanı temsil eden sevimli bir maskot karakteri; bizimkinin adı Baloncuk.</p><p>Telefonla çekilmiş fotoğraflardan stüdyo görünümünde ürün görselleri. Paylaşıma hazır, bir haftalık gönderi seti.</p><p>Hareketli bir indirim afişi ve logo animasyonu. Türkçe konuşan maskot videosu.</p><p>Seslendirmeli, müzikli, kısa dikey videolar. Yayında olan bir web sitesi. Ve her hafta senin yerine çalışan bir otomasyon.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#10" target="sunum">Slayt 10 · Bu eğitimde ürettiklerimiz</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Şimdi bunların birkaçını sana göstereyim.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Sunum ve masaüstündeki video dosyaları</span></div>
+        <ol><li>Galeri slaytında sırayla logoyu, maskotu ve gönderiyi işaret et (her biri için aşağıdaki cümleyi söyle).</li><li>Masaüstündeki konuşan maskot videosunu tam ekran oynat.</li><li>Ürün videosunu tam ekran oynat.</li><li>Tarayıcıda sitenin sekmesine geç, sayfayı yavaşça aşağı kaydır.</li><li>Sunuma geri dön.</li></ol>
+        
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bu, Köpük Atölyesi'nin logosu. Yapay zekâ ile birkaç dakikada tasarladık.</p><p>Bu da maskotumuz Baloncuk. Onu önce çizdireceğiz, sonra hareket ettireceğiz, sonra da Türkçe konuşturacağız.</p><p>Bu gönderiyi tasarım programında tek tek uğraşmadan, yapay zekâya tarif ederek hazırladık.</p><p>Şimdi konuşan maskot videosunu izleyelim.</p><p>Bir de ürün videosuna bakalım.</p><p>Bu videolar için kamera, stüdyo ya da montaj programı kullanmadık. Görüntüyü, sesi ve müziği yapay zekâ üretti; parçaları da yine yapay zekâ birleştirdi.</p><p>Ve bu da sitemiz. Bunu da kod yazmadan, Türkçe tarif ederek kurduk ve yayına aldık.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>Bu cümleler eğitimdeki yöntemle üretildiği varsayımıyla yazıldı. Bir örneği farklı bir yolla ürettiysen ilgili cümleyi ona göre değiştir.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#11" target="sunum">Slayt 11 · Etkileşim testi</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Son olarak, eğitim boyunca her içerikte soracağımız üç soruyu tekrar edelim.</p><p>Bir: İlk saniyede durdurur mu? İki: Sonuna kadar izletir ya da okutur mu? Üç: Beğendirir, kaydettirir, arkadaşına gönderttirir mi?</p><p>Bu soruların cevabı &quot;evet&quot; değilse içeriği yeniden düzenleyeceğiz. Bunu nasıl yapacağını da adım adım öğreneceksin.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#12" target="sunum">Slayt 12 · Hazırsan başlayalım.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Hazırsan başlayalım.</p><p>İlk modülde, kullanacağımız bütün bu araçların arkasındaki sistemi, yani yapay zekânın nasıl çalıştığını en basit hâliyle anlayacağız. Görüşmek üzere.</p></div>
+</section>
+
+<div class="dugmeler" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:40px">
+    
+    <a class="btn" href="../index.html">Tüm modüller</a>
+    <a class="btn kirmizi" href="../m01/kilavuz.html">Modül 1 →</a></div>
+</main>
+</div>
+<script src="../assets/kilavuz.js"></script>
+</body>
+</html>
