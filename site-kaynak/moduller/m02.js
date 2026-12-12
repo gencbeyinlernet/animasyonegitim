@@ -61,7 +61,7 @@ module.exports = {
     { id: 'tablo-ucretsiz', tur: 'tablo', ust: 'Ücretsiz paketlerde dikkat', baslik: 'Hangi araçta neye dikkat?', sik: true, basliklar: ['Araç', 'Ücretsiz pakette dikkat edilecek'], satirlar: [
       ['ChatGPT', 'Görsel üretme hakkı sınırlı'],
       ['Gemini', 'Günlük sınır; görsellere yapay zekâ işareti eklenir'],
-      ['Canva', 'Yapay zekâ kullanımı sınırlı; arka plan silme ve marka kiti Pro'],
+      ['Canva', 'Yapay zekâ kullanımı sınırlı; arka plan silme Pro; marka kitinde 3 renk'],
       ['Google Flow', 'Günde 50 kredi; yoğun saatlerde üretim kısıtlanabilir'],
       ['Kling, Photoroom', 'Filigran; ticari kullanım yok'],
       ['ElevenLabs, Suno', 'Ticari kullanım yok; ElevenLabs kaynak gösterilmesini ister'],
@@ -348,6 +348,6 @@ module.exports = {
     `ChatGPT'de Canva: menü adı "Uygulamalar" (Apps) ya da "Eklentiler" olabilir; çekim günü kontrol et.`,
     `Türkiye fiyatları (Aralık 2026): [[ChatGPT Türkiye fiyatları|https://teknobird.com/chatgpt-aboneliklerinin-turkiyedeki-guncel-fiyatlari/]], [[Canva Pro Türkiye|https://www.yapayzeka.ai/arac/canva/]], [[Google Flow ve Google AI Plus|https://www.yapayzeka.ai/arac/flow-by-google/]].`,
     `Google Flow 18 yaş sınırı ve Türkiye erişimi: [[yademreklam.com|https://yademreklam.com/google-flow-turkiye-erisim/]].`,
-    `Canva marka kitinin Pro pakette olduğu: [[Canva Pro özellikleri|https://aktivasyon.com/tr/blog/canva-pro-fiyati-ve-ozellikleri]]; ücretsiz pakette olup olmadığını çekim günü kontrol et.`,
+    `Canva ücretsiz marka kiti: 1 kit, en fazla 3 renk (Ocak 2026): [[Canva fiyatlandırma|https://www.canva.com/pricing/]], [[PricingSaaS değişiklik kaydı|https://pricingsaas.com/companies/canva/diffs/2026W04]]. Arka plan sökücü Pro özelliği.`,
   ],
 };

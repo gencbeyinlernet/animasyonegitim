@@ -45,7 +45,9 @@ function ikon(ad, cls) {
   if (!IK[ad]) throw new Error('Ikon yok: ' + ad);
   return `<svg${cls ? ` class="${cls}"` : ''} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IK[ad]}</svg>`;
 }
-const ikonKutu = (ad, renk) => ad ? `<span class="ikon-kutu${renk ? ' ' + renk : ''}">${ikon(ad)}</span>` : '';
+const ikonKutu = (ad, renk) => ad ? (renk && renk[0] === '#'
+  ? `<span class="ikon-kutu" style="background:${renk};color:#fff">${ikon(ad)}</span>`
+  : `<span class="ikon-kutu${renk ? ' ' + renk : ''}">${ikon(ad)}</span>`) : '';
 const liste = (a) => (Array.isArray(a) ? a : [a]);
 const ust = (s) => s.ust ? `<div class="s-ust">${md(s.ust)}</div>` : '';
 const bas = (s) => s.baslik ? `<h2>${md(s.baslik)}</h2>` : '';
