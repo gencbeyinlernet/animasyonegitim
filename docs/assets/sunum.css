@@ -197,8 +197,8 @@ body.karanlik .karartma { display: block; }
 .harita div.vurgu { background: #1D1D1B; color: #fff; }
 
 /* Etiket bulutu */
-.etiketler-s { display: flex; flex-wrap: wrap; gap: 14px; }
-.etiketler-s span { font-size: 28px; font-weight: 700; padding: 10px 20px; border-radius: 99px; background: #F0EEE9; }
+.etiketler-s { display: flex; flex-wrap: wrap; gap: 18px; }
+.etiketler-s span { font-size: 33px; font-weight: 700; padding: 14px 28px; border-radius: 99px; background: #F0EEE9; }
 .etiketler-s span.k { background: #FFECEC; color: #C81E1E; }
 
 /* İki sütun serbest düzen */

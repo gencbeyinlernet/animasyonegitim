@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modül 3 Kılavuz · Yapay Zekâyla Konuşmayı Öğrenmek</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/ikon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="ust">
+  <a href="../index.html"><img class="logo logo-dark" src="../assets/logo.png" alt="Novarge"><img class="logo logo-light" src="../assets/logo-beyaz.png" alt="Novarge"></a>
+  <div class="baslik">Modül 3 · Yapay Zekâyla Konuşmayı Öğrenmek<small>Çekim kılavuzu · 45 dakika · 6 ders</small></div>
+  <div class="araclar">
+    <a class="btn kirmizi" href="sunum.html" target="sunum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7.75a.75.75 0 0 1 1.142-.638l3.664 2.249a.75.75 0 0 1 0 1.278l-3.664 2.25a.75.75 0 0 1-1.142-.64z" /> <path d="M12 17v4" /> <path d="M8 21h8" /> <rect x="2" y="3" width="20" height="14" rx="2" /></svg>Sunumu aç</a>
+    <button class="btn" data-fs="-1" type="button" title="Yazıyı küçült">A−</button>
+    <button class="btn" data-fs="1" type="button" title="Yazıyı büyüt">A+</button>
+    <button class="btn" id="tema" type="button" title="Açık / koyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></button>
+    <button class="btn" onclick="window.print()" type="button" title="Yazdır"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></button>
+  </div>
+</header>
+<div class="kilavuz-duzen">
+<aside class="yan"><h4>Dersler</h4><ol><li><a href="#d3-1"><b>3.1</b><span>İyi bir istek nasıl yazılır?</span><i>8 dk</i></a></li><li><a href="#d3-2"><b>3.2</b><span>Gönderi yazısı, başlık ve hashtag istemek</span><i>7 dk</i></a></li><li><a href="#d3-3"><b>3.3</b><span>Görsel isteği yazmak</span><i>9 dk</i></a></li><li><a href="#d3-4"><b>3.4</b><span>Video isteği yazmak</span><i>8 dk</i></a></li><li><a href="#d3-5"><b>3.5</b><span>İsteği yapay zekâya yazdırmak</span><i>7 dk</i></a></li><li><a href="#d3-6"><b>3.6</b><span>Sonucu düzeltmek ve hazır şablonlar</span><i>6 dk</i></a></li></ol>
+    <h4>Sayfa</h4><ol><li><a href="#hazirlik"><b>✓</b><span>Çekim hazırlığı</span><i></i></a></li><li><a href="#kaynaklar"><b>§</b><span>Kaynaklar ve notlar</span><i></i></a></li></ol></aside>
+<main class="icerik">
+  <h1>Modül 3: Yapay Zekâyla Konuşmayı Öğrenmek</h1>
+  <p class="giris-metni">Yapay zekâdan iyi sonuç almanın yolu doğru istek yazmak. Bu modülde yazı, görsel ve video için herkesin uygulayabileceği basit bir istek yazma yöntemi, isteği yapay zekâya yazdırma ve sonucu düzeltme öğretilir.<br><b>Araçlar:</b> ChatGPT, Claude · <b>Süre:</b> 45 dakika · <span class="kontrol">KONTROL ET</span> 2 yer çekim günü güncel ekranda kontrol edilmeli</p>
+  <div class="lejant"><span style="background:var(--b-soyle);color:var(--c-soyle);border:1px solid var(--line)">SÖYLE: aynen oku</span><span style="background:var(--b-yap);color:var(--c-yap)">YAP: ekranda uygula</span><span style="background:var(--b-goster);color:var(--c-goster)">GÖSTER: sunumda bu slaytı aç</span><span style="background:var(--b-sonuc);color:var(--c-sonuc)">BEKLENEN SONUÇ</span><span style="background:var(--b-dikkat);color:var(--c-dikkat)">DİKKAT</span></div>
+  <div class="modul-hazirlik" id="hazirlik"><h3>Çekimden önce hazırla</h3><ul class="kontrol-listesi"><li><label><input type="checkbox" data-k="h0"><span>ChatGPT ve Claude'u ayrı sekmelerde aç; her derse <b>yeni sohbetle</b> başla.</span></label></li><li><label><input type="checkbox" data-k="h1"><span>3.1'deki &quot;kötü istek&quot; denemesini ChatGPT'de <b>Geçici sohbet</b> ile yap (sağ üstteki simge <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span>). ChatGPT'nin hafızası önceki Köpük Atölyesi sohbetlerini hatırlarsa kötü istek bile iyi sonuç verir ve gösterim bozulur.</span></label></li><li><label><input type="checkbox" data-k="h2"><span>3.3'te iki görsel, 3.6'da bir görsel üreteceksin. Her biri bir dakika kadar sürebilir; beklerken söyleyeceğin cümleler kılavuzda var.</span></label></li><li><label><input type="checkbox" data-k="h3"><span>3.4 için çekimden önce <b>Google Flow</b>'da kılavuzdaki video isteğiyle bir klip üret ve masaüstüne <b>ornek-video-istegi.mp4</b> adıyla kaydet. Videoda sadece oynatacaksın; Flow'u Modül 8'de anlatacaksın.</span></label></li><li><label><input type="checkbox" data-k="h4"><span>3.6'da gösterilen şablonları (bu sayfadaki bütün isteklerin metni) katılımcılara ders kaynağı olarak ekle.</span></label></li></ul>
+    <p style="margin:10px 0 0"><button class="btn" id="listeyi-sifirla" type="button">İşaretleri temizle</button></p></div>
+<section class="ders" id="d3-1">
+  <div class="ders-bas"><span class="ders-no">3.1</span><div><h2>İyi bir istek nasıl yazılır?</h2>
+  <div class="ders-meta">8 dakika · Araçlar: ChatGPT · Ajan eğitimiyle ortak: Benzer</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#1" target="sunum">Slayt 1 · Yapay Zekâyla Konuşmayı Öğrenmek</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Üçüncü modüle hoş geldin. Araçlarımız hazır. Şimdi onlarla nasıl konuşacağımızı öğreneceğiz.</p><p>Yapay zekâya yazdığımız her mesaja &quot;istek&quot; diyoruz. İngilizcede buna &quot;prompt&quot; deniyor; bu kelimeyi çok duyacaksın. Bu eğitimde ben &quot;istek&quot; diyeceğim.</p><p>Bu modül, eğitimin en önemli modüllerinden biri. Çünkü yazı, görsel ya da video, ne üretirsen üret, sonucun kalitesi isteğinin kalitesine bağlı.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#2" target="sunum">Slayt 2 · İyi bir istek nasıl yazılır?</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#3" target="sunum">Slayt 3 · Yapay zekâ aklını okuyamaz.
+Söylemediğin her şeyi tahmin eder.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Önce şunu bilmen gerekiyor: Yapay zekâ aklını okuyamaz.</p><p>Sen ona &quot;bir gönderi yaz&quot; dediğinde, aklındaki ürünü, müşterini, markanın üslubunu bilmez. Söylemediğin her şeyi tahmin eder. Tahmin ettiği şey de genellikle en sıradan cevaptır.</p><p>İsteğin ne kadar açıksa, sonuç o kadar sana özel olur.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#4" target="sunum">Slayt 4 · Kötü istek, iyi istek</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bir örnekle görelim. Solda kötü bir istek var: &quot;Sabun için gönderi yaz.&quot;</p><p>Hangi sabun? Kim okuyacak? Nasıl bir dille? Ne kadar uzun? Hiçbiri belli değil.</p><p>Sağdaki istek ise bütün bu soruların cevabını veriyor. Şimdi ikisini de deneyelim.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: ChatGPT (chatgpt.com), Geçici sohbet</span></div>
+        <ol><li>ChatGPT'de <b>Yeni sohbet</b> aç ve sağ üstten <b>Geçici sohbet</b>'i aç. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li>Kötü isteği yapıştır, <b>Enter</b>.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Sabun için gönderi yaz.</pre></div>
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Cevaba bak. Fena değil ama hiçbir markaya ait değil. Bu metni dünyadaki herhangi bir sabun markası kullanabilir.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#5" target="sunum">Slayt 5 · İstek yazmadan önce 5 soru</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İyi bir istek yazmak için sana çok basit bir yöntem vereceğim: İstek yazmadan önce kendine beş soru sor.</p><p>Bir: Ne istiyorum? Gönderi metni mi, görsel mi, video mu?</p><p>İki: Kimin için? Müşterin kim; kaç yaşında, neyi seviyor?</p><p>Üç: Nasıl bir dille? Samimi mi, resmî mi, esprili mi?</p><p>Dört: Hangi ölçüde? Kaç cümle, kaç saniye, hangi boyut?</p><p>Beş: Örneğim var mı? Beğendiğin bir cümleyi ya da görseli örnek olarak verirsen, yapay zekâ ne istediğini çok daha iyi anlar.</p><p>Bir de bonus: İsteğe bir rolle başla. &quot;Sen markamın sosyal medya sorumlususun&quot; gibi. Böylece yapay zekâ o işi bilen biri gibi cevap verir.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#6" target="sunum">Slayt 6 · Sen el yapımı doğal sabunlar satan Köpük Atölyesi markasının sosyal medya sorumlususun. Yeni çıkan lavanta sabunumuz için bir Instagram gönderi metni yaz.
+Hedef kitle: 25-40 yaş arası, doğal ürünleri seven ve cildine özen gösteren kişiler.
+Dil: Samimi ve sıcak; okura &quot;sen&quot; diye hitap et.
+Uzunluk: En fazla 4 cümle. İlk cümle merak uyandırsın ve kaydırmayı durdursun. Sonuna 5 hashtag ekle.
+Örnek üslup: &quot;Banyon küçük bir spa'ya dönüşsün mü?&quot;</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İşte beş soruya cevap veren isteğimiz. Rolü var, ürünü var, hedef kitlesi var, dili, uzunluğu ve örneği var. Aynı geçici sohbette deneyelim.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: ChatGPT, aynı Geçici sohbet</span></div>
+        <ol><li>İyi isteği yapıştır, <b>Enter</b>.</li><li>İki cevabı göstermek için sayfayı yukarı kaydır, sonra tekrar aşağı in.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Sen el yapımı doğal sabunlar satan Köpük Atölyesi markasının sosyal medya sorumlususun. Yeni çıkan lavanta sabunumuz için bir Instagram gönderi metni yaz.
+Hedef kitle: 25-40 yaş arası, doğal ürünleri seven ve cildine özen gösteren kişiler.
+Dil: Samimi ve sıcak; okura &quot;sen&quot; diye hitap et.
+Uzunluk: En fazla 4 cümle. İlk cümle merak uyandırsın ve kaydırmayı durdursun. Sonuna 5 hashtag ekle.
+Örnek üslup: &quot;Banyon küçük bir spa'ya dönüşsün mü?&quot;</pre></div>
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Farkı görüyor musun? Bu metin artık bizim markamıza ait. Lavanta sabunundan bahsediyor, müşterimize &quot;sen&quot; diye sesleniyor ve ilk cümlesi merak uyandırıyor.</p><p>İsteği yazmak bir dakikamı aldı ama sonucu düzeltmek için harcayacağım on dakikayı kurtardı.</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Aynı sohbette iki gönderi metni: sıradan bir metin ve Köpük Atölyesi'ne özel bir metin.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#7" target="sunum">Slayt 7 · Yapay zekâya bir yeni çalışan gibi davran:
+Ne istediğini açıkça anlat.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Kısaca: Yapay zekâya yeni işe başlamış bir çalışan gibi davran. Ona ne istediğini açıkça anlatırsan, işini iyi yapar.</p></div>
+</section>
+<section class="ders" id="d3-2">
+  <div class="ders-bas"><span class="ders-no">3.2</span><div><h2>Gönderi yazısı, başlık ve hashtag istemek</h2>
+  <div class="ders-meta">7 dakika · Araçlar: ChatGPT, Claude</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#8" target="sunum">Slayt 8 · Gönderi yazısı, başlık ve hashtag istemek</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#9" target="sunum">Slayt 9 · Dört parça</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Şimdi beş soru kuralını sosyal medya gönderisine uygulayalım. Etkileşim alan bir gönderi metninin dört parçası var.</p><p>İlk cümle: Kaydırmayı durduran cümle. Gövde: Kısa ve tek bir fikir. Sonra gerçek bir soru. En sonda da hashtag'ler.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#10" target="sunum">Slayt 10 · Akışta sadece ilk satırlar görünür</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İlk cümle neden bu kadar önemli? Çünkü Instagram akışında metnin sadece ilk bir iki satırı görünür. Gerisi &quot;devamı&quot; bağlantısının arkasında kalır. İlk cümle merak uyandırmazsa kimse devamını açmaz.</p><p>Hashtag'lerde de bir değişiklik oldu: Instagram, Aralık 2025'ten beri bir gönderide en fazla beş hashtag kullanılmasına izin veriyor. Konuya gerçekten uygun üç beş hashtag yeterli.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>Hashtag sınırı Aralık 2025'te duyuruldu ve kademeli uygulandı. Çekim günü bir gönderiye altı hashtag yazmayı deneyerek kontrol et. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#11" target="sunum">Slayt 11 · Dilenmek değil, sormak</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Etkileşim istemenin de doğru ve yanlış yolu var.</p><p>&quot;Beğen, arkadaşını etiketle, paylaş&quot; diye dilenen gönderilere Instagram etkileşim tuzağı diyor. Bu gönderiler takipçilerine yine görünür; ama Instagram onları seni henüz takip etmeyen kişilere önermiyor. Yani büyümeni yavaşlatıyor.</p><p>Doğru yol, cevabı gerçekten merak edilen bir soru sormak. &quot;Sen hangi kokuyu seçerdin: lavanta mı, defne mi?&quot; Bu soru yorum getirir; yorumlar da gönderini daha çok kişiye taşır.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#12" target="sunum">Slayt 12 · Sen Köpük Atölyesi markasının sosyal medya sorumlususun. Lavanta sabunumuz için Instagram gönderi metni yaz.
+Hedef kitle: Doğal ürün seven, cildine özen gösteren kişiler.
+Dil: Samimi; &quot;sen&quot; diye hitap et.
+3 farklı seçenek ver. Her seçeneğin ilk cümlesi farklı bir yolla dikkat çeksin: biri soru, biri şaşırtıcı bir bilgi, biri kısa bir hikâye.
+Her seçenek en fazla 4 cümle olsun. Sonunda okura cevabı merak edilen gerçek bir soru sor. En sona 5 hashtag ekle.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bu bilgileri bir isteğe dönüştürdüm. Dikkat et: Üç farklı seçenek istiyorum ve her birinin ilk cümlesi farklı bir yolla dikkat çeksin istiyorum. Biri soruyla, biri şaşırtıcı bir bilgiyle, biri kısa bir hikâyeyle.</p><p>Aynı isteği hem ChatGPT'ye hem Claude'a vereceğim.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: ChatGPT ve Claude sekmeleri</span></div>
+        <ol><li>ChatGPT'de <b>Yeni sohbet</b> aç, şablonu yapıştır, <b>Enter</b>.</li><li>Claude sekmesine geç, <b>Yeni sohbet</b> aç, aynı şablonu yapıştır, <b>Enter</b>.</li><li>İki sonucu sırayla göster; her seçenekte ilk cümlenin üzerinden fareyle geç.</li><li>ChatGPT'ye dön ve düzeltme isteğini yaz, <b>Enter</b>.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Şablon</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Sen Köpük Atölyesi markasının sosyal medya sorumlususun. Lavanta sabunumuz için Instagram gönderi metni yaz.
+Hedef kitle: Doğal ürün seven, cildine özen gösteren kişiler.
+Dil: Samimi; &quot;sen&quot; diye hitap et.
+3 farklı seçenek ver. Her seçeneğin ilk cümlesi farklı bir yolla dikkat çeksin: biri soru, biri şaşırtıcı bir bilgi, biri kısa bir hikâye.
+Her seçenek en fazla 4 cümle olsun. Sonunda okura cevabı merak edilen gerçek bir soru sor. En sona 5 hashtag ekle.</pre></div><div class="istek"><div class="istek-bas"><span>Düzeltme (ChatGPT'de, aynı sohbette)</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>2. seçeneği beğendim. İlk cümlesini aynen koru, metni 2 cümleye indir.</pre></div>
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Şimdi elimde altı seçenek var. ChatGPT'nin ikinci seçeneğindeki ilk cümleyi beğendim; Claude'un sorusunu da beğendim. İkisini birleştirebilirim.</p><p>Son olarak ChatGPT'den ikinci seçeneği kısaltmasını istiyorum. Bak, istediğim cümleyi korudu ve metni kısalttı.</p><p>Bir şeyi unutma: Son okumayı her zaman sen yapacaksın. Yapay zekâ markanı senin kadar tanımıyor. Metin senin ağzından çıkmış gibi durmuyorsa, değiştir.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#13" target="sunum">Slayt 13 · Aynı isteği ikisine de ver</a></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>ChatGPT ve Claude'da üçer gönderi seçeneği; ChatGPT'de kısaltılmış ikinci seçenek.</p></div>
+</section>
+<section class="ders" id="d3-3">
+  <div class="ders-bas"><span class="ders-no">3.3</span><div><h2>Görsel isteği yazmak</h2>
+  <div class="ders-meta">9 dakika · Araçlar: ChatGPT</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#14" target="sunum">Slayt 14 · Görsel isteği yazmak</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Görsel isteği yazmak, bir fotoğrafçıya ne çekeceğini anlatmaya benzer. Ne kadar ayrıntı verirsen, aklındaki görüntüye o kadar yaklaşırsın.</p><p>Önce ayrıntı vermeden ne olduğunu görelim.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: ChatGPT</span></div>
+        <ol><li>ChatGPT'de <b>Yeni sohbet</b> aç.</li><li>Kısa isteği yapıştır, <b>Enter</b>. Görsel gelene kadar aşağıdaki slayta geç ve anlatmaya devam et.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Lavanta sabunu görseli oluştur.</pre></div>
+        </div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#15" target="sunum">Slayt 15 · Altı parça</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Görsel beklerken iyi bir görsel isteğinin altı parçasına bakalım.</p><p>Bir: Konu. Ne görünüyor? Rengi, şekli, malzemesi ne?</p><p>İki: Arka plan. Nerede duruyor, yanında neler var?</p><p>Üç: Stil. Gerçek bir fotoğraf mı, çizim mi, üç boyutlu bir çizgi film mi?</p><p>Dört: Işık. Sabah ışığı mı, stüdyo ışığı mı, gün batımı mı?</p><p>Beş: Açı. Yakından mı, tepeden mi, göz hizasından mı?</p><p>Altı: Ölçü. Kare mi, dikey mi, yatay mı? Instagram akışı ve Reels için çoğunlukla dikey kullanacağız.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#16" target="sunum">Slayt 16 · Tek kelime, bambaşka sonuç</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Stil parçası sonucu en çok değiştiren parçadır. Tek bir kelime, bambaşka bir görsel demek.</p><p>&quot;Profesyonel ürün fotoğrafı&quot; dersen katalog gibi bir sonuç alırsın. &quot;Sevimli üç boyutlu çizgi film&quot; dersen animasyon filmlerinden çıkmış gibi bir görsel alırsın. &quot;Minyatür dünya&quot; dersen ürününü küçük insanların yaşadığı bir dünyanın içinde görürsün; bu tarz son dönemde sosyal medyada çok beğeni alıyor.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#17" target="sunum">Slayt 17 · Işık ve açı</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Işık görselin duygusunu belirler. Yumuşak sabah ışığı doğal ve huzurlu, altın saat sıcak ve romantik, stüdyo ışığı temiz ve profesyonel bir his verir.</p><p>Açı ise neyi göstereceğini belirler. Sabunun dokusunu göstermek istiyorsan yakın çekim, masanın düzenini göstermek istiyorsan tepeden çekim iste. Arka planın bulanık olmasını istersen ürün öne çıkar.</p></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İlk görselimiz geldi. Bak: Bir lavanta sabunu var ama ortamı, ışığı, açısı tamamen yapay zekânın tahmini. Şimdi altı parçalı isteği deneyelim.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#18" target="sunum">Slayt 18 · Lavanta sabunu için bir ürün görseli oluştur.
+Konu: Mor renkli, el yapımı, dikdörtgen bir lavanta sabunu; üzerinde kurutulmuş lavanta taneleri var.
+Arka plan: Beyaz mermer bir banyo tezgâhı; yanında küçük bir cam şişe ve birkaç taze lavanta dalı.
+Stil: Gerçekçi, profesyonel ürün fotoğrafı.
+Işık: Pencereden gelen yumuşak sabah ışığı, hafif gölgeler.
+Açı: Göz hizasından yakın çekim; arka plan hafif bulanık.
+Ölçü: Dikey.</a></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: ChatGPT, aynı sohbet</span></div>
+        <ol><li>Altı parçalı isteği yapıştır, <b>Enter</b>.</li><li>Görsel gelince iki görseli yan yana göstermek için sayfayı kaydır; ikinci görseli tıklayıp büyüt.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Lavanta sabunu için bir ürün görseli oluştur.
+Konu: Mor renkli, el yapımı, dikdörtgen bir lavanta sabunu; üzerinde kurutulmuş lavanta taneleri var.
+Arka plan: Beyaz mermer bir banyo tezgâhı; yanında küçük bir cam şişe ve birkaç taze lavanta dalı.
+Stil: Gerçekçi, profesyonel ürün fotoğrafı.
+Işık: Pencereden gelen yumuşak sabah ışığı, hafif gölgeler.
+Açı: Göz hizasından yakın çekim; arka plan hafif bulanık.
+Ölçü: Dikey.</pre></div>
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Her parçayı ayrı bir satıra yazdım ve başına adını koydum. Böyle yazmak zorunda değilsin; ama hem senin için düzenli olur hem de yapay zekâ hiçbir parçayı atlamaz.</p></div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>Görsel isteğe uygun çıktıysa:</b><p>İşte fark. Mermer tezgâh, cam şişe, lavanta dalları, sabah ışığı, bulanık arka plan... Hepsi istediğim gibi. Artık bu görsel bir tahmin değil, benim tarifim.</p></div><div class="dal"><b>Bir parça eksik ya da yanlışsa:</b><p>Görsel genel olarak tarifime uyuyor ama şu kısım istediğim gibi olmadı. Bunu baştan üreterek değil, düzeltme isteyerek çözeceğiz; nasıl yapılacağını bu modülün son dersinde göreceğiz.</p></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#19" target="sunum">Slayt 19 · Yazıyı tırnak içinde ver</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bir ipucu daha: Görselin üzerinde yazı olacaksa, yazılacak cümleyi tırnak içinde ve tam olarak ver, yerini de söyle. Sonuç gelince de yazıyı harf harf kontrol et.</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Aynı sohbette iki görsel: tek kelimelik istekle ve altı parçalı istekle üretilmiş lavanta sabunu.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>İkinci görseli silme; 3.6'da aynı sohbette düzeltme yapacaksın.</p></div>
+</section>
+<section class="ders" id="d3-4">
+  <div class="ders-bas"><span class="ders-no">3.4</span><div><h2>Video isteği yazmak</h2>
+  <div class="ders-meta">8 dakika · Araçlar: Sunum, örnek video</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#20" target="sunum">Slayt 20 · Video isteği yazmak</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#21" target="sunum">Slayt 21 · Video isteği = görsel isteği + zaman</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Video isteği, görsel isteğine bir şey daha ekler: zaman.</p><p>Görselde sadece ne göründüğünü anlatırsın. Videoda ayrıca sahnede ne olduğunu, kameranın ne yaptığını ve ne duyulduğunu anlatman gerekir.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#22" target="sunum">Slayt 22 · Beş parça</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Video isteğinin beş parçası var.</p><p>Bir: Sahne. Görsel isteğinde öğrendiğin her şey burada: konu, arka plan, stil ve ışık.</p><p>İki: Hareket. Sahnede ne oluyor? Su damlıyor mu, köpük mü oluşuyor, maskot el mi sallıyor?</p><p>Üç: Kamera. Kamera sabit mi duruyor, yaklaşıyor mu, ürünün etrafında mı dönüyor?</p><p>Dört: Ses. Google Flow gibi bazı araçlar görüntüyle birlikte ses de üretiyor. Konuşma mı olacak, su sesi mi, kuş sesi mi? Müzik istemiyorsan bunu da yaz.</p><p>Beş: Süre ve ölçü. Kaç saniye, dikey mi yatay mı?</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#23" target="sunum">Slayt 23 · En çok kullanacağın beş hareket</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Kamera hareketleri videoya profesyonel bir his verir. En çok kullanacağın beş hareket şunlar.</p><p>Sabit kamera: Kamera durur, sadece sahne hareket eder. Yaklaşma: Kamera ürüne yavaşça yaklaşır. Uzaklaşma: Detaydan başlar, genel görüntüye açılır. Etrafında dönme: Kamera ürünün çevresinde döner. Kayma: Kamera yana doğru yavaşça kayar.</p><p>İsteğinde &quot;yavaşça&quot; kelimesini sık kullan. Hızlı kamera hareketlerinde görüntü bozulmaya daha yatkın.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#24" target="sunum">Slayt 24 · Bir klip, bir sahne, bir hareket</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Video isteğinde en sık yapılan hata, bir klibe çok fazla şey sığdırmaya çalışmak.</p><p>Video araçları bir seferde genellikle beş ile on saniye arasında bir klip üretir. Bu kadar kısa bir sürede tek bir sahne ve tek bir ana hareket iste. Daha uzun bir video istiyorsan, birden fazla klip üretip birleştireceğiz; bunu Modül 8'de yapacağız.</p><p>Videoda biri konuşacaksa söyleyeceği cümleyi tırnak içinde yaz ve kısa tut.</p><p>Videoda ürünün varsa şu cümleyi mutlaka ekle: &quot;Ürünün şekli ve rengi hiç değişmesin.&quot; Video araçları hareket ettirirken ürünü bozmaya meyillidir.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#25" target="sunum">Slayt 25 · Dikey 9:16 video, 8 saniye.
+Sahne: Beyaz mermer bir banyo tezgâhında mor bir lavanta sabunu duruyor; yanında taze lavanta dalları var.
+Hareket: Sabunun üzerine yukarıdan yavaşça su damlaları düşüyor ve sabunun yüzeyinde hafif köpük oluşuyor.
+Kamera: Sabuna doğru çok yavaş yaklaşıyor.
+Işık: Yumuşak sabah ışığı.
+Ses: Su damlalarının sesi ve uzaktan hafif kuş sesleri. Müzik ve konuşma yok.
+Sabunun şekli ve rengi hiç değişmesin.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İşte beş parçalı video isteğimiz. Sahne: mermer tezgâhta lavanta sabunu. Hareket: üzerine su damlaları düşüyor, köpük oluşuyor. Kamera: çok yavaş yaklaşıyor. Ses: su damlaları ve uzaktan kuş sesleri, müzik ve konuşma yok. Süre: sekiz saniye, dikey.</p><p>Bu isteği Modül 8'de Google Flow'a birlikte yazacağız. Şimdi sana sonucunu göstereyim.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Masaüstü</span></div>
+        <ol><li>Masaüstündeki <b>ornek-video-istegi.mp4</b> dosyasını tam ekran oynat; sesi açık olsun.</li></ol>
+        
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Su sesi, yavaşça yaklaşan kamera, köpüren sabun... Bu tür rahatlatıcı videolar sosyal medyada çok izleniyor; çünkü insanlar onları sonuna kadar, hatta tekrar tekrar izliyor. İzlenme süresi de Instagram'ın en çok önem verdiği şeylerden biri.</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Beş parçalı video isteği ve bu istekle üretilmiş örnek klip.</p></div>
+</section>
+<section class="ders" id="d3-5">
+  <div class="ders-bas"><span class="ders-no">3.5</span><div><h2>İsteği yapay zekâya yazdırmak</h2>
+  <div class="ders-meta">7 dakika · Araçlar: Claude</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#26" target="sunum">Slayt 26 · İsteği yapay zekâya yazdırmak</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Şimdi sana işini çok kolaylaştıracak bir şey göstereceğim: İsteği yapay zekâya yazdırmak.</p><p>Görsel ve video isteklerinde ayrıntıları hatırlamak zor olabilir. Kamera hareketleri, ışık türleri, stil adları... Bunları ezberlemek zorunda değilsin.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#27" target="sunum">Slayt 27 · Sen anlat, o yazsın</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İş bölümü şöyle: Sen fikrini kendi cümlelerinle, Türkçe anlatırsın. ChatGPT ya da Claude, görsel ya da video aracı için hazır bir istek yazar. Sen de o isteği kopyalayıp araca yapıştırırsın.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#28" target="sunum">Slayt 28 · &quot;İsteği yazmadan önce
+bana soru sor.&quot;</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Burada sihirli bir cümle var: &quot;İsteği yazmadan önce bana soru sor.&quot;</p><p>Bu cümleyi eklediğinde yapay zekâ hemen yazmaya başlamaz. Önce eksik bilgileri sorar. Böylece senin aklına gelmeyen ayrıntıları o sana hatırlatır.</p><p>Deneyelim. Lavanta sabunumun fotoğrafını Kling'de videoya çevirmek istiyorum ve isteği Claude'a yazdıracağım.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Claude (claude.ai)</span></div>
+        <ol><li>Claude'da <b>Yeni sohbet</b> aç, ilk isteği yapıştır, <b>Enter</b>.</li><li>Claude'un sorularını tek tek sesli oku.</li><li>Cevapları mesaj kutusuna yaz (örnek cevap aşağıda; Claude'un sorularına göre uyarla), <b>Enter</b>.</li><li>Claude isteği yazınca isteğin üzerinden fareyle geç; sahne, hareket, kamera parçalarını göster.</li><li>Çeviri isteğini yaz, <b>Enter</b>.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>İlk istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>El yapımı doğal sabun satıyorum. Lavanta sabunumun bir ürün fotoğrafı var. Bu fotoğrafı Kling'de 5 saniyelik bir videoya çevirmek istiyorum. Sosyal medyada çok izlenen türden, izleyeni rahatlatan bir video olsun.
+Kling'e yazacağım isteği sen hazırla. İsteği yazmadan önce bana en fazla 5 soru sor.</pre></div><div class="istek"><div class="istek-bas"><span>Örnek cevap</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Arka plan beyaz mermer bir banyo tezgâhı. Video dikey olsun. Kamera çok yavaş yaklaşsın. Sabunun üzerine su damlaları düşsün, hafif köpük oluşsun. Sabunun şekli, rengi ve üzerindeki desen hiç değişmesin.</pre></div><div class="istek"><div class="istek-bas"><span>Çeviri isteği</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Bu isteği İngilizceye çevir.</pre></div>
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bak, Claude bana arka planı, kamera hareketini, videonun ölçüsünü ve ürünün değişmemesini sordu. Bunların bir kısmını ben unutmuştum.</p><p>Cevaplarımı verdim ve Claude, Kling'e yapıştırabileceğim hazır bir istek yazdı.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#29" target="sunum">Slayt 29 · Ne zaman İngilizceye çevirmeli?</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Peki isteği İngilizceye çevirmeli miyiz?</p><p>ChatGPT, Gemini, Canva ve Google Flow Türkçe isteği iyi anlıyor. Önce Türkçe dene; sonuç iyiyse çevirmene gerek yok.</p><p>Ama sonuç isteğine uymuyorsa ya da araç Türkçeyi iyi anlamıyorsa isteği İngilizceye çevirt. Kling bunlardan biri; İngilizce istekte daha iyi sonuç veriyor.</p><p>Tek bir kural var: Görselde yazacak cümleler ve videodaki konuşmalar Türkçe kalsın. Çeviri isterken bunu da söyle: &quot;Tırnak içindeki cümleleri çevirme.&quot;</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Claude'un soruları, cevaplar ve Kling için hazır istek; aynı isteğin İngilizcesi.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>Claude'un soruları her seferinde farklı olabilir. Soruları okurken doğal davran; cevapları kendi cümlelerinle yaz.</p></div>
+</section>
+<section class="ders" id="d3-6">
+  <div class="ders-bas"><span class="ders-no">3.6</span><div><h2>Sonucu düzeltmek ve hazır şablonlar</h2>
+  <div class="ders-meta">6 dakika · Araçlar: ChatGPT</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#30" target="sunum">Slayt 30 · Sonucu düzeltmek ve hazır şablonlar</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#31" target="sunum">Slayt 31 · Baştan başlama, düzelt</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Sonucu beğenmediğinde ilk aklına gelen şey baştan başlamak olabilir. Yeni bir sohbet açarsın, isteği yeniden yazarsın.</p><p>Ama böyle yapınca beğendiğin kısımlar da kaybolur ve her seferinde yeni bir sürprizle karşılaşırsın.</p><p>Doğru yol, aynı sohbette düzeltme istemek. Sadece değişecek şeyi söylersin, geri kalanı korunur.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#32" target="sunum">Slayt 32 · Her seferinde tek değişiklik</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Düzeltmenin bir kuralı var: Her seferinde tek değişiklik.</p><p>Bir mesajda beş şeyi birden değiştirmesini istersen, yapay zekâ bazılarını unutur ya da beğendiğin yerleri de değiştirir. Bir mesajda bir şey iste.</p><p>Bir de neyin aynı kalacağını söyle: &quot;Geri kalan her şey aynı kalsın.&quot; Bu cümle, düzeltmede en çok işine yarayacak cümle.</p><p>3.3'te ürettiğimiz görselin stilini değiştirerek deneyelim.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: ChatGPT, 3.3'teki sohbet</span></div>
+        <ol><li>3.3'te altı parçalı görseli ürettiğin sohbeti sol menüden aç.</li><li>Düzeltme isteğini yaz, <b>Enter</b>.</li><li>Yeni görsel gelince önceki görselle karşılaştır: sabunun yeri, mermer, cam şişe, lavanta dalları.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Bu görseldeki her şey aynı kalsın. Sadece stili sevimli 3B çizgi film tarzına çevir.</pre></div>
+        </div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>Düzen korunduysa:</b><p>Bak, sahnenin düzeni aynı: sabun aynı yerde, mermer tezgâh, cam şişe ve lavanta dalları duruyor. Sadece stil değişti. İsteğin bir parçasını değiştirdik, sonuç da sadece o parçada değişti.</p></div><div class="dal"><b>Düzen değiştiyse:</b><p>Görsel genel olarak aynı ama bazı ayrıntılar değişti. Görsel araçları düzeltmede ayrıntıları her zaman yüzde yüz koruyamıyor. Bu durumda aynı düzeltmeyi farklı kelimelerle bir kez daha isteyebilirsin.</p></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#33" target="sunum">Slayt 33 · Kopyala, kullan</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Düzeltme için en çok kullanacağın cümleleri bir araya getirdim: &quot;Daha kısa yap&quot;, &quot;Daha samimi yaz&quot;, &quot;Sadece arka planı değiştir&quot;, &quot;Ürünü hiç değiştirme&quot; ve en önemlisi &quot;Geri kalan her şey aynı kalsın&quot;.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#34" target="sunum">Slayt 34 · Hazır istek şablonların</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bu modülde kullandığımız bütün istekleri hazır şablon olarak ders kaynaklarına ekledim. Gönderi metni, görsel, video, istek yazdırma ve düzeltme cümleleri. Kopyalayıp kendi ürününe göre değiştirerek kullanabilirsin.</p><p>Bir de alışkanlık edin: Güzel sonuç veren bir istek yazdığında onu bir not dosyasında sakla. Zamanla kendi şablon kütüphanen oluşur.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#35" target="sunum">Slayt 35 · Kendi ürünün için üç istek</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Şimdi sıra sende. Kendi ürünün için üç istek yaz: Beş soru kuralıyla bir gönderi metni isteği, altı parçalı bir görsel isteği ve beş parçalı bir video isteği.</p><p>Bu üç isteği sakla. Sonraki modüllerde onları kullanacağız.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#36" target="sunum">Slayt 36 · Neler öğrendik?</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Özetleyelim. İstek yazmadan önce beş soru soruyoruz. Gönderide ilk cümle kaydırmayı durdurur; etkileşimi dilenmiyor, gerçek bir soru soruyoruz. Görselin altı, videonun beş parçası var. İsteği yapay zekâya yazdırabiliriz ve sonucu baştan üretmek yerine tek tek düzeltiyoruz.</p><p>Bir sonraki modülde bu bilgilerle markamızın kimliğini oluşturacağız: logo, renkler ve markamızın maskotu Baloncuk.</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>3.3'teki görselin 3B çizgi film stilindeki hâli; katılımcıya verilen şablon listesi.</p></div>
+</section>
+<section class="ders" id="kaynaklar"><div class="ders-bas"><span class="ders-no">§</span><div><h2>Kaynaklar ve doğrulama notları</h2></div></div>
+    <ul class="notlar"><li>Instagram'ın hashtag sınırı (gönderi başına 5, Aralık 2025): <a href="https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/" target="_blank" rel="noopener">Social Media Today</a>, <a href="https://www.businesstoday.in/technology/news/story/no-more-hashtag-stuffing-instagram-limits-hashtag-usage-to-just-5-per-reel-and-post-507444-2025-12-19" target="_blank" rel="noopener">Business Today</a>.</li><li>Etkileşim tuzağının takipçi olmayanlara önerilmemesi: <a href="https://help.instagram.com/313829416281232" target="_blank" rel="noopener">Instagram Yardım Merkezi: Öneri yönergeleri</a>, <a href="https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators" target="_blank" rel="noopener">Instagram Creators: Recommendations</a>.</li><li>Akışta metnin ilk bir iki satırının (yaklaşık 125 karakter) görünmesi resmî bir sayı değildir, ölçümlere dayanır: <a href="https://www.sendible.com/insights/instagram-character-limit" target="_blank" rel="noopener">Sendible</a>.</li><li>Instagram'ın en önemli sinyalleri (izlenme süresi, beğeni, gönderme): Adam Mosseri'nin 2025 açıklamaları; ayrıntı Modül 8.1'de.</li></ul></section>
+<div class="dugmeler" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:40px">
+    <a class="btn" href="../m02/kilavuz.html">← Modül 2</a>
+    <a class="btn" href="../index.html">Tüm modüller</a>
+    </div>
+</main>
+</div>
+<script src="../assets/kilavuz.js"></script>
+</body>
+</html>
