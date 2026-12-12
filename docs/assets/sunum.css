@@ -230,3 +230,7 @@ body.imlec-gizli .kontroller { opacity: 0; pointer-events: none; }
 .slayt > .istek-s, .slayt > .cubuklar, .slayt > .kareler, .slayt > .harita, .slayt > .etiketler-s, .slayt > .iki-sutun { margin-top: auto; margin-bottom: auto; }
 .slayt > .tahmin-cumle { margin-top: auto; }
 .slayt > .cubuklar { margin-top: 0; }
+.tablo-s.cok { font-size: 25px; }
+.tablo-s.cok td { padding: 10px 22px; }
+.tablo-s.cok th { padding: 12px 22px; font-size: 19px; }
+.s-gorsel.tam { padding-bottom: 96px; }

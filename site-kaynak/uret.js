@@ -72,7 +72,7 @@ const TUR = {
     ${s.dongu ? `<div class="dongu">${ikon('repeat')}<span>${md(s.dongu)}</span></div>` : ''}${not(s)}`,
   alinti: (s) => `${ust(s)}<div class="alinti-metin">${md(s.metin)}</div>${s.alt ? `<div class="alinti-alt">${md(s.alt)}</div>` : ''}`,
   gorsel: (s) => `${ust(s)}${bas(s)}<div class="gorsel-kap"><img src="${esc(s.src)}" alt="${esc(s.alt || duz(s.baslik))}"></div>${not(s)}`,
-  tablo: (s) => `${ust(s)}${bas(s)}<table class="tablo-s${s.sik ? ' sik' : ''}"><thead><tr>${s.basliklar.map((b) => `<th>${md(b)}</th>`).join('')}</tr></thead>
+  tablo: (s) => `${ust(s)}${bas(s)}<table class="tablo-s${s.sik ? ' sik' : ''}${s.satirlar.length >= 7 ? ' cok' : ''}"><thead><tr>${s.basliklar.map((b) => `<th>${md(b)}</th>`).join('')}</tr></thead>
     <tbody>${s.satirlar.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${not(s)}`,
   istek: (s) => `${ust(s)}${bas(s)}<div class="istek-s${s.kucuk ? ' kucuk' : ''}"><div class="istek-ust"><i></i><i></i><i></i><b>${md(s.arac || 'Yapay zekâya yazılan istek')}</b></div>
     <div class="istek-govde"><p>${md(s.metin)}</p><span class="gonder">${ikon('send')}</span></div></div>${not(s)}`,
