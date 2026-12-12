@@ -49,13 +49,46 @@ Eğitim boyunca yapay zekânın ne olduğu ve yazı, görsel, video ve ses üret
 
 ## Yapay Zekâ Ajanları Eğitimiyle Ortak Konular
 
-- 1.2, 1.5 ve 1.6 — Dil modeli, ajan kavramı ve sonuçları doğrulama sorumluluğu (ajan eğitimi Modül 1)
-- 4.6 — Projeler ve beceriler ile marka hafızası (ajan eğitimi Modül 4)
-- 6.6 — Artifacts ve Claude Design ile tasarım (ajan eğitimi Modül 4 ve 9)
-- 8.8 — Claude Code'un terminal bilmeden kullanımı (ajan eğitimi Modül 7)
-- 10.2–10.4 — Bağlayıcılar, MCP, Cowork ve zamanlanmış görevler (ajan eğitimi Modül 5 ve 6)
-- 10.6 — Canlı paneller (ajan eğitimi Modül 6)
-- Modül 11 — Güvenlik, KVKK ve maliyet (ajan eğitimi Modül 10)
+Bu eğitimin 600 dakikasının 152 dakikası (yaklaşık %25) daha önce hazırlanan yapay zekâ ajanları eğitimiyle ortaktır; kalan 448 dakika (yaklaşık %75) yeni konudur. Ders akışı tablolarındaki "Ortak" sütunu her dersin durumunu gösterir: "Aynı" konusu ve anlatımı aynı olan, "Benzer" aynı özelliği farklı örnekle anlatan dersleri belirtir.
+
+### Konusu ve anlatımı aynı olan dersler (33 dk)
+
+| No | Bu eğitimdeki ders | Ajan eğitimindeki karşılığı | Süre |
+|---|---|---|---|
+| 1.5 | Sohbet eden yapay zekâ ile iş yapan yapay zekâ (ajan) | Modül 1: Sohbet botu ile ajan arasındaki fark | 7 dk |
+| 1.6 | Yapay zekâ da yanılır | Modül 1: Halüsinasyon ve doğrulama sorumluluğu | 6 dk |
+| 10.2 | Yapay zekâ diğer uygulamalara nasıl bağlanır? | Modül 5: MCP ve connector | 7 dk |
+| 11.1 | Yapay zekâya ne verilir, ne verilmez? | Modül 10: Yapay zekâya hangi verilerin verilebileceği | 6 dk |
+| 11.2 | KVKK: müşteri bilgilerini korumak | Modül 10: KVKK ve veri sorumlusunun yükümlülükleri | 7 dk |
+
+### Aynı özellik, farklı örnek (119 dk)
+
+| No | Bu eğitimdeki ders | Ajan eğitimindeki karşılığı | Süre |
+|---|---|---|---|
+| 1.2 | ChatGPT, Claude ve Gemini nasıl çalışır? | Modül 1: Dil modeli kavramı | 9 dk |
+| 2.2 | Ücretsiz mi, ücretli mi? Hangi paketle başlamalı? | Modül 2: Abonelik seçenekleri | 7 dk |
+| 2.3 | ChatGPT ve Claude uygulamalarını kurmak | Modül 2: Masaüstü uygulamanın kurulması | 7 dk |
+| 2.5 | Canva'yı ChatGPT ve Claude'a bağlamak | Modül 5: Canva bağlantısı | 7 dk |
+| 3.1 | İyi bir istek nasıl yazılır? | Modül 3: İyi bir görev tanımı ve brief hazırlama | 8 dk |
+| 4.6 | Markanı yapay zekâya tanıtmak: Projeler | Modül 4: Projects ve Skills | 10 dk |
+| 6.6 | Claude ile şablon ve tasarım (Artifacts ve Claude Design) | Modül 4: Artifacts; Modül 9: Claude Design | 10 dk |
+| 7.2 | Claude ile hareketli yazı ve indirim afişi | Modül 4: Artifacts | 9 dk |
+| 8.8 | Montajı yapay zekâya yaptırmak: Claude Code | Modül 7: Claude Code (bu eğitimde terminalsiz) | 12 dk |
+| 10.3 | Zamanlanmış görevler | Modül 6: Zamanlanmış görevler (Schedule) | 9 dk |
+| 10.4 | Claude Cowork ile klasördeki fotoğrafları toplu düzenletmek | Modül 5: Cowork ile klasörde çalışma | 8 dk |
+| 10.5 | Excel ürün listesinden toplu içerik | Modül 6: Excel dosyalarından otomatik rapor | 9 dk |
+| 10.6 | Canlı içerik takvimi panosu | Modül 6: Live Artifacts ile canlı paneller | 8 dk |
+| 11.5 | Maliyet: aylık bütçe ve araç seçimi | Modül 10: Abonelik ve araç maliyetleri | 6 dk |
+
+### Tamamen yeni konular (448 dk)
+
+- Modül 5 — Yapay Zekâ ile Görsel Üretimi (tamamı)
+- Modül 7 — Animasyon (7.2 hariç tamamı)
+- Modül 8 — Yapay Zekâ ile Video Üretimi (8.8 hariç tamamı)
+- Modül 9 — E-Ticaret İçin İçerik (tamamı)
+- 4.1–4.5 — Marka kimliği, logo, renk paleti, marka kiti ve maskot
+- 11.3 ve 11.4 — Telif, ses ve yüz hakları; yapay zekâ etiketi ve reklam kuralları
+- ChatGPT görsel üretimi, Gemini, Google Flow, Kling, ElevenLabs, Suno, HeyGen ve Meta Business Suite kullanımı
 
 ## Eğitim Süre Planı
 
@@ -80,23 +113,23 @@ Eğitim boyunca yapay zekânın ne olduğu ve yazı, görsel, video ve ses üret
 
 Eğitimin amacı, kullanılacak araçlar ve eğitim sonunda ortaya çıkacak çalışmalar tanıtılır.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 0.1 | Hoş geldin: bu eğitimde ne yapacağız? | Eğitimin amacı, kimler için hazırlandığı, modüllerin sırası ve kullanılacak araçlara kısa bir bakış. | 5 dk |
-| 0.2 | Eğitim bittiğinde elinde ne olacak? | Final projesinde üretilecek logo, maskot, gönderi, animasyon ve videoların gösterilmesi; örnek markanın tanıtılması. | 5 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 0.1 | Hoş geldin: bu eğitimde ne yapacağız? | Eğitimin amacı, kimler için hazırlandığı, modüllerin sırası ve kullanılacak araçlara kısa bir bakış. | — | 5 dk |
+| 0.2 | Eğitim bittiğinde elinde ne olacak? | Final projesinde üretilecek logo, maskot, gönderi, animasyon ve videoların gösterilmesi; örnek markanın tanıtılması. | — | 5 dk |
 
 ## Modül 1 — Yapay Zekâyı Anlamak (45 dk)
 
 Yapay zekânın ne olduğu ve yazı, görsel, video ve ses üreten sistemlerin nasıl çalıştığı gündelik örneklerle anlatılır.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 1.1 | Yapay zekâ nedir? | Telefon klavyesinin kelime tahmini, navigasyon ve öneri sistemleri gibi günlük örneklerle yapay zekâ; yapay zekâ ile normal bilgisayar programı arasındaki fark. | 8 dk |
-| 1.2 | ChatGPT, Claude ve Gemini nasıl çalışır? | Dil modelinin çok büyük miktarda metinden öğrenmesi ve bir sonraki kelimeyi tahmin ederek yazması; aynı soruya neden farklı cevap verdiği; üç aracın kısa karşılaştırması. | 9 dk |
-| 1.3 | Resim yapan yapay zekâ nasıl çalışır? | Karışık noktalardan adım adım görüntü oluşturma mantığı; ellerin ve yazıların neden bazen bozuk çıktığı; yazıdan görsel üretme ile fotoğraf düzenleme arasındaki fark. | 8 dk |
-| 1.4 | Video ve ses yapan yapay zekâ nasıl çalışır? | Video modellerinin hareketi nasıl ürettiği; kliplerin neden kısa olduğu; yapay ses ve ses klonlama mantığı. | 7 dk |
-| 1.5 | Sohbet eden yapay zekâ ile iş yapan yapay zekâ (ajan) | Sohbet botu cevap verir, ajan araç kullanarak işi yapar: tasarım açar, dosya düzenler, takvime ekler. Otomasyonun temeli olan bu farkın anlatılması. | 7 dk |
-| 1.6 | Yapay zekâ da yanılır | Uydurma bilgi (halüsinasyon), bozuk görsel ve ürünü olduğundan farklı gösterme riskleri; paylaşmadan önce kontrol alışkanlığı. | 6 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 1.1 | Yapay zekâ nedir? | Telefon klavyesinin kelime tahmini, navigasyon ve öneri sistemleri gibi günlük örneklerle yapay zekâ; yapay zekâ ile normal bilgisayar programı arasındaki fark. | — | 8 dk |
+| 1.2 | ChatGPT, Claude ve Gemini nasıl çalışır? | Dil modelinin çok büyük miktarda metinden öğrenmesi ve bir sonraki kelimeyi tahmin ederek yazması; aynı soruya neden farklı cevap verdiği; üç aracın kısa karşılaştırması. | Benzer | 9 dk |
+| 1.3 | Resim yapan yapay zekâ nasıl çalışır? | Karışık noktalardan adım adım görüntü oluşturma mantığı; ellerin ve yazıların neden bazen bozuk çıktığı; yazıdan görsel üretme ile fotoğraf düzenleme arasındaki fark. | — | 8 dk |
+| 1.4 | Video ve ses yapan yapay zekâ nasıl çalışır? | Video modellerinin hareketi nasıl ürettiği; kliplerin neden kısa olduğu; yapay ses ve ses klonlama mantığı. | — | 7 dk |
+| 1.5 | Sohbet eden yapay zekâ ile iş yapan yapay zekâ (ajan) | Sohbet botu cevap verir, ajan araç kullanarak işi yapar: tasarım açar, dosya düzenler, takvime ekler. Otomasyonun temeli olan bu farkın anlatılması. | Aynı | 7 dk |
+| 1.6 | Yapay zekâ da yanılır | Uydurma bilgi (halüsinasyon), bozuk görsel ve ürünü olduğundan farklı gösterme riskleri; paylaşmadan önce kontrol alışkanlığı. | Aynı | 6 dk |
 
 **Uygulama:** Aynı isteği ChatGPT, Claude ve Gemini'ye vererek sonuçları karşılaştırmak.
 
@@ -106,13 +139,13 @@ Yapay zekânın ne olduğu ve yazı, görsel, video ve ses üreten sistemlerin n
 
 Eğitimde kullanılacak araçların hangi iş için seçileceği gösterilir, hesaplar açılır ve araçlar birbirine bağlanır.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 2.1 | Hangi iş için hangi araç? | Araç haritası: yazı için ChatGPT ve Claude; görsel için ChatGPT, Gemini ve Canva; video için Google Flow, Kling ve Canva; ses için ElevenLabs; müzik için Suno; konuşan avatar için HeyGen. | 8 dk |
-| 2.2 | Ücretsiz mi, ücretli mi? Hangi paketle başlamalı? | Kredi sistemi mantığı, ücretsiz kullanım hakları, önce ücretsiz deneyip ihtiyaca göre paket seçme. | 7 dk |
-| 2.3 | ChatGPT ve Claude uygulamalarını kurmak | Bilgisayar ve telefon uygulamalarının kurulumu, giriş yapma ve temel ayarlar. | 7 dk |
-| 2.4 | Görsel, video ve ses araçlarına üye olmak | Canva, Gemini ve Google Flow, Kling, ElevenLabs, Suno ve HeyGen hesaplarının açılması. | 6 dk |
-| 2.5 | Canva'yı ChatGPT ve Claude'a bağlamak | ChatGPT'de Canva uygulamasını, Claude'da Canva bağlayıcısını açma ve bağlantıyı test etme. | 7 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 2.1 | Hangi iş için hangi araç? | Araç haritası: yazı için ChatGPT ve Claude; görsel için ChatGPT, Gemini ve Canva; video için Google Flow, Kling ve Canva; ses için ElevenLabs; müzik için Suno; konuşan avatar için HeyGen. | — | 8 dk |
+| 2.2 | Ücretsiz mi, ücretli mi? Hangi paketle başlamalı? | Kredi sistemi mantığı, ücretsiz kullanım hakları, önce ücretsiz deneyip ihtiyaca göre paket seçme. | Benzer | 7 dk |
+| 2.3 | ChatGPT ve Claude uygulamalarını kurmak | Bilgisayar ve telefon uygulamalarının kurulumu, giriş yapma ve temel ayarlar. | Benzer | 7 dk |
+| 2.4 | Görsel, video ve ses araçlarına üye olmak | Canva, Gemini ve Google Flow, Kling, ElevenLabs, Suno ve HeyGen hesaplarının açılması. | — | 6 dk |
+| 2.5 | Canva'yı ChatGPT ve Claude'a bağlamak | ChatGPT'de Canva uygulamasını, Claude'da Canva bağlayıcısını açma ve bağlantıyı test etme. | Benzer | 7 dk |
 
 **Uygulama:** ChatGPT ve Claude'dan Canva'da boş bir Instagram gönderisi açmalarını isteyerek bağlantıyı test etmek.
 
@@ -122,14 +155,14 @@ Eğitimde kullanılacak araçların hangi iş için seçileceği gösterilir, he
 
 Yapay zekâdan iyi sonuç almanın yolu doğru istek (prompt) yazmaktır. Bu modülde yazı, görsel ve video için herkesin uygulayabileceği basit bir istek yazma yöntemi öğretilir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 3.1 | İyi bir istek nasıl yazılır? | 5 soru kuralı: Ne istiyorum? Kimin için? Nasıl bir dille? Hangi ölçüde ve uzunlukta? Örneğim var mı? Kötü ve iyi istek karşılaştırması. | 8 dk |
-| 3.2 | Gönderi yazısı, başlık ve hashtag istemek | ChatGPT ve Claude ile farklı tonlarda gönderi metni; birden fazla seçenek isteme; iki aracın sonucunu karşılaştırma. | 7 dk |
-| 3.3 | Görsel isteği yazmak | Görsel isteğinin parçaları: konu, arka plan, stil, ışık, açı ve ölçü; her parçanın sonuca etkisi. | 9 dk |
-| 3.4 | Video isteği yazmak | Video isteğinin parçaları: sahne, hareket, kamera açısı, ses ve süre. | 8 dk |
-| 3.5 | İsteği yapay zekâya yazdırmak | ChatGPT veya Claude'dan görsel ve video araçları için hazır istek yazmasını isteme; gerektiğinde isteği İngilizceye çevirtme. | 7 dk |
-| 3.6 | Sonucu düzeltmek ve hazır şablonlar | Baştan başlamak yerine düzeltme isteme; her seferinde tek değişiklik; eğitimle verilen kopyala-kullan şablonları. | 6 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 3.1 | İyi bir istek nasıl yazılır? | 5 soru kuralı: Ne istiyorum? Kimin için? Nasıl bir dille? Hangi ölçüde ve uzunlukta? Örneğim var mı? Kötü ve iyi istek karşılaştırması. | Benzer | 8 dk |
+| 3.2 | Gönderi yazısı, başlık ve hashtag istemek | ChatGPT ve Claude ile farklı tonlarda gönderi metni; birden fazla seçenek isteme; iki aracın sonucunu karşılaştırma. | — | 7 dk |
+| 3.3 | Görsel isteği yazmak | Görsel isteğinin parçaları: konu, arka plan, stil, ışık, açı ve ölçü; her parçanın sonuca etkisi. | — | 9 dk |
+| 3.4 | Video isteği yazmak | Video isteğinin parçaları: sahne, hareket, kamera açısı, ses ve süre. | — | 8 dk |
+| 3.5 | İsteği yapay zekâya yazdırmak | ChatGPT veya Claude'dan görsel ve video araçları için hazır istek yazmasını isteme; gerektiğinde isteği İngilizceye çevirtme. | — | 7 dk |
+| 3.6 | Sonucu düzeltmek ve hazır şablonlar | Baştan başlamak yerine düzeltme isteme; her seferinde tek değişiklik; eğitimle verilen kopyala-kullan şablonları. | — | 6 dk |
 
 **Uygulama:** Örnek markanın bir ürünü için bir gönderi metni, bir görsel isteği ve bir video isteği yazmak.
 
@@ -139,14 +172,14 @@ Yapay zekâdan iyi sonuç almanın yolu doğru istek (prompt) yazmaktır. Bu mod
 
 Markanın logosu, renkleri, yazı tipi ve sosyal medyada markayı temsil edecek maskot karakteri yapay zekâ ile oluşturulur; marka bilgileri yapay zekâya kalıcı olarak öğretilir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 4.1 | Marka kimliği nedir? | Logo, renkler, yazı tipi ve konuşma dilinin markadaki yeri; iyi ve kötü marka örnekleri. | 7 dk |
-| 4.2 | ChatGPT ile logo tasarlamak | Logo seçenekleri üretme, sade logo kuralları, seçilen logoyu düzeltme; logonun arka planını Canva'da silme. | 10 dk |
-| 4.3 | Renk paleti ve yazı tipi seçtirmek | Markaya uygun renk kodları ve yazı tipi önerileri alma; renklerin anlamı. | 6 dk |
-| 4.4 | Canva'da marka kiti oluşturmak | Logo, renk ve yazı tiplerini Canva marka kitine kaydetme; tüm tasarımlarda kullanma. | 7 dk |
-| 4.5 | Marka maskotu (karakter) tasarlamak | ChatGPT ve Gemini ile maskot karakteri tasarlama; aynı karakteri farklı pozlarda tutarlı üretmek için karakter sayfası hazırlama. | 10 dk |
-| 4.6 | Markanı yapay zekâya tanıtmak: Projeler | ChatGPT ve Claude'da marka projesi oluşturma; marka dosyası, ürün listesi ve konuşma dilini projeye ekleme; Claude becerileri ile tekrar eden işleri kaydetme. | 10 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 4.1 | Marka kimliği nedir? | Logo, renkler, yazı tipi ve konuşma dilinin markadaki yeri; iyi ve kötü marka örnekleri. | — | 7 dk |
+| 4.2 | ChatGPT ile logo tasarlamak | Logo seçenekleri üretme, sade logo kuralları, seçilen logoyu düzeltme; logonun arka planını Canva'da silme. | — | 10 dk |
+| 4.3 | Renk paleti ve yazı tipi seçtirmek | Markaya uygun renk kodları ve yazı tipi önerileri alma; renklerin anlamı. | — | 6 dk |
+| 4.4 | Canva'da marka kiti oluşturmak | Logo, renk ve yazı tiplerini Canva marka kitine kaydetme; tüm tasarımlarda kullanma. | — | 7 dk |
+| 4.5 | Marka maskotu (karakter) tasarlamak | ChatGPT ve Gemini ile maskot karakteri tasarlama; aynı karakteri farklı pozlarda tutarlı üretmek için karakter sayfası hazırlama. | — | 10 dk |
+| 4.6 | Markanı yapay zekâya tanıtmak: Projeler | ChatGPT ve Claude'da marka projesi oluşturma; marka dosyası, ürün listesi ve konuşma dilini projeye ekleme; Claude becerileri ile tekrar eden işleri kaydetme. | Benzer | 10 dk |
 
 **Uygulama:** Örnek marka için logo, renk paleti, marka kiti ve maskot karakteri oluşturmak.
 
@@ -156,15 +189,15 @@ Markanın logosu, renkleri, yazı tipi ve sosyal medyada markayı temsil edecek 
 
 ChatGPT, Gemini ve Canva ile görsel üretilir; telefonla çekilmiş ürün fotoğrafları profesyonel görünüme getirilir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 5.1 | ChatGPT ile görsel üretmek | Yazıdan görsel üretme, ölçü seçme, görsel üzerinde Türkçe yazı, sonucu düzeltme. | 10 dk |
-| 5.2 | Gemini (Nano Banana) ile fotoğraf düzenlemek | Var olan fotoğrafı bozmadan değiştirme: arka plan, ışık ve ortam; ürünün aynı kalması. | 10 dk |
-| 5.3 | Canva'nın yapay zekâ araçları | Arka plan silme, görseli genişletme, nesne silme ve yazıdan görsel üretme. | 8 dk |
-| 5.4 | Ürün fotoğrafını profesyonel hâle getirmek | Telefonla çekilmiş fotoğraftan stüdyo görünümü; ürünü bir ortam içinde gösterme (mockup). | 10 dk |
-| 5.5 | Aynı stilde seri görseller üretmek | Örnek görsel ve stil tarifi kullanma; maskotu farklı sahnelerde aynı görünümle kullanma. | 8 dk |
-| 5.6 | Hangi araç ne zaman? | Aynı isteğin ChatGPT, Gemini ve Canva'daki sonuçlarının karşılaştırılması; araçların güçlü ve zayıf yönleri. | 6 dk |
-| 5.7 | Uygulama: ürün ve maskot görselleri | Örnek markanın 3 ürün görseli ve maskotlu 2 görselinin üretilmesi. | 8 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 5.1 | ChatGPT ile görsel üretmek | Yazıdan görsel üretme, ölçü seçme, görsel üzerinde Türkçe yazı, sonucu düzeltme. | — | 10 dk |
+| 5.2 | Gemini (Nano Banana) ile fotoğraf düzenlemek | Var olan fotoğrafı bozmadan değiştirme: arka plan, ışık ve ortam; ürünün aynı kalması. | — | 10 dk |
+| 5.3 | Canva'nın yapay zekâ araçları | Arka plan silme, görseli genişletme, nesne silme ve yazıdan görsel üretme. | — | 8 dk |
+| 5.4 | Ürün fotoğrafını profesyonel hâle getirmek | Telefonla çekilmiş fotoğraftan stüdyo görünümü; ürünü bir ortam içinde gösterme (mockup). | — | 10 dk |
+| 5.5 | Aynı stilde seri görseller üretmek | Örnek görsel ve stil tarifi kullanma; maskotu farklı sahnelerde aynı görünümle kullanma. | — | 8 dk |
+| 5.6 | Hangi araç ne zaman? | Aynı isteğin ChatGPT, Gemini ve Canva'daki sonuçlarının karşılaştırılması; araçların güçlü ve zayıf yönleri. | — | 6 dk |
+| 5.7 | Uygulama: ürün ve maskot görselleri | Örnek markanın 3 ürün görseli ve maskotlu 2 görselinin üretilmesi. | — | 8 dk |
 
 **Uygulama:** Örnek marka için ürün ve maskot görselleri üretmek.
 
@@ -174,15 +207,15 @@ ChatGPT, Gemini ve Canva ile görsel üretilir; telefonla çekilmiş ürün foto
 
 Gönderi, hikâye, kampanya afişi ve kaydırmalı gönderiler, tasarım programı bilgisi gerekmeden yapay zekâya ürettirilir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 6.1 | Güzel bir sosyal medya görselinin 4 kuralı | Az yazı, net renk, yeterli boşluk ve telefonda okunabilen yazı; iyi ve kötü örneklerin karşılaştırılması. | 7 dk |
-| 6.2 | Doğru ölçüler | Instagram gönderisi 1080×1350, kare gönderi 1080×1080, hikâye ve Reels 1080×1920; TikTok ve YouTube Shorts için dikey format. | 5 dk |
-| 6.3 | ChatGPT ve Claude ile Canva'da gönderi tasarlatmak | Canva bağlantısıyla tasarım oluşturma, düzeltme isteme, tasarımı Canva'da açıp indirme. | 10 dk |
-| 6.4 | Hikâye ve kampanya afişi | Hikâye tasarımı, indirim ve duyuru afişi; marka kitine uygunluk. | 7 dk |
-| 6.5 | Kaydırmalı gönderi (carousel) | Bilgi veren ve ürün tanıtan 5–7 sayfalık kaydırmalı gönderinin kurgusu ve tasarımı. | 8 dk |
-| 6.6 | Claude ile şablon ve tasarım (Artifacts ve Claude Design) | Yazısı ve fotoğrafı değiştirilebilen gönderi şablonu; Claude Design ile marka uyumlu tasarım seçenekleri. | 10 dk |
-| 6.7 | Uygulama: 1 haftalık gönderi seti | 3 gönderi, 3 hikâye ve 1 kaydırmalı gönderinin baştan sona ürettirilmesi. | 8 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 6.1 | Güzel bir sosyal medya görselinin 4 kuralı | Az yazı, net renk, yeterli boşluk ve telefonda okunabilen yazı; iyi ve kötü örneklerin karşılaştırılması. | — | 7 dk |
+| 6.2 | Doğru ölçüler | Instagram gönderisi 1080×1350, kare gönderi 1080×1080, hikâye ve Reels 1080×1920; TikTok ve YouTube Shorts için dikey format. | — | 5 dk |
+| 6.3 | ChatGPT ve Claude ile Canva'da gönderi tasarlatmak | Canva bağlantısıyla tasarım oluşturma, düzeltme isteme, tasarımı Canva'da açıp indirme. | — | 10 dk |
+| 6.4 | Hikâye ve kampanya afişi | Hikâye tasarımı, indirim ve duyuru afişi; marka kitine uygunluk. | — | 7 dk |
+| 6.5 | Kaydırmalı gönderi (carousel) | Bilgi veren ve ürün tanıtan 5–7 sayfalık kaydırmalı gönderinin kurgusu ve tasarımı. | — | 8 dk |
+| 6.6 | Claude ile şablon ve tasarım (Artifacts ve Claude Design) | Yazısı ve fotoğrafı değiştirilebilen gönderi şablonu; Claude Design ile marka uyumlu tasarım seçenekleri. | Benzer | 10 dk |
+| 6.7 | Uygulama: 1 haftalık gönderi seti | 3 gönderi, 3 hikâye ve 1 kaydırmalı gönderinin baştan sona ürettirilmesi. | — | 8 dk |
 
 **Uygulama:** Örnek marka için paylaşıma hazır 1 haftalık gönderi seti.
 
@@ -192,15 +225,15 @@ Gönderi, hikâye, kampanya afişi ve kaydırmalı gönderiler, tasarım program
 
 Durağan tasarımlar, logolar, ürün fotoğrafları ve maskot karakteri yapay zekâ ile hareketlendirilir; maskot Türkçe konuşturulur.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 7.1 | Animasyon türleri | Hareketli yazı, logo animasyonu, canlanan fotoğraf ve karakter animasyonu; sosyal medyada hangisinin nerede kullanıldığı. | 6 dk |
-| 7.2 | Claude ile hareketli yazı ve indirim afişi | Claude Artifacts ile hareketli yazı, sayaç ve indirim afişi animasyonu hazırlatma. | 9 dk |
-| 7.3 | Canva ile tasarımı hareketlendirmek | Hazır tasarıma tek tıkla hareket verme ve video ya da GIF olarak indirme. | 8 dk |
-| 7.4 | Logo animasyonu | Logonun beliren, dönen veya parlayan kısa bir animasyona dönüştürülmesi. | 7 dk |
-| 7.5 | Fotoğrafı canlandırmak | Ürün fotoğrafına hafif hareket verme: buhar, köpük, ışık, kamera yaklaşması (Canva ve Kling). | 8 dk |
-| 7.6 | Maskotu hareket ettirmek | Kling ile maskot görselinden animasyon: el sallama, yürüme, ürünü gösterme; başlangıç ve bitiş karesi belirleme. | 9 dk |
-| 7.7 | Maskotu konuşturmak | Maskot görseline Türkçe ses ve dudak hareketi ekleyerek konuşan karakter videosu (HeyGen veya Kling). | 8 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 7.1 | Animasyon türleri | Hareketli yazı, logo animasyonu, canlanan fotoğraf ve karakter animasyonu; sosyal medyada hangisinin nerede kullanıldığı. | — | 6 dk |
+| 7.2 | Claude ile hareketli yazı ve indirim afişi | Claude Artifacts ile hareketli yazı, sayaç ve indirim afişi animasyonu hazırlatma. | Benzer | 9 dk |
+| 7.3 | Canva ile tasarımı hareketlendirmek | Hazır tasarıma tek tıkla hareket verme ve video ya da GIF olarak indirme. | — | 8 dk |
+| 7.4 | Logo animasyonu | Logonun beliren, dönen veya parlayan kısa bir animasyona dönüştürülmesi. | — | 7 dk |
+| 7.5 | Fotoğrafı canlandırmak | Ürün fotoğrafına hafif hareket verme: buhar, köpük, ışık, kamera yaklaşması (Canva ve Kling). | — | 8 dk |
+| 7.6 | Maskotu hareket ettirmek | Kling ile maskot görselinden animasyon: el sallama, yürüme, ürünü gösterme; başlangıç ve bitiş karesi belirleme. | — | 9 dk |
+| 7.7 | Maskotu konuşturmak | Maskot görseline Türkçe ses ve dudak hareketi ekleyerek konuşan karakter videosu (HeyGen veya Kling). | — | 8 dk |
 
 **Uygulama:** Örnek marka için hareketli indirim afişi, logo animasyonu ve konuşan maskot videosu.
 
@@ -210,17 +243,17 @@ Durağan tasarımlar, logolar, ürün fotoğrafları ve maskot karakteri yapay z
 
 Reels, TikTok ve hikâye videoları montaj yapılmadan üretilir. Senaryoyu ChatGPT veya Claude yazar; klipleri, sesi ve müziği yapay zekâ araçları üretir; parçaları Claude birleştirir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 8.1 | İyi bir kısa video nasıl olur? | İlk 3 saniye kuralı ve dikkat çeken açılış; videoyu kısa tutmanın önemi; sesi kapalı izleyenler için ekrana yazı. | 7 dk |
-| 8.2 | Senaryo ve sahne planı yazdırmak | ChatGPT veya Claude ile sahne sahne plan: görüntü, ekrandaki yazı, seslendirme metni ve süre; her sahne için video isteği. | 8 dk |
-| 8.3 | Yazıdan video: Google Flow | Sahne isteğiyle sesli video klip üretme; iyi sonuç için dikkat edilecekler; kredi kullanımı. | 9 dk |
-| 8.4 | Fotoğraftan ürün videosu: Kling | Ürün fotoğrafından dönen, yaklaşan veya kullanılan ürün klibi; ürünün şeklinin ve renginin bozulmadığını kontrol etme. | 9 dk |
-| 8.5 | Türkçe seslendirme: ElevenLabs | Seslendirme metnini doğal Türkçe sese çevirme; ses seçimi, hız ve vurgu. | 8 dk |
-| 8.6 | Müzik üretmek: Suno | Videoya uygun kısa müzik üretme; ticari kullanım için paket koşulu. | 7 dk |
-| 8.7 | Konuşan avatar ile tanıtım videosu: HeyGen | Yazılan metni Türkçe konuşan bir avatarla videoya çevirme; ürün tanıtımı ve duyuru videoları. | 9 dk |
-| 8.8 | Montajı yapay zekâya yaptırmak: Claude Code | Klipleri sıraya koyma, seslendirme, müzik ve altyazı ekleme, dikey formata çevirme. Terminal bilgisi gerekmez; Claude bu işi ücretsiz video araçlarıyla (ör. FFmpeg) kendisi yapar. | 12 dk |
-| 8.9 | Uygulama: 15–20 saniyelik ürün tanıtım videosu | Senaryodan bitmiş videoya kadar tüm adımların uygulanması. | 6 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 8.1 | İyi bir kısa video nasıl olur? | İlk 3 saniye kuralı ve dikkat çeken açılış; videoyu kısa tutmanın önemi; sesi kapalı izleyenler için ekrana yazı. | — | 7 dk |
+| 8.2 | Senaryo ve sahne planı yazdırmak | ChatGPT veya Claude ile sahne sahne plan: görüntü, ekrandaki yazı, seslendirme metni ve süre; her sahne için video isteği. | — | 8 dk |
+| 8.3 | Yazıdan video: Google Flow | Sahne isteğiyle sesli video klip üretme; iyi sonuç için dikkat edilecekler; kredi kullanımı. | — | 9 dk |
+| 8.4 | Fotoğraftan ürün videosu: Kling | Ürün fotoğrafından dönen, yaklaşan veya kullanılan ürün klibi; ürünün şeklinin ve renginin bozulmadığını kontrol etme. | — | 9 dk |
+| 8.5 | Türkçe seslendirme: ElevenLabs | Seslendirme metnini doğal Türkçe sese çevirme; ses seçimi, hız ve vurgu. | — | 8 dk |
+| 8.6 | Müzik üretmek: Suno | Videoya uygun kısa müzik üretme; ticari kullanım için paket koşulu. | — | 7 dk |
+| 8.7 | Konuşan avatar ile tanıtım videosu: HeyGen | Yazılan metni Türkçe konuşan bir avatarla videoya çevirme; ürün tanıtımı ve duyuru videoları. | — | 9 dk |
+| 8.8 | Montajı yapay zekâya yaptırmak: Claude Code | Klipleri sıraya koyma, seslendirme, müzik ve altyazı ekleme, dikey formata çevirme. Terminal bilgisi gerekmez; Claude bu işi ücretsiz video araçlarıyla (ör. FFmpeg) kendisi yapar. | Benzer | 12 dk |
+| 8.9 | Uygulama: 15–20 saniyelik ürün tanıtım videosu | Senaryodan bitmiş videoya kadar tüm adımların uygulanması. | — | 6 dk |
 
 **Uygulama:** Montaj programı kullanmadan, seslendirmeli ve müzikli 15–20 saniyelik dikey ürün videosu üretmek.
 
@@ -230,14 +263,14 @@ Reels, TikTok ve hikâye videoları montaj yapılmadan üretilir. Senaryoyu Chat
 
 E-ticaret yapan katılımcılar için ürün sayfası, pazaryeri ve kampanya içerikleri üretilir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 9.1 | E-ticarette hangi içerikler satar? | Ürün tanıtımı, kampanya ve güven içerikleri (müşteri yorumu, paketleme, sahne arkası); içerik dengesi. | 7 dk |
-| 9.2 | Ürün açıklaması ve satış yazısı | ChatGPT ve Claude ile müşteriye faydayı anlatan açıklama; arama sonuçlarında öne çıkmak için anahtar kelimeli başlık. | 9 dk |
-| 9.3 | Pazaryeri ürün görselleri: Trendyol, Hepsiburada, Amazon | Ana görselde sade arka plan, ürünün kadrajı doldurması, yazı ve filigran sınırlamaları gibi ortak kurallar; güncel kuralların satıcı panelinden kontrolü. | 8 dk |
-| 9.4 | Kampanya içerikleri: indirimler ve özel günler | İndirim ve ücretsiz kargo duyuruları; Anneler Günü, Efsane Kasım, Black Friday ve yılbaşı gibi dönemler; yıllık kampanya takvimi. | 8 dk |
-| 9.5 | Gerçek müşteri yorumlarını görsel ve videoya çevirmek | Müşteri izniyle ve kişisel bilgileri çıkarılarak yorum görseli ve kısa video hazırlama; sahte yorum üretilmemesi. | 8 dk |
-| 9.6 | Uygulama: bir ürünün tam içerik paketi | Bir ürün için açıklama, pazaryeri görseli, 2 gönderi, 1 animasyon ve 1 kısa videonun hazırlanması. | 10 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 9.1 | E-ticarette hangi içerikler satar? | Ürün tanıtımı, kampanya ve güven içerikleri (müşteri yorumu, paketleme, sahne arkası); içerik dengesi. | — | 7 dk |
+| 9.2 | Ürün açıklaması ve satış yazısı | ChatGPT ve Claude ile müşteriye faydayı anlatan açıklama; arama sonuçlarında öne çıkmak için anahtar kelimeli başlık. | — | 9 dk |
+| 9.3 | Pazaryeri ürün görselleri: Trendyol, Hepsiburada, Amazon | Ana görselde sade arka plan, ürünün kadrajı doldurması, yazı ve filigran sınırlamaları gibi ortak kurallar; güncel kuralların satıcı panelinden kontrolü. | — | 8 dk |
+| 9.4 | Kampanya içerikleri: indirimler ve özel günler | İndirim ve ücretsiz kargo duyuruları; Anneler Günü, Efsane Kasım, Black Friday ve yılbaşı gibi dönemler; yıllık kampanya takvimi. | — | 8 dk |
+| 9.5 | Gerçek müşteri yorumlarını görsel ve videoya çevirmek | Müşteri izniyle ve kişisel bilgileri çıkarılarak yorum görseli ve kısa video hazırlama; sahte yorum üretilmemesi. | — | 8 dk |
+| 9.6 | Uygulama: bir ürünün tam içerik paketi | Bir ürün için açıklama, pazaryeri görseli, 2 gönderi, 1 animasyon ve 1 kısa videonun hazırlanması. | — | 10 dk |
 
 **Uygulama:** Örnek markanın bir ürünü için satışa hazır tam içerik paketi.
 
@@ -247,15 +280,15 @@ E-ticaret yapan katılımcılar için ürün sayfası, pazaryeri ve kampanya iç
 
 Yapay zekânın diğer uygulamalara nasıl bağlandığı ve tekrar eden içerik işlerinin her seferinde elle yapılmadan nasıl çalıştırıldığı öğretilir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 10.1 | Otomasyon nedir? | "Şu olunca bunu yap" mantığı: tetikleyici, iş ve sonuç; günlük hayattan ve içerik üretiminden örnekler. | 7 dk |
-| 10.2 | Yapay zekâ diğer uygulamalara nasıl bağlanır? | Bağlayıcılar ve MCP'nin sade anlatımı: yapay zekâ için ortak bir bağlantı girişi (USB girişi benzetmesi); verilen izinler. | 7 dk |
-| 10.3 | Zamanlanmış görevler | ChatGPT ve Claude'a her pazartesi haftalık içerik planı hazırlatma; görevi durdurma ve değiştirme. | 9 dk |
-| 10.4 | Claude Cowork ile klasördeki fotoğrafları toplu düzenletmek | Claude'a bilgisayardaki bir klasörde çalışma izni verme; ürün fotoğraflarını adlandırma, klasörlere ayırma ve sosyal medya ölçüsüne getirme. | 8 dk |
-| 10.5 | Excel ürün listesinden toplu içerik | Listedeki her ürün için gönderi metni ve görsel hazırlatma; sonuçları tek klasörde toplama. | 9 dk |
-| 10.6 | Canlı içerik takvimi panosu | Claude ile her açıldığında güncel bilgiyi gösteren içerik takvimi ve takip panosu (Live Artifact). | 8 dk |
-| 10.7 | Paylaşımları ileri tarihe planlamak: Meta Business Suite | Hazırlanan gönderi, hikâye ve Reels'leri Instagram ve Facebook'ta ileri tarihe planlama. | 7 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 10.1 | Otomasyon nedir? | "Şu olunca bunu yap" mantığı: tetikleyici, iş ve sonuç; günlük hayattan ve içerik üretiminden örnekler. | — | 7 dk |
+| 10.2 | Yapay zekâ diğer uygulamalara nasıl bağlanır? | Bağlayıcılar ve MCP'nin sade anlatımı: yapay zekâ için ortak bir bağlantı girişi (USB girişi benzetmesi); verilen izinler. | Aynı | 7 dk |
+| 10.3 | Zamanlanmış görevler | ChatGPT ve Claude'a her pazartesi haftalık içerik planı hazırlatma; görevi durdurma ve değiştirme. | Benzer | 9 dk |
+| 10.4 | Claude Cowork ile klasördeki fotoğrafları toplu düzenletmek | Claude'a bilgisayardaki bir klasörde çalışma izni verme; ürün fotoğraflarını adlandırma, klasörlere ayırma ve sosyal medya ölçüsüne getirme. | Benzer | 8 dk |
+| 10.5 | Excel ürün listesinden toplu içerik | Listedeki her ürün için gönderi metni ve görsel hazırlatma; sonuçları tek klasörde toplama. | Benzer | 9 dk |
+| 10.6 | Canlı içerik takvimi panosu | Claude ile her açıldığında güncel bilgiyi gösteren içerik takvimi ve takip panosu (Live Artifact). | Benzer | 8 dk |
+| 10.7 | Paylaşımları ileri tarihe planlamak: Meta Business Suite | Hazırlanan gönderi, hikâye ve Reels'leri Instagram ve Facebook'ta ileri tarihe planlama. | — | 7 dk |
 
 **Uygulama:** Her hafta içerik planı hazırlayan, takvime işleyen ve paylaşımları planlayan bir içerik akışı kurmak.
 
@@ -265,13 +298,13 @@ Yapay zekânın diğer uygulamalara nasıl bağlandığı ve tekrar eden içerik
 
 Yapay zekâ ile içerik üretirken kişisel verilerin korunması, telif, ses ve yüz hakları, reklam kuralları ve maliyet konuları ele alınır.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| 11.1 | Yapay zekâya ne verilir, ne verilmez? | Müşteri kimlik, telefon ve adres bilgileri, şifreler ve banka bilgileri gibi paylaşılmaması gerekenler; bağlayıcı izinlerini sınırlandırma. | 6 dk |
-| 11.2 | KVKK: müşteri bilgilerini korumak | 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun temel kuralları; müşteri listeleri; kampanya mesajlarında izin ve İleti Yönetim Sistemi (İYS). | 7 dk |
-| 11.3 | Telif: görsel, müzik, ses, yüz ve logo | Başkasının görseli, müziği ve yazı tipi; araçların ticari kullanım koşulları; yalnızca izin verilen sesin klonlanması; ünlü kişi ve marka taklidi; yapay zekâ ile yapılan logoda tescil öncesi benzerlik araştırması. | 9 dk |
-| 11.4 | Yapay zekâ etiketi ve reklam kuralları | Instagram, TikTok ve YouTube'un yapay zekâ içerik etiketleri; ürünü olduğundan farklı gösteren görsel ve sahte yorumun riskleri; reklamın açıkça belirtilmesi kuralı. | 7 dk |
-| 11.5 | Maliyet: aylık bütçe ve araç seçimi | Araçların paket ve kredi maliyetleri; ücretsiz seçenekler; ihtiyaca göre en az araçla çalışma. | 6 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 11.1 | Yapay zekâya ne verilir, ne verilmez? | Müşteri kimlik, telefon ve adres bilgileri, şifreler ve banka bilgileri gibi paylaşılmaması gerekenler; bağlayıcı izinlerini sınırlandırma. | Aynı | 6 dk |
+| 11.2 | KVKK: müşteri bilgilerini korumak | 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun temel kuralları; müşteri listeleri; kampanya mesajlarında izin ve İleti Yönetim Sistemi (İYS). | Aynı | 7 dk |
+| 11.3 | Telif: görsel, müzik, ses, yüz ve logo | Başkasının görseli, müziği ve yazı tipi; araçların ticari kullanım koşulları; yalnızca izin verilen sesin klonlanması; ünlü kişi ve marka taklidi; yapay zekâ ile yapılan logoda tescil öncesi benzerlik araştırması. | — | 9 dk |
+| 11.4 | Yapay zekâ etiketi ve reklam kuralları | Instagram, TikTok ve YouTube'un yapay zekâ içerik etiketleri; ürünü olduğundan farklı gösteren görsel ve sahte yorumun riskleri; reklamın açıkça belirtilmesi kuralı. | — | 7 dk |
+| 11.5 | Maliyet: aylık bütçe ve araç seçimi | Araçların paket ve kredi maliyetleri; ücretsiz seçenekler; ihtiyaca göre en az araçla çalışma. | Benzer | 6 dk |
 
 **Uygulama:** Paylaşım öncesi kullanılacak KVKK, telif ve reklam kontrol listesini hazırlamak.
 
@@ -281,11 +314,11 @@ Yapay zekâ ile içerik üretirken kişisel verilerin korunması, telif, ses ve 
 
 Katılımcı, eğitim boyunca öğrendiklerini tek bir projede birleştirir.
 
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Süre |
-|---|---|---|---|
-| F.1 | Proje tanımı ve marka bilgileri | Kendi markasını ya da örnek markayı seçme; 1 aylık hedefleri belirleme. | 5 dk |
-| F.2 | Baştan sona 1 aylık içerik paketi | Logo ve maskot, 12 gönderi, 4 animasyon veya kısa video, içerik takvimi ve 1 otomasyonun eğitimde öğrenilen adımlarla üretilmesi. | 20 dk |
-| F.3 | Kontrol listesi ve sonraki adımlar | Paylaşım öncesi son kontrol ve eğitim sonrası gelişim önerileri. | 5 dk |
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| F.1 | Proje tanımı ve marka bilgileri | Kendi markasını ya da örnek markayı seçme; 1 aylık hedefleri belirleme. | — | 5 dk |
+| F.2 | Baştan sona 1 aylık içerik paketi | Logo ve maskot, 12 gönderi, 4 animasyon veya kısa video, içerik takvimi ve 1 otomasyonun eğitimde öğrenilen adımlarla üretilmesi. | — | 20 dk |
+| F.3 | Kontrol listesi ve sonraki adımlar | Paylaşım öncesi son kontrol ve eğitim sonrası gelişim önerileri. | — | 5 dk |
 
 **Final uygulaması:** Katılımcılar, kendi markaları veya örnek marka için; logosu ve maskotu oluşturulmuş, 12 gönderi ile 4 animasyon veya kısa videodan oluşan, içerik takvimine işlenmiş ve en az bir otomasyonla desteklenen 1 aylık sosyal medya içerik paketini, montaj yapmadan tamamen yapay zekâ araçlarıyla üreteceklerdir.
 
