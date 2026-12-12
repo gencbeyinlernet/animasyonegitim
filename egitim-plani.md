@@ -1,4 +1,4 @@
-# Tek Kişilik Stüdyo: Yapay Zekâ ile Tasarım, Animasyon, Video Üretimi ve Sosyal Medya Yönetimi
+# Tek Kişilik Stüdyo: Yapay Zekâ ile Tasarım, Animasyon, Video Üretimi ve Sosyal Medya İçerik Tasarımı
 
 _Aşağıdaki program; yaklaşık 10 saat 12 dakika sürecek, 79 dersten oluşan bir video eğitim olarak hazırlanmıştır. ChatGPT, Claude ve yapay zekâ görsel, video ve ses araçları birlikte kullanılır; yapay zekâ ajanları eğitimiyle ortak olan konular bu eğitimin amacına göre uyarlanarak eklenmiştir. Eğitim en basit seviyede anlatılır, ön bilgi gerektirmez ve montaj yapılmaz._
 
