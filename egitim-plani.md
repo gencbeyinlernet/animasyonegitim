@@ -1,24 +1,24 @@
 # Yapay Zekâ ile Görsel Tasarım, Animasyon ve Video Üretimi Eğitim Programı
 
-_Aşağıdaki program; yaklaşık 10 saat sürecek, 76 dersten oluşan bir video eğitim olarak hazırlanmıştır. ChatGPT, Claude ve yapay zekâ görsel, video ve ses araçları birlikte kullanılır; yapay zekâ ajanları eğitimiyle ortak olan konular bu eğitimin amacına göre uyarlanarak eklenmiştir. Eğitim en basit seviyede anlatılır, ön bilgi gerektirmez ve montaj yapılmaz._
+_Aşağıdaki program; yaklaşık 10 saat 12 dakika sürecek, 79 dersten oluşan bir video eğitim olarak hazırlanmıştır. ChatGPT, Claude ve yapay zekâ görsel, video ve ses araçları birlikte kullanılır; yapay zekâ ajanları eğitimiyle ortak olan konular bu eğitimin amacına göre uyarlanarak eklenmiştir. Eğitim en basit seviyede anlatılır, ön bilgi gerektirmez ve montaj yapılmaz._
 
 ## Eğitimin Amacı
 
-Bu eğitim programının amacı; katılımcıların ChatGPT, Claude ve yapay zekâ görsel, video ve ses araçlarını birlikte kullanarak sosyal medya ve e-ticaret için logo, gönderi, animasyon ve kısa video üretebilmelerini; bu üretimi kendi yerine düzenli çalışan otomasyonlarla destekleyebilmelerini sağlamaktır.
+Bu eğitim programının amacı; katılımcıların ChatGPT, Claude ve yapay zekâ görsel, video ve ses araçlarını birlikte kullanarak sosyal medya ve e-ticaret için logo, gönderi, animasyon, kısa video ve web sitesi üretebilmelerini; bu üretimi kendi yerine düzenli çalışan otomasyonlarla destekleyebilmelerini sağlamaktır.
 
-Eğitim boyunca yapay zekânın ne olduğu ve yazı, görsel, video ve ses üreten sistemlerin nasıl çalıştığı sade bir dille anlatılır. Katılımcılar marka kimliği oluşturmayı, ürün fotoğraflarını profesyonel hâle getirmeyi, görselleri hareketlendirmeyi, konuşan marka maskotu yapmayı ve montaj programı kullanmadan kısa video üretmeyi uygulamalı olarak öğrenir. Ayrıca otomasyonun nasıl kurulduğunu ve içerik üretirken KVKK, telif ve reklam kurallarına nasıl uyulacağını öğrenir.
+Eğitim boyunca yapay zekânın ne olduğu ve yazı, görsel, video ve ses üreten sistemlerin nasıl çalıştığı sade bir dille anlatılır. Katılımcılar marka kimliği oluşturmayı, ürün fotoğraflarını profesyonel hâle getirmeyi, görselleri hareketlendirmeyi, konuşan marka maskotu yapmayı ve montaj programı kullanmadan kısa video üretmeyi ve kod yazmadan web sitesi kurup yayınlamayı uygulamalı olarak öğrenir. Ayrıca otomasyonun nasıl kurulduğunu ve içerik üretirken KVKK, telif ve reklam kurallarına nasıl uyulacağını öğrenir.
 
 ## Eğitim Bilgileri
 
 | Başlık | Bilgi |
 |---|---|
 | Format | Kayıtlı video eğitim |
-| Toplam süre | 10 saat (600 dakika) |
-| Ders sayısı | 76 ders; her ders 5–12 dakika |
-| Bölüm sayısı | Giriş, 11 modül ve final projesi |
+| Toplam süre | 10 saat 12 dakika (612 dakika) |
+| Ders sayısı | 79 ders; her ders 5–12 dakika |
+| Bölüm sayısı | Giriş ve 12 modül |
 | Seviye | Başlangıç; ön bilgi gerekmez |
 | Hedef kitle | Sosyal medyada içerik üretmek isteyen herkes; özellikle e-ticaret yapanlar, küçük işletme sahipleri ve girişimciler |
-| Kullanılan araçlar | ChatGPT, Claude, Gemini, Google Flow, Canva, Kling, ElevenLabs, Suno, HeyGen, Meta Business Suite |
+| Kullanılan araçlar | ChatGPT, Claude, Gemini, Google Flow, Canva, Kling, ElevenLabs, Suno, HeyGen, Lovable, Meta Business Suite |
 | Örnek marka | Tüm derslerde tek bir örnek marka kullanılır (önerilen: el yapımı sabun markası) |
 
 ## Eğitim Yaklaşımı ve Anlatım Kuralları
@@ -40,16 +40,17 @@ Eğitim boyunca yapay zekânın ne olduğu ve yazı, görsel, video ve ses üret
 | Claude | Yazı, marka hafızası, animasyon ve şablonlar (Artifacts), Cowork ile otomasyon, Code ile video birleştirme | Cowork ve Code için ücretli paket gerekir. |
 | Gemini (Nano Banana) | Var olan fotoğrafı bozmadan düzenleme, ürün ve karakter görselleri | Gelişmiş görsel modeli ücretli pakettedir. |
 | Google Flow | Yazıdan sesli video klip üretimi | Günlük ücretsiz kredi verir; modeller sık değişir. |
-| Canva | Sosyal medya tasarımı, marka kiti, arka plan silme, tasarımı hareketlendirme, fotoğraftan video | Yazıdan video ve bazı yapay zekâ araçları Pro pakettedir. |
+| Canva | Sosyal medya tasarımı, marka kiti, arka plan silme, tasarımı hareketlendirme, fotoğraftan video, web sitesi | Yazıdan video, bazı yapay zekâ araçları ve kendi alan adıyla site Pro pakettedir. |
 | Kling | Fotoğraftan video, maskot animasyonu, dudak senkronu | Ücretsiz kredi sınırlıdır. |
 | ElevenLabs | Türkçe seslendirme | Ticari kullanım için ücretli paket gerekir. |
 | Suno | Videolar için müzik üretimi | Ticari kullanım hakkı yalnızca ücretli paketle indirilen şarkılarda vardır. |
 | HeyGen | Konuşan avatar ve konuşan maskot videoları, Türkçe ses | Ücretsiz kullanım sınırlıdır. |
+| Lovable | Türkçe tarif yazarak web sitesi yaptırma ve yayınlama | Ücretsiz pakette lovable.app adresiyle yayınlanır; kendi alan adı için ücretli paket gerekir. |
 | Meta Business Suite | Instagram ve Facebook paylaşımlarını ileri tarihe planlama | Ücretsizdir. |
 
 ## Yapay Zekâ Ajanları Eğitimiyle Ortak Konular
 
-Bu eğitimin 600 dakikasının 152 dakikası (yaklaşık %25) daha önce hazırlanan yapay zekâ ajanları eğitimiyle ortaktır; kalan 448 dakika (yaklaşık %75) yeni konudur. Ders akışı tablolarındaki "Ortak" sütunu her dersin durumunu gösterir: "Aynı" konusu ve anlatımı aynı olan, "Benzer" aynı özelliği farklı örnekle anlatan dersleri belirtir.
+Bu eğitimin 612 dakikasının 179 dakikası (yaklaşık %29) daha önce hazırlanan yapay zekâ ajanları eğitimiyle ortaktır; kalan 433 dakika (yaklaşık %71) yeni konudur. Ders akışı tablolarındaki "Ortak" sütunu her dersin durumunu gösterir: "Aynı" konusu ve anlatımı aynı olan, "Benzer" aynı özelliği farklı örnekle anlatan dersleri belirtir.
 
 ### Konusu ve anlatımı aynı olan dersler (33 dk)
 
@@ -58,10 +59,10 @@ Bu eğitimin 600 dakikasının 152 dakikası (yaklaşık %25) daha önce hazırl
 | 1.5 | Sohbet eden yapay zekâ ile iş yapan yapay zekâ (ajan) | Modül 1: Sohbet botu ile ajan arasındaki fark | 7 dk |
 | 1.6 | Yapay zekâ da yanılır | Modül 1: Halüsinasyon ve doğrulama sorumluluğu | 6 dk |
 | 10.2 | Yapay zekâ diğer uygulamalara nasıl bağlanır? | Modül 5: MCP ve connector | 7 dk |
-| 11.1 | Yapay zekâya ne verilir, ne verilmez? | Modül 10: Yapay zekâya hangi verilerin verilebileceği | 6 dk |
-| 11.2 | KVKK: müşteri bilgilerini korumak | Modül 10: KVKK ve veri sorumlusunun yükümlülükleri | 7 dk |
+| 12.1 | Yapay zekâya ne verilir, ne verilmez? | Modül 10: Yapay zekâya hangi verilerin verilebileceği | 6 dk |
+| 12.2 | KVKK: müşteri bilgilerini korumak | Modül 10: KVKK ve veri sorumlusunun yükümlülükleri | 7 dk |
 
-### Aynı özellik, farklı örnek (119 dk)
+### Aynı özellik, farklı örnek (146 dk)
 
 | No | Bu eğitimdeki ders | Ajan eğitimindeki karşılığı | Süre |
 |---|---|---|---|
@@ -78,17 +79,22 @@ Bu eğitimin 600 dakikasının 152 dakikası (yaklaşık %25) daha önce hazırl
 | 10.4 | Claude Cowork ile klasördeki fotoğrafları toplu düzenletmek | Modül 5: Cowork ile klasörde çalışma | 8 dk |
 | 10.5 | Excel ürün listesinden toplu içerik | Modül 6: Excel dosyalarından otomatik rapor | 9 dk |
 | 10.6 | Canlı içerik takvimi panosu | Modül 6: Live Artifacts ile canlı paneller | 8 dk |
-| 11.5 | Maliyet: aylık bütçe ve araç seçimi | Modül 10: Abonelik ve araç maliyetleri | 6 dk |
+| 11.1 | Web sitesi nasıl çalışır? | Modül 8: Hosting, domain, DNS ve SSL kavramları | 6 dk |
+| 11.3 | Claude ile tek sayfalık kampanya sayfası | Modül 4: Artifacts | 8 dk |
+| 11.5 | Alan adı almak ve siteye bağlamak | Modül 8: Domain ve DNS ayarları | 7 dk |
+| 11.6 | Siteyi yayınlamak, güncellemek ve Google'da görünmek | Modül 8: Uygulamayı yayımlama ve yayın sonrası güncelleme | 6 dk |
+| 12.5 | Maliyet: aylık bütçe ve araç seçimi | Modül 10: Abonelik ve araç maliyetleri | 6 dk |
 
-### Tamamen yeni konular (448 dk)
+### Tamamen yeni konular (433 dk)
 
 - Modül 5 — Yapay Zekâ ile Görsel Üretimi (tamamı)
 - Modül 7 — Animasyon (7.2 hariç tamamı)
 - Modül 8 — Yapay Zekâ ile Video Üretimi (8.8 hariç tamamı)
 - Modül 9 — E-Ticaret İçin İçerik (tamamı)
 - 4.1–4.5 — Marka kimliği, logo, renk paleti, marka kiti ve maskot
-- 11.3 ve 11.4 — Telif, ses ve yüz hakları; yapay zekâ etiketi ve reklam kuralları
-- ChatGPT görsel üretimi, Gemini, Google Flow, Kling, ElevenLabs, Suno, HeyGen ve Meta Business Suite kullanımı
+- 12.3 ve 12.4 — Telif, ses ve yüz hakları; yapay zekâ etiketi ve reklam kuralları
+- 11.2 ve 11.4 — Site kurma yolları ve Lovable ile yapay zekâya site yaptırma
+- ChatGPT görsel üretimi, Gemini, Google Flow, Kling, ElevenLabs, Suno, HeyGen, Lovable ve Meta Business Suite kullanımı
 
 ## Eğitim Süre Planı
 
@@ -105,9 +111,9 @@ Bu eğitimin 600 dakikasının 152 dakikası (yaklaşık %25) daha önce hazırl
 | Modül 8 — Yapay Zekâ ile Video Üretimi | 75 dk | 9 |
 | Modül 9 — E-Ticaret İçin İçerik | 50 dk | 6 |
 | Modül 10 — Otomasyon: Yapay Zekâ Senin Yerine Çalışsın | 55 dk | 7 |
-| Modül 11 — Güvenlik, KVKK, Telif ve Etik | 35 dk | 5 |
-| Final Projesi | 30 dk | 3 |
-| **Toplam** | **600 dk** | **76** |
+| Modül 11 — Web Sitesi Kurmak ve Yayınlamak | 42 dk | 6 |
+| Modül 12 — Güvenlik, KVKK, Telif ve Etik | 35 dk | 5 |
+| **Toplam** | **612 dk** | **79** |
 
 ## Giriş (10 dk)
 
@@ -116,7 +122,7 @@ Eğitimin amacı, kullanılacak araçlar ve eğitim sonunda ortaya çıkacak ça
 | No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
 |---|---|---|---|---|
 | 0.1 | Hoş geldin: bu eğitimde ne yapacağız? | Eğitimin amacı, kimler için hazırlandığı, modüllerin sırası ve kullanılacak araçlara kısa bir bakış. | — | 5 dk |
-| 0.2 | Eğitim bittiğinde elinde ne olacak? | Final projesinde üretilecek logo, maskot, gönderi, animasyon ve videoların gösterilmesi; örnek markanın tanıtılması. | — | 5 dk |
+| 0.2 | Eğitim bittiğinde elinde ne olacak? | Eğitim boyunca üretilecek logo, maskot, gönderi, animasyon, video ve web sitesi örneklerinin gösterilmesi; örnek markanın tanıtılması. | — | 5 dk |
 
 ## Modül 1 — Yapay Zekâyı Anlamak (45 dk)
 
@@ -294,35 +300,38 @@ Yapay zekânın diğer uygulamalara nasıl bağlandığı ve tekrar eden içerik
 
 **Modül çıktısı:** Katılımcı, otomasyonun nasıl kurulduğunu anlayacak ve kendi yerine düzenli çalışan bir içerik otomasyonu kurabilecektir.
 
-## Modül 11 — Güvenlik, KVKK, Telif ve Etik (35 dk)
+## Modül 11 — Web Sitesi Kurmak ve Yayınlamak (42 dk)
+
+Markanın web sitesi kod yazmadan yapay zekâya yaptırılır; eğitimde üretilen görsel ve videolar siteye eklenir, alan adı bağlanır ve site internette yayınlanır.
+
+| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
+|---|---|---|---|---|
+| 11.1 | Web sitesi nasıl çalışır? | Alan adı (domain), barındırma (hosting) ve güvenli bağlantının (SSL) sade anlatımı; bir sitenin internette nasıl açıldığı. | Benzer | 6 dk |
+| 11.2 | Hangi yolla site kurmalı? | Yapay zekâ ile site üreten araçlar (Lovable), tasarım aracıyla site (Canva) ve hazır e-ticaret altyapıları; ihtiyaca göre seçim. | — | 5 dk |
+| 11.3 | Claude ile tek sayfalık kampanya sayfası | Ürün, indirim bilgisi ve WhatsApp sipariş düğmesi olan kampanya sayfasını Claude'a yaptırma ve link ile paylaşma. | Benzer | 8 dk |
+| 11.4 | Yapay zekâ ile marka sitesi oluşturmak: Lovable | Türkçe tarif yazarak ana sayfa, ürünler, hakkımızda ve iletişim sayfalarından oluşan site yaptırma; eğitimde üretilen görsel ve videoları ekleme; değişiklikleri sohbetle isteme. | — | 10 dk |
+| 11.5 | Alan adı almak ve siteye bağlamak | Alan adı seçme ve satın alma (.com, .com.tr); alan adını Lovable veya Canva sitesine bağlama; bunun için gereken ücretli paket. | Benzer | 7 dk |
+| 11.6 | Siteyi yayınlamak, güncellemek ve Google'da görünmek | Siteyi yayına alma, değişiklikleri güncelleme, siteyi Google Search Console ile Google'a tanıtma ve linki Instagram biyografisine ekleme. | Benzer | 6 dk |
+
+**Uygulama:** Örnek marka için bir kampanya sayfası ve kendi alan adıyla yayında olan bir marka sitesi.
+
+**Modül çıktısı:** Katılımcı, kod yazmadan yapay zekâ ile markasının web sitesini kurup kendi alan adıyla yayınlayabilecektir.
+
+## Modül 12 — Güvenlik, KVKK, Telif ve Etik (35 dk)
 
 Yapay zekâ ile içerik üretirken kişisel verilerin korunması, telif, ses ve yüz hakları, reklam kuralları ve maliyet konuları ele alınır.
 
 | No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
 |---|---|---|---|---|
-| 11.1 | Yapay zekâya ne verilir, ne verilmez? | Müşteri kimlik, telefon ve adres bilgileri, şifreler ve banka bilgileri gibi paylaşılmaması gerekenler; bağlayıcı izinlerini sınırlandırma. | Aynı | 6 dk |
-| 11.2 | KVKK: müşteri bilgilerini korumak | 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun temel kuralları; müşteri listeleri; kampanya mesajlarında izin ve İleti Yönetim Sistemi (İYS). | Aynı | 7 dk |
-| 11.3 | Telif: görsel, müzik, ses, yüz ve logo | Başkasının görseli, müziği ve yazı tipi; araçların ticari kullanım koşulları; yalnızca izin verilen sesin klonlanması; ünlü kişi ve marka taklidi; yapay zekâ ile yapılan logoda tescil öncesi benzerlik araştırması. | — | 9 dk |
-| 11.4 | Yapay zekâ etiketi ve reklam kuralları | Instagram, TikTok ve YouTube'un yapay zekâ içerik etiketleri; ürünü olduğundan farklı gösteren görsel ve sahte yorumun riskleri; reklamın açıkça belirtilmesi kuralı. | — | 7 dk |
-| 11.5 | Maliyet: aylık bütçe ve araç seçimi | Araçların paket ve kredi maliyetleri; ücretsiz seçenekler; ihtiyaca göre en az araçla çalışma. | Benzer | 6 dk |
+| 12.1 | Yapay zekâya ne verilir, ne verilmez? | Müşteri kimlik, telefon ve adres bilgileri, şifreler ve banka bilgileri gibi paylaşılmaması gerekenler; bağlayıcı izinlerini sınırlandırma. | Aynı | 6 dk |
+| 12.2 | KVKK: müşteri bilgilerini korumak | 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun temel kuralları; müşteri listeleri; kampanya mesajlarında izin ve İleti Yönetim Sistemi (İYS). | Aynı | 7 dk |
+| 12.3 | Telif: görsel, müzik, ses, yüz ve logo | Başkasının görseli, müziği ve yazı tipi; araçların ticari kullanım koşulları; yalnızca izin verilen sesin klonlanması; ünlü kişi ve marka taklidi; yapay zekâ ile yapılan logoda tescil öncesi benzerlik araştırması. | — | 9 dk |
+| 12.4 | Yapay zekâ etiketi ve reklam kuralları | Instagram, TikTok ve YouTube'un yapay zekâ içerik etiketleri; ürünü olduğundan farklı gösteren görsel ve sahte yorumun riskleri; reklamın açıkça belirtilmesi kuralı. | — | 7 dk |
+| 12.5 | Maliyet: aylık bütçe ve araç seçimi | Araçların paket ve kredi maliyetleri; ücretsiz seçenekler; ihtiyaca göre en az araçla çalışma. | Benzer | 6 dk |
 
 **Uygulama:** Paylaşım öncesi kullanılacak KVKK, telif ve reklam kontrol listesini hazırlamak.
 
 **Modül çıktısı:** Katılımcı, ürettiği içeriği paylaşmadan önce KVKK, telif ve reklam kurallarına göre kontrol edebilecektir.
-
-## Final Projesi (30 dk)
-
-Katılımcı, eğitim boyunca öğrendiklerini tek bir projede birleştirir.
-
-| No | Ders | Ne anlatılır, ekranda ne gösterilir? | Ortak | Süre |
-|---|---|---|---|---|
-| F.1 | Proje tanımı ve marka bilgileri | Kendi markasını ya da örnek markayı seçme; 1 aylık hedefleri belirleme. | — | 5 dk |
-| F.2 | Baştan sona 1 aylık içerik paketi | Logo ve maskot, 12 gönderi, 4 animasyon veya kısa video, içerik takvimi ve 1 otomasyonun eğitimde öğrenilen adımlarla üretilmesi. | — | 20 dk |
-| F.3 | Kontrol listesi ve sonraki adımlar | Paylaşım öncesi son kontrol ve eğitim sonrası gelişim önerileri. | — | 5 dk |
-
-**Final uygulaması:** Katılımcılar, kendi markaları veya örnek marka için; logosu ve maskotu oluşturulmuş, 12 gönderi ile 4 animasyon veya kısa videodan oluşan, içerik takvimine işlenmiş ve en az bir otomasyonla desteklenen 1 aylık sosyal medya içerik paketini, montaj yapmadan tamamen yapay zekâ araçlarıyla üreteceklerdir.
-
-**Modül çıktısı:** Katılımcı, bir markanın aylık sosyal medya içeriğini planlayıp yapay zekâ ile üretebilecek ve bu süreci otomasyonla destekleyebilecektir.
 
 ## Eğitim Sonunda Katılımcılar
 
@@ -336,6 +345,7 @@ Katılımcı, eğitim boyunca öğrendiklerini tek bir projede birleştirir.
 - Montaj programı kullanmadan seslendirmeli ve müzikli kısa video üretebilecek,
 - E-ticaret ürünleri için açıklama, pazaryeri görseli ve kampanya içeriği hazırlayabilecek,
 - Yapay zekâyı diğer uygulamalara bağlayarak içerik otomasyonu kurabilecek,
+- Kod yazmadan, yapay zekâ ile markasının web sitesini kurup kendi alan adıyla yayınlayabilecek,
 - Ürettiği içerikleri KVKK, telif ve reklam kurallarına göre kontrol edebilecektir.
 
 ## Ek — Örnek İstek Şablonları
@@ -366,12 +376,13 @@ Katılımcı, eğitim boyunca öğrendiklerini tek bir projede birleştirir.
 
 ## Çekim Öncesi Kontrol Listesi
 
-- Araçların paket, kredi ve fiyat bilgileri sık değişir; 2.2 ve 11.5 dersleri çekimden hemen önce güncel bilgilerle hazırlanmalıdır.
+- Araçların paket, kredi ve fiyat bilgileri sık değişir; 2.2 ve 12.5 dersleri çekimden hemen önce güncel bilgilerle hazırlanmalıdır.
 - Google Flow'daki video modelleri sık değişir; çekim günü hangi modelin ücretsiz kredilerle kullanılabildiği kontrol edilmelidir (8.3).
 - Canva'da yazıdan video ve fotoğraftan video özelliklerinin paket ve süre sınırları kontrol edilmelidir (7.3, 7.5).
 - ChatGPT'deki Canva uygulamasının ve zamanlanmış görevlerin hangi pakette olduğu kontrol edilmelidir (2.5, 10.3).
 - HeyGen ve Kling'de çizgi karakterin Türkçe konuşturulabildiği önceden denenmelidir (7.7).
-- ElevenLabs ve Suno'nun ticari kullanım koşulları çekim günündeki hâliyle anlatılmalıdır (8.5, 8.6, 11.3).
+- ElevenLabs ve Suno'nun ticari kullanım koşulları çekim günündeki hâliyle anlatılmalıdır (8.5, 8.6, 12.3).
 - Claude Code'un masaüstü uygulamasındaki kurulumu temiz bir Windows ve Mac bilgisayarda denenmelidir (8.8).
 - Pazaryerlerinin güncel görsel kuralları satıcı panellerinden kontrol edilmelidir (9.3).
+- Lovable ve Canva'da kendi alan adını bağlamanın hangi pakette olduğu ve .com.tr alan adı alma koşulları kontrol edilmelidir (11.5).
 - OpenAI'nin video aracı Sora 2026'da kapatıldığı için eğitime alınmamıştır; çekim öncesi durumu tekrar kontrol edilmelidir.
