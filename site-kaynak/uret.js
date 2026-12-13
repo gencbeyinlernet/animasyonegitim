@@ -51,6 +51,9 @@ const ikonKutu = (ad, renk) => ad ? (renk && renk[0] === '#'
 const liste = (a) => (Array.isArray(a) ? a : [a]);
 const ust = (s) => s.ust ? `<div class="s-ust">${md(s.ust)}</div>` : '';
 const bas = (s) => s.baslik ? `<h2>${md(s.baslik)}</h2>` : '';
+// Adım adım gösterim: en fazla ESIK öğeye kadar her öğe ayrı adımda gelir; fazlası sırayla kendiliğinden gelir
+const ESIK = 6;
+const adimA = (s, i, n) => (s.adim === false || n > ESIK ? ` style="--i:${i}"` : ` data-adim="${i + 1}" style="--i:${i}"`);
 const not = (s) => s.not ? `<div class="s-not">${ikon(s.notIkon || 'lightbulb')}<span>${md(s.not)}</span></div>` : '';
 
 // ---------- slayt türleri ----------
@@ -60,32 +63,32 @@ const TUR = {
     ${s.bilgi ? `<div class="kapak-bilgi">${md(s.bilgi)}</div>` : ''}`,
   bolum: (s) => `<div class="bolum-no">${esc(s.no)}</div><h2>${md(s.baslik)}</h2>
     <div class="bolum-meta">${s.sure ? `<span>${ikon('clock')}${esc(s.sure)} dakika</span>` : ''}${s.araclar ? `<span>${ikon('layers')}${md(s.araclar)}</span>` : ''}</div>`,
-  madde: (s) => `${ust(s)}${bas(s)}<ul class="maddeler${s.kucuk ? ' kucuk' : ''}">${liste(s.maddeler).map((m) =>
-    typeof m === 'string' ? `<li class="nokta"><span>${md(m)}</span></li>` : `<li>${ikonKutu(m.ikon, m.renk)}<span>${md(m.metin)}</span></li>`).join('')}</ul>${not(s)}`,
-  kartlar: (s) => `${ust(s)}${bas(s)}<div class="kartlar${s.sik ? ' sik' : ''}${s.yatay ? ' yatay' : ''}" style="--sutun:${s.sutun || 3}">${s.kartlar.map((k) =>
-    `<div class="kart${k.vurgu ? ' vurgu' : ''}">${ikonKutu(k.ikon, k.renk)}${s.yatay ? '<div>' : ''}<h3>${md(k.baslik)}</h3>${k.metin ? `<p>${md(k.metin)}</p>` : ''}${s.yatay ? '</div>' : ''}</div>`).join('')}</div>${not(s)}`,
+  madde: (s) => `${ust(s)}${bas(s)}<ul class="maddeler${s.kucuk ? ' kucuk' : ''}">${liste(s.maddeler).map((m, i, a) =>
+    typeof m === 'string' ? `<li class="nokta"${adimA(s, i, a.length)}><span>${md(m)}</span></li>` : `<li${adimA(s, i, a.length)}>${ikonKutu(m.ikon, m.renk)}<span>${md(m.metin)}</span></li>`).join('')}</ul>${not(s)}`,
+  kartlar: (s) => `${ust(s)}${bas(s)}<div class="kartlar${s.sik ? ' sik' : ''}${s.yatay ? ' yatay' : ''}" style="--sutun:${s.sutun || 3}">${s.kartlar.map((k, i, a) =>
+    `<div class="kart${k.vurgu ? ' vurgu' : ''}"${adimA(s, i, a.length)}>${ikonKutu(k.ikon, k.renk)}${s.yatay ? '<div>' : ''}<h3>${md(k.baslik)}</h3>${k.metin ? `<p>${md(k.metin)}</p>` : ''}${s.yatay ? '</div>' : ''}</div>`).join('')}</div>${not(s)}`,
   karsilastir: (s) => {
-    const taraf = (t, v) => `<div class="taraf${v ? ' vurgu' : ''}"><h3>${ikonKutu(t.ikon, t.renk)}${md(t.baslik)}</h3>${t.alt ? `<p class="taraf-alt">${md(t.alt)}</p>` : ''}
+    const taraf = (t, v, n) => `<div class="taraf${v ? ' vurgu' : ''}${n === 1 ? ' sol' : ' sag'}"${s.adim === false ? '' : ` data-adim="${n}"`}><h3>${ikonKutu(t.ikon, t.renk)}${md(t.baslik)}</h3>${t.alt ? `<p class="taraf-alt">${md(t.alt)}</p>` : ''}
       <ul>${liste(t.maddeler).map((m) => `<li>${ikon(t.isaret || 'check')}<span>${md(m)}</span></li>`).join('')}</ul>${t.ornek ? `<div class="ornek">${md(t.ornek)}</div>` : ''}</div>`;
-    return `${ust(s)}${bas(s)}<div class="karsilastir">${taraf(s.sol, s.solVurgu)}<div class="vs">${s.ortaIkon ? ikon(s.ortaIkon) : esc(s.orta || 'vs')}</div>${taraf(s.sag, s.sagVurgu !== false)}</div>${not(s)}`;
+    return `${ust(s)}${bas(s)}<div class="karsilastir">${taraf(s.sol, s.solVurgu, 1)}<div class="vs"${s.adim === false ? '' : ' data-adim="2"'}>${s.ortaIkon ? ikon(s.ortaIkon) : esc(s.orta || 'vs')}</div>${taraf(s.sag, s.sagVurgu !== false, 2)}</div>${not(s)}`;
   },
-  akis: (s) => `${ust(s)}${bas(s)}<div class="akis-adimlar">${s.adimlar.map((a, i) =>
-    `${i ? `<div class="ok">${ikon('arrow-right')}</div>` : ''}<div class="adim">${s.numarali === false ? '' : `<div class="adim-no">${String(i + 1).padStart(2, '0')}</div>`}${ikonKutu(a.ikon, a.renk)}<h3>${md(a.baslik)}</h3>${a.metin ? `<p>${md(a.metin)}</p>` : ''}</div>`).join('')}</div>
-    ${s.dongu ? `<div class="dongu">${ikon('repeat')}<span>${md(s.dongu)}</span></div>` : ''}${not(s)}`,
+  akis: (s) => `${ust(s)}${bas(s)}<div class="akis-adimlar">${s.adimlar.map((a, i, d) =>
+    `${i ? `<div class="ok"${adimA(s, i, d.length)}>${ikon('arrow-right')}</div>` : ''}<div class="adim"${adimA(s, i, d.length)}>${s.numarali === false ? '' : `<div class="adim-no">${String(i + 1).padStart(2, '0')}</div>`}${ikonKutu(a.ikon, a.renk)}<h3>${md(a.baslik)}</h3>${a.metin ? `<p>${md(a.metin)}</p>` : ''}</div>`).join('')}</div>
+    ${s.dongu ? `<div class="dongu"${s.adim === false || s.adimlar.length > ESIK ? '' : ` data-adim="${s.adimlar.length}"`}>${ikon('repeat')}<span>${md(s.dongu)}</span></div>` : ''}${not(s)}`,
   alinti: (s) => `${ust(s)}<div class="alinti-metin">${md(s.metin)}</div>${s.alt ? `<div class="alinti-alt">${md(s.alt)}</div>` : ''}`,
   gorsel: (s) => `${ust(s)}${bas(s)}<div class="gorsel-kap"><img src="${esc(s.src)}" alt="${esc(s.alt || duz(s.baslik))}"></div>${not(s)}`,
   tablo: (s) => `${ust(s)}${bas(s)}<table class="tablo-s${s.sik ? ' sik' : ''}${s.satirlar.length >= 7 ? ' cok' : ''}"><thead><tr>${s.basliklar.map((b) => `<th>${md(b)}</th>`).join('')}</tr></thead>
-    <tbody>${s.satirlar.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${not(s)}`,
+    <tbody>${s.satirlar.map((r, i, a) => `<tr${adimA(s, i, a.length)}>${r.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>${not(s)}`,
   istek: (s) => `${ust(s)}${bas(s)}<div class="istek-s${s.kucuk ? ' kucuk' : ''}"><div class="istek-ust"><i></i><i></i><i></i><b>${md(s.arac || 'Yapay zekâya yazılan istek')}</b></div>
     <div class="istek-govde"><p>${md(s.metin)}</p><span class="gonder">${ikon('send')}</span></div></div>${not(s)}`,
-  galeri: (s) => `${ust(s)}${bas(s)}<div class="galeri" style="--sutun:${s.sutun || 3}">${s.ogeler.map((o) =>
-    `<div class="cerceve${o.src ? '' : ' bos'}">${o.src ? `<img src="${esc(o.src)}" alt="" onerror="this.parentNode.classList.add('bos');this.remove()">` : ''}<span class="etiket-s">${md(o.etiket)}</span></div>`).join('')}</div>${not(s)}`,
+  galeri: (s) => `${ust(s)}${bas(s)}<div class="galeri" style="--sutun:${s.sutun || 3}">${s.ogeler.map((o, i, a) =>
+    `<div class="cerceve${o.src ? '' : ' bos'}"${adimA(s, i, a.length)}>${o.src ? `<img src="${esc(o.src)}" alt="" onerror="this.parentNode.classList.add('bos');this.remove()">` : ''}<span class="etiket-s">${md(o.etiket)}</span></div>`).join('')}</div>${not(s)}`,
   tahmin: (s) => `${ust(s)}${bas(s)}<div class="tahmin-cumle">${md(s.cumle)}<span class="bosluk"></span></div><div class="cubuklar">${s.secenekler.map((o, i) =>
-    `<div class="cubuk${i ? ' soluk' : ''}"><span>${md(o[0])}</span><div class="bar"><i style="width:${o[1]}%"></i></div><span class="yuzde">%${o[1]}</span></div>`).join('')}</div>${not(s)}`,
-  kareler: (s) => `${ust(s)}${bas(s)}<div class="kareler">${s.kareler.map((k, i) =>
-    `${i ? `<div class="ok">${ikon('arrow-right')}</div>` : ''}<div class="kare"><img src="${esc(k.src)}" alt="${esc(k.etiket)}"><span>${md(k.etiket)}</span></div>`).join('')}</div>${not(s)}`,
-  harita: (s) => `${ust(s)}${bas(s)}<div class="harita">${s.ogeler.map((o) => `<div class="${o.vurgu ? 'vurgu' : ''}"><b>${esc(o.no)}</b><span>${md(o.ad)}</span></div>`).join('')}</div>${not(s)}`,
-  etiketler: (s) => `${ust(s)}${bas(s)}<div class="etiketler-s">${s.ogeler.map((o) => `<span${o.startsWith('!') ? ' class="k"' : ''}>${md(o.replace(/^!/, ''))}</span>`).join('')}</div>${not(s)}`,
+    `<div class="cubuk${i ? ' soluk' : ''}" style="--i:${i}"><span>${md(o[0])}</span><div class="bar"><i style="width:${o[1]}%"></i></div><span class="yuzde">%${o[1]}</span></div>`).join('')}</div>${not(s)}`,
+  kareler: (s) => `${ust(s)}${bas(s)}<div class="kareler">${s.kareler.map((k, i, a) =>
+    `${i ? `<div class="ok"${adimA(s, i, a.length)}>${ikon('arrow-right')}</div>` : ''}<div class="kare"${adimA(s, i, a.length)}><img src="${esc(k.src)}" alt="${esc(k.etiket)}"><span>${md(k.etiket)}</span></div>`).join('')}</div>${not(s)}`,
+  harita: (s) => `${ust(s)}${bas(s)}<div class="harita">${s.ogeler.map((o, i) => `<div class="${o.vurgu ? 'vurgu' : ''}" style="--i:${i}"><b>${esc(o.no)}</b><span>${md(o.ad)}</span></div>`).join('')}</div>${not(s)}`,
+  etiketler: (s) => `${ust(s)}${bas(s)}<div class="etiketler-s">${s.ogeler.map((o, i) => `<span style="--i:${i}"${o.startsWith('!') ? ' class="k"' : ''}>${md(o.replace(/^!/, ''))}</span>`).join('')}</div>${not(s)}`,
   serbest: (s) => `${ust(s)}${bas(s)}${s.html}${not(s)}`,
 };
 
@@ -107,10 +110,13 @@ function sunumSayfasi(m, slaytlar) {
   const govde = slaytlar.map((s, i) => {
     const tur = TUR[s.tur];
     if (!tur) throw new Error(`${m.kod}: bilinmeyen slayt türü ${s.tur}`);
+    let html = tur(s);
+    const n = adimSayisi(html);
+    if (n) html = html.replace('<div class="s-not">', `<div class="s-not" data-adim="${n}">`);
     const koyu = s.zemin === 'koyu' || s.tur === 'kapak';
     const cls = ['slayt', 's-' + s.tur, s.zemin || (s.tur === 'kapak' ? 'koyu' : ''), s.ek || ''].filter(Boolean).join(' ');
     const alt = s.tur === 'kapak' ? '' : `<footer class="s-alt"><img src="../assets/${koyu || s.zemin === 'kirmizi' ? 'logo-beyaz' : 'logo'}.png" alt=""><span>${esc(EGITIM)} · ${esc(etiket)}</span><span class="s-no">${i + 1}</span></footer>`;
-    return `<section class="${cls}${i === 0 ? ' aktif' : ''}" id="s${i + 1}" data-ad="${esc(duz(s.ad || s.baslik || s.metin || ''))}">\n${tur(s)}\n${alt}\n</section>`;
+    return `<section class="${cls}${i === 0 ? ' aktif' : ''}" id="s${i + 1}" data-n="${n}" data-ad="${esc(duz(s.ad || s.baslik || s.metin || ''))}">\n${html}\n${alt}\n</section>`;
   }).join('\n');
   return ortakBas(`${m.etiket} Sunum · ${duz(m.baslik)}`, '../assets/sunum.css') + `<body class="sunum-govde">
 <div class="sahne" id="sahne">
@@ -120,6 +126,7 @@ ${govde}
 <nav class="kontroller" aria-label="Sunum denetimi">
   <a href="../index.html" title="Ana sayfa">${ikon('house')}</a>
   <a href="kilavuz.html" target="kilavuz" title="Çekim kılavuzu">${ikon('file-text')}Kılavuz</a>
+  <a href="konusmaci.html" target="konusmaci" title="Konuşmacı ekranı">${ikon('speech')}Konuşmacı</a>
   <button id="onceki" title="Önceki (←)">${ikon('arrow-right').replace('<svg', '<svg style="transform:scaleX(-1)"')}</button>
   <span class="sayac" id="sayac">1 / ${slaytlar.length}</span>
   <button id="sonraki" title="Sonraki (→ veya boşluk)">${ikon('arrow-right')}</button>
@@ -131,15 +138,92 @@ ${govde}
 `;
 }
 
+// ---------- konuşma ile slayt adımlarını eşleme ----------
+const adimSayisi = (html) => Math.max(0, ...[...html.matchAll(/data-adim="(\d+)"/g)].map((x) => +x[1]));
+const ISARET = /^\[(>+)\]\s*/;
+const temiz = (p) => String(p).replace(ISARET, '');
+const SIRA = /^(?:(?:Bir|İki|Üç|Dört|Beş|Altı|Yedi)\s*:|(?:Birinci|İkinci|Üçüncü|Dördüncü|Beşinci|Altıncı|Yedinci)(?:si|sü)?(?=[\s:,.]))/;
+function adimDagit(paras, n, tur) {
+  const P = paras.length;
+  if (!P) return [];
+  if (!n) return paras.map(() => 0);
+  if (paras.some((p) => ISARET.test(p))) {
+    let k = 0;
+    return paras.map((p) => { const x = String(p).match(ISARET); if (x) k = Math.min(n, k + x[1].length); return k; });
+  }
+  const sira = paras.map((p) => SIRA.test(p));
+  if (sira.filter(Boolean).length >= 2) {
+    let k = 0; const son = sira.lastIndexOf(true);
+    return paras.map((p, i) => { if (sira[i]) k = Math.min(n, k + 1); if (i > son) k = n; return k; });
+  }
+  if (tur === 'karsilastir' && paras.some((p) => /\b(sol|sağ)(da|daki|dakı)\b/i.test(p))) {
+    let k = 0, son = -1;
+    paras.forEach((p, i) => { if (/\b(sol|sağ)(da|daki)\b/i.test(p)) son = i; });
+    return paras.map((p, i) => {
+      if (/\bsol(da|daki)\b/i.test(p)) k = Math.max(k, 1);
+      if (/\bsağ(da|daki)\b/i.test(p)) k = 2;
+      if (i > son) k = n;
+      return k;
+    });
+  }
+  if (P > n) return paras.map((p, i) => Math.floor(i * n / (P - 1)));
+  return paras.map((p, i) => Math.ceil((i + 1) * n / P));
+}
+
+// Her paragraf, uygulama ve sonuç dalı bir "an" olur; her an sunumda bir slayt ve adıma karşılık gelir
+function anlarOlustur(m, slaytNo, nler) {
+  const anlar = [];
+  let bekleyen = [], seg = null;
+  const bitir = () => {
+    if (!seg) return;
+    const ad = adimDagit(seg.paras.map((c) => c.ham), seg.n, m.slaytlar[seg.slayt - 1].tur);
+    let onceki = 0;
+    seg.paras.forEach((c, i) => { c.adim = ad[i]; c.onceki = onceki; onceki = ad[i]; });
+    let k = 0;
+    seg.anlar.forEach((c) => { if (c.tur === 'soyle') k = c.adim; else c.adim = k; });
+    if (!seg.anlar.length) {
+      anlar.push({ tur: 'sessiz', ders: seg.ders, slayt: seg.slayt, adim: seg.n, notlar: bekleyen });
+      bekleyen = [];
+      seg.blok.sessiz = seg.n;
+    }
+    seg = null;
+  };
+  m.dersler.forEach((d, di) => {
+    d.akis.forEach((b) => {
+      const [tur, ic] = b;
+      if (tur === 'goster') { bitir(); const no = slaytNo[ic]; seg = { slayt: no, n: nler[no - 1], paras: [], anlar: [], ders: di, blok: b }; return; }
+      const son = anlar[anlar.length - 1];
+      const yeni = (c) => {
+        c.ders = di; c.notlar = bekleyen; bekleyen = [];
+        c.slayt = seg ? seg.slayt : (son ? son.slayt : 1);
+        if (!seg) c.adim = son ? son.adim : 0;
+        anlar.push(c); if (seg) seg.anlar.push(c); return c;
+      };
+      if (tur === 'soyle') { b.anlar = liste(ic).map((p) => { const c = yeni({ tur: 'soyle', ham: p }); if (seg) seg.paras.push(c); return c; }); }
+      else if (tur === 'yap') yeni({ tur: 'yap', yap: ic });
+      else if (tur === 'dal') yeni({ tur: 'dal', dal: ic });
+      else if (tur === 'sonuc' || tur === 'dikkat') { const n = { tur, metin: ic }; if (son && son.ders === di) son.notlar.push(n); else bekleyen.push(n); }
+      else if (tur === 'hazirlik') bekleyen.push({ tur, metin: ic });
+    });
+    bitir();
+  });
+  return anlar;
+}
+
 function blokHTML(b, slaytNo, m) {
   const [tur, icerik, ek] = b;
   switch (tur) {
-    case 'soyle': return `<div class="blok soyle"><div class="etiket">SÖYLE</div>${liste(icerik).map((p) => `<p>${md(p)}</p>`).join('')}</div>`;
+    case 'soyle': return `<div class="blok soyle"><div class="etiket">SÖYLE</div>${liste(icerik).map((p, i) => {
+      const c = b.anlar && b.anlar[i];
+      const fark = c && c.adim !== undefined && c.onceki !== undefined ? c.adim - c.onceki : 0;
+      return `<p>${fark > 0 ? `<span class="ileri" title="Sunumda ileri tuşuna bas">→ ${fark > 1 ? fark + ' kez ' : ''}ileri</span> ` : ''}${md(temiz(p))}</p>`;
+    }).join('')}</div>`;
     case 'goster': {
       const no = slaytNo[icerik];
       if (!no) throw new Error(`${m.kod}: slayt bulunamadı: ${icerik}`);
       const s = m.slaytlar[no - 1];
-      return `<div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#${no}" target="sunum">Slayt ${no} · ${esc(duz(s.ad || s.baslik || s.metin || ''))}</a>${ek ? `<div class="notlar">${md(ek)}</div>` : ''}</div>`;
+      const sessiz = b.sessiz ? `<div class="notlar">Konuşma yok: öğelerin hepsi için ${b.sessiz} kez ileri, sonra devam.</div>` : '';
+      return `<div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#${no}" target="sunum">Slayt ${no} · ${esc(duz(s.ad || s.baslik || s.metin || ''))}</a>${ek ? `<div class="notlar">${md(ek)}</div>` : ''}${sessiz}</div>`;
     }
     case 'yap': {
       const o = icerik;
@@ -186,7 +270,8 @@ function kilavuzSayfasi(m, slaytNo, onceki, sonraki) {
   <a href="../index.html"><img class="logo logo-dark" src="../assets/logo.png" alt="Novarge"><img class="logo logo-light" src="../assets/logo-beyaz.png" alt="Novarge"></a>
   <div class="baslik">${esc(m.etiket)} · ${md(m.baslik)}<small>Çekim kılavuzu · ${toplam} dakika · ${m.dersler.length} ders</small></div>
   <div class="araclar">
-    <a class="btn kirmizi" href="sunum.html" target="sunum">${ikon('monitor-play')}Sunumu aç</a>
+    <a class="btn kirmizi" href="konusmaci.html" target="konusmaci" title="Okuduğun metinle sunumu eş zamanlı ilerletir">${ikon('speech')}Konuşmacı ekranı</a>
+    <a class="btn" href="sunum.html" target="sunum">${ikon('monitor-play')}Sunum</a>
     <button class="btn" data-fs="-1" type="button" title="Yazıyı küçült">A−</button>
     <button class="btn" data-fs="1" type="button" title="Yazıyı büyüt">A+</button>
     <button class="btn" id="tema" type="button" title="Açık / koyu">${ikon('sun')}</button>
@@ -198,7 +283,7 @@ ${yan}
 <main class="icerik">
   <h1>${esc(m.etiket)}: ${md(m.baslik)}</h1>
   <p class="giris-metni">${md(m.ozet)}<br><b>Araçlar:</b> ${esc(m.araclar)} · <b>Süre:</b> ${toplam} dakika${kontrolToplam ? ` · <span class="kontrol">KONTROL ET</span> ${kontrolToplam} yer çekim günü güncel ekranda kontrol edilmeli` : ''}</p>
-  <div class="lejant"><span style="background:var(--b-soyle);color:var(--c-soyle);border:1px solid var(--line)">SÖYLE: aynen oku</span><span style="background:var(--b-yap);color:var(--c-yap)">YAP: ekranda uygula</span><span style="background:var(--b-goster);color:var(--c-goster)">GÖSTER: sunumda bu slaytı aç</span><span style="background:var(--b-sonuc);color:var(--c-sonuc)">BEKLENEN SONUÇ</span><span style="background:var(--b-dikkat);color:var(--c-dikkat)">DİKKAT</span></div>
+  <div class="lejant"><span style="background:var(--b-soyle);color:var(--c-soyle);border:1px solid var(--line)">SÖYLE: aynen oku</span><span class="ileri" style="font-size:13px">→ ileri: paragrafa başlarken sunumda ileri tuşuna bas</span><span style="background:var(--b-yap);color:var(--c-yap)">YAP: ekranda uygula</span><span style="background:var(--b-goster);color:var(--c-goster)">GÖSTER: sunumda bu slaytı aç</span><span style="background:var(--b-sonuc);color:var(--c-sonuc)">BEKLENEN SONUÇ</span><span style="background:var(--b-dikkat);color:var(--c-dikkat)">DİKKAT</span></div>
   ${hazirlik}
 ${dersHTML}
 ${kaynak}
@@ -211,6 +296,61 @@ ${gecis}
 `;
 }
 
+// ---------- konuşmacı ekranı ----------
+function konusmaciSayfasi(m, anlar) {
+  const notHTML = (n) => ({ tur: n.tur, html: n.tur === 'dikkat' || n.tur === 'hazirlik' ? liste(n.metin).map((x) => md(x)).join('<br>') : liste(n.metin).map((x) => md(x)).join('<br>') });
+  const veri = {
+    kod: m.kod, etiket: m.etiket, baslik: duz(m.baslik),
+    dersler: m.dersler.map((d) => ({ no: d.no, baslik: duz(d.baslik), sure: d.sure })),
+    slaytlar: m.slaytlar.map((s, i) => ({ ad: duz(s.ad || s.baslik || s.metin || ''), n: m.nler[i] })),
+    anlar: anlar.map((c) => {
+      const o = { t: c.tur, d: c.ders, s: c.slayt, a: c.adim, notlar: c.notlar.map(notHTML) };
+      if (c.tur === 'soyle') o.h = md(temiz(c.ham));
+      if (c.tur === 'yap') {
+        o.ekran = c.yap.ekran || '';
+        o.adimlar = (c.yap.adimlar || []).concat(c.yap.sonra || []).map((x) => md(x));
+        o.istekler = c.yap.istek ? liste(c.yap.istek).map((x) => typeof x === 'string' ? { baslik: 'Yazılacak istek', metin: x } : { baslik: x.baslik || 'Yazılacak istek', metin: x.metin }) : [];
+      }
+      if (c.tur === 'dal') o.dal = c.dal.map((x) => ({ kosul: md(x.kosul), h: liste(x.soyle).map((p) => md(p)).join('</p><p>') }));
+      return o;
+    }),
+  };
+  const json = JSON.stringify(veri).replace(/</g, '\\u003c');
+  return ortakBas(`${m.etiket} Konuşmacı ekranı · ${duz(m.baslik)}`, '../assets/konusmaci.css') + `<body>
+<header class="k-ust">
+  <a class="k-logo" href="../index.html"><img src="../assets/logo-beyaz.png" alt="Novarge"></a>
+  <div class="k-baslik"><b>${esc(m.etiket)} · ${esc(duz(m.baslik))}</b><select id="ders-sec" aria-label="Ders seç"></select></div>
+  <div class="k-sure" title="Dersin süresi (T: başlat / durdur)"><button id="sure-dugme" type="button">${ikon('play')}</button><span id="sure">0:00</span><small id="hedef"></small></div>
+  <div class="k-araclar">
+    <button id="sunum-ac" type="button" class="k-btn kirmizi" title="Katılımcının göreceği sunum penceresini aç (S)"><i class="durum-nokta" id="durum"></i>Sunum penceresi</button>
+    <button type="button" class="k-btn" data-fs="-1" title="Yazıyı küçült">A−</button>
+    <button type="button" class="k-btn" data-fs="1" title="Yazıyı büyüt">A+</button>
+    <button type="button" class="k-btn" id="karart" title="Katılımcı ekranını karart (B)">${ikon('eye')}</button>
+    <a class="k-btn" href="kilavuz.html" target="kilavuz">${ikon('file-text')}Kılavuz</a>
+  </div>
+</header>
+<div class="k-duzen">
+  <main class="k-metin" id="metin" aria-live="polite"></main>
+  <aside class="k-yan">
+    <div class="k-kutu"><div class="k-etiket">KATILIMCI ŞU AN BUNU GÖRÜYOR</div>
+      <div class="onizleme-kap"><iframe id="onizleme" src="sunum.html?onizleme#1" title="Sunum önizleme" tabindex="-1"></iframe></div>
+      <div class="k-slayt" id="slayt-bilgi"></div></div>
+    <div class="k-kutu" id="notlar-kutu"><div class="k-etiket">NOTLAR</div><div id="notlar"></div></div>
+    <div class="k-kutu"><div class="k-etiket">SIRADAKİ</div><div id="siradaki"></div></div>
+  </aside>
+</div>
+<footer class="k-alt">
+  <button id="geri" type="button" class="k-btn">${ikon('arrow-right').replace('<svg', '<svg style="transform:scaleX(-1)"')}Geri</button>
+  <div class="ilerleme"><i id="ilerleme"></i></div><span id="sayac"></span>
+  <button id="ileri" type="button" class="k-btn kirmizi">İleri${ikon('arrow-right')}</button>
+</footer>
+<script id="veri" type="application/json">${json}</script>
+<script src="../assets/konusmaci.js"></script>
+</body>
+</html>
+`;
+}
+
 // ---------- ana sayfa ----------
 function anaSayfa(hazirlar, toplamSlayt) {
   const dk = PLAN.reduce((a, p) => a + p[3], 0), ders = PLAN.reduce((a, p) => a + p[4], 0);
@@ -218,7 +358,7 @@ function anaSayfa(hazirlar, toplamSlayt) {
     const h = hazirlar[p[0]];
     return `<div class="modul"><div class="ust-satir"><span class="no">${esc(p[1].toLocaleUpperCase('tr-TR'))}</span><span class="durum${h ? ' hazir' : ''}">${h ? 'Hazır' : 'Hazırlanıyor'}</span></div>
       <h3>${esc(p[2])}</h3><div class="meta">${p[3]} dakika · ${p[4]} ders${h ? ` · ${h.slayt} slayt` : ''}</div>
-      <div class="dugmeler"><a class="btn kirmizi" href="${p[0]}/kilavuz.html"${h ? '' : ' aria-disabled="true"'}>Kılavuz</a><a class="btn" href="${p[0]}/sunum.html" target="sunum"${h ? '' : ' aria-disabled="true"'}>Sunum</a></div></div>`;
+      <div class="dugmeler"><a class="btn kirmizi" href="${p[0]}/konusmaci.html" target="konusmaci"${h ? '' : ' aria-disabled="true"'}>Konuşmacı</a><a class="btn" href="${p[0]}/kilavuz.html"${h ? '' : ' aria-disabled="true"'}>Kılavuz</a><a class="btn" href="${p[0]}/sunum.html" target="sunum"${h ? '' : ' aria-disabled="true"'}>Sunum</a></div></div>`;
   };
   const araclar = require('./araclar.js');
   return ortakBas(`${EGITIM} · Çekim kılavuzu ve sunumlar`, 'assets/site.css') + `<body>
@@ -235,9 +375,11 @@ function anaSayfa(hazirlar, toplamSlayt) {
 <div class="moduller">${PLAN.map(kart).join('')}</div>
 
 <h2 class="bolum">Çekim düzeni</h2>
-<p class="aciklama">Kılavuzu ikinci ekranda ya da tablette aç, sunumu kaydedilen ekranda tam ekran yap. Kılavuzdaki mor "GÖSTER" bağlantısına tıklayınca sunum aynı pencerede doğru slayta geçer.</p>
+<p class="aciklama"><b>Önerilen yol: Konuşmacı ekranı.</b> Modülün <b>Konuşmacı</b> düğmesine tıkla, açılan sayfada <b>Sunum penceresi</b> düğmesine bas. Sunum penceresini kaydedilen ekrana taşı ve <kbd>F</kbd> ile tam ekran yap. Konuşmacı ekranında okuduğun paragraf büyük ve parlak görünür; her paragrafa başlarken <kbd>→</kbd> ya da sunum kumandasının ileri tuşuna bas. Katılımcının gördüğü slayt ve slayttaki öğeler, okuduğun cümleyle aynı anda gelir. Sağ üstte "katılımcı şu an bunu görüyor" önizlemesi, altında notlar ve sıradaki adım durur.</p>
+<p class="aciklama"><b>Tek ekranla çekim:</b> İki pencereyi yan yana aç; ekran kaydında (örneğin OBS'te "Pencere yakalama") yalnızca sunum penceresini seç. <b>İki ekranla çekim:</b> Sunum kaydedilen ekranda, konuşmacı ekranı diğer ekranda. Sayfayı yenilersen kaldığın yer hatırlanır.</p>
+<p class="aciklama">Kılavuzla çekmek istersen: Kılavuzdaki mor "GÖSTER" bağlantısı sunumu doğru slayta getirir; paragrafların başındaki <span class="ileri">→ ileri</span> işareti, o paragrafa başlarken sunumda ileri tuşuna basman gerektiğini gösterir.</p>
 <div class="kisa-yollar">
-  <div><kbd>→</kbd> <kbd>Boşluk</kbd> sonraki slayt</div><div><kbd>←</kbd> önceki slayt</div><div><kbd>F</kbd> tam ekran</div>
+  <div><kbd>→</kbd> <kbd>Boşluk</kbd> sonraki adım</div><div><kbd>←</kbd> önceki adım</div><div><kbd>F</kbd> tam ekran (sunumda)</div><div><kbd>S</kbd> sunum penceresini aç (konuşmacıda)</div><div><kbd>T</kbd> ders süresini başlat / durdur</div>
   <div><kbd>B</kbd> ekranı karart / aç</div><div><kbd>Home</kbd> <kbd>End</kbd> ilk / son slayt</div><div>Adres sonuna <kbd>#7</kbd> yaz: 7. slayt</div>
 </div>
 <p class="aciklama" style="margin-top:18px"><b>Renkler:</b> SÖYLE bloğunu aynen oku · YAP bloğunu ekranda uygula · GÖSTER bloğunda sunumu aç · <span class="kontrol">KONTROL ET</span> işaretli adımları çekimden önce güncel ekranda dene; düğme adları ve paket koşulları sık değişir.</p>
@@ -281,6 +423,8 @@ function calistir() {
     const kullanilan = new Set();
     m.dersler.forEach((d) => d.akis.forEach((b) => { if (b[0] === 'goster') kullanilan.add(b[1]); }));
     m.slaytlar.forEach((s) => { if (!kullanilan.has(s.id)) console.warn(`UYARI ${m.kod}: kılavuzda gösterilmeyen slayt: ${s.id}`); });
+    m.nler = m.slaytlar.map((s) => adimSayisi(TUR[s.tur](s)));
+    const anlar = anlarOlustur(m, slaytNo, m.nler);
     const i = hazirKodlar.indexOf(m.kod);
     const etiketBul = (kod) => { const p = PLAN.find((x) => x[0] === kod); return p ? [kod, p[1]] : null; };
     const onceki = i > 0 ? etiketBul(hazirKodlar[i - 1]) : null;
@@ -288,10 +432,11 @@ function calistir() {
     fs.mkdirSync(path.join(KOK, m.kod), { recursive: true });
     fs.writeFileSync(path.join(KOK, m.kod, 'sunum.html'), sunumSayfasi(m, m.slaytlar));
     fs.writeFileSync(path.join(KOK, m.kod, 'kilavuz.html'), kilavuzSayfasi(m, slaytNo, onceki, sonraki));
+    fs.writeFileSync(path.join(KOK, m.kod, 'konusmaci.html'), konusmaciSayfasi(m, anlar));
     const soz = m.dersler.reduce((a, d) => a + d.akis.filter((b) => b[0] === 'soyle').reduce((x, b) => x + liste(b[1]).join(' ').split(/\s+/).length, 0), 0);
     hazirlar[m.kod] = { slayt: m.slaytlar.length };
     toplamSlayt += m.slaytlar.length;
-    console.log(`${m.kod}: ${m.dersler.length} ders, ${toplam} dk, ${m.slaytlar.length} slayt, ${soz} kelime konuşma (~${Math.round(soz / 110)} dk)`);
+    console.log(`${m.kod}: ${m.dersler.length} ders, ${toplam} dk, ${m.slaytlar.length} slayt, ${anlar.length} an, ${soz} kelime konuşma (~${Math.round(soz / 110)} dk)`);
   }
   fs.writeFileSync(path.join(KOK, 'index.html'), anaSayfa(hazirlar, toplamSlayt));
   fs.writeFileSync(path.join(KOK, '.nojekyll'), '');
