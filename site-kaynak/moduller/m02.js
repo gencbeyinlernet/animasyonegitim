@@ -1,4 +1,4 @@
-// Modül 2 — Araç Haritası ve Hesaplar (35 dk)
+// Modül 2 — Araç Haritası ve Hesaplar (36 dk)
 module.exports = {
   kod: 'm02',
   baslik: 'Araç Haritası ve Hesaplar',
@@ -13,38 +13,45 @@ module.exports = {
     `2.2 için fiyatları videoda söyleme; çekim günü değişmiş olabilir. Fiyat sayfalarını ayrı sekmelerde açık tut, istersen ekranda göster.`,
   ],
   slaytlar: [
-    { id: 'kapak', tur: 'kapak', ust: 'Modül 2', baslik: 'Araç Haritası ve Hesaplar', alt: 'Hangi iş için hangi araç, neden; hesaplar ve ilk bağlantı', bilgi: '5 ders · 35 dakika' },
+    { id: 'kapak', tur: 'kapak', ust: 'Modül 2', baslik: 'Araç Haritası ve Hesaplar', alt: 'Hangi iş için hangi araç, neden; hesaplar ve ilk bağlantı', bilgi: '5 ders · 36 dakika' },
     // 2.1
-    { id: 'b21', tur: 'bolum', no: '2.1', baslik: 'Hangi iş için hangi araç?', sure: 8 },
+    { id: 'b21', tur: 'bolum', no: '2.1', baslik: 'Hangi iş için hangi araç?', sure: 9 },
     { id: 'olcut', tur: 'kartlar', ust: 'Araçları nasıl seçtim?', baslik: 'Dört ölçüt', sutun: 4, kartlar: [
       { ikon: 'target', baslik: 'İşinde en iyi', metin: 'O iş için en iyi sonucu veren' },
       { ikon: 'message-circle', baslik: 'Türkçe', metin: 'Türkçe isteği anlayan, Türkçe ses ve yazı üretebilen' },
       { ikon: 'gift', baslik: 'Ücretsiz başlangıç', metin: 'Para ödemeden denenebilen' },
       { ikon: 'mouse-pointer-click', baslik: 'Kolay', metin: 'Teknik bilgi istemeyen' },
     ], not: 'Piyasada yüzlerce araç var. Bu liste Aralık 2026 araştırmasına göre seçildi.' },
-    { id: 'gruplar', tur: 'kartlar', ust: 'Araç haritası', baslik: 'Beş grup, on beş araç', sutun: 5, sik: true, kartlar: [
-      { ikon: 'brain', baslik: 'Beyin', metin: 'ChatGPT, Claude: fikir, yazı, senaryo, istek' },
-      { ikon: 'image', baslik: 'Görsel', metin: 'ChatGPT, Gemini, Canva, Photoroom' },
-      { ikon: 'clapperboard', baslik: 'Hareket', metin: 'Google Flow, Kling, Hedra, HeyGen' },
+    { id: 'gruplar', tur: 'kartlar', ust: 'Araç haritası', baslik: 'Altı grup', sutun: 3, sik: true, kartlar: [
+      { ikon: 'brain', baslik: 'Beyin', metin: 'ChatGPT, Claude: fikir, senaryo, storyboard, istek' },
+      { ikon: 'image', baslik: 'Görsel', metin: 'ChatGPT, Gemini (Nano Banana), Canva, Photoroom, OpenArt' },
+      { ikon: 'clapperboard', baslik: 'Hareket', metin: 'Google Flow (Veo 3.1), Kling, OpenArt, Hedra, HeyGen' },
       { ikon: 'audio-lines', baslik: 'Ses', metin: 'ElevenLabs, Suno, Instagram ses koleksiyonu' },
+      { ikon: 'film', baslik: 'Kurgu ve kalite', metin: 'CapCut Pro, Topaz' },
       { ikon: 'globe', baslik: 'Yayın', metin: 'Lovable, ikas, Meta Business Suite, Buffer' },
     ] },
-    { id: 'tablo-gorsel', tur: 'tablo', ust: 'Görsel ve hareket araçları', baslik: 'Hangi iş, hangi araç?', sik: true, basliklar: ['İş', 'Araç', 'Neden bu araç?'], satirlar: [
+    { id: 'tablo-gorsel', tur: 'tablo', ust: 'Görsel araçları', baslik: 'Hangi iş, hangi araç?', sik: true, basliklar: ['İş', 'Araç', 'Neden bu araç?'], satirlar: [
       ['Yazıdan görsel, logo, afiş', 'ChatGPT', 'Görsel üzerindeki yazıda en güçlülerden'],
-      ['Ürünü bozmadan düzenleme', 'Gemini', 'Ürünü aynen koruyarak ortamı değiştirir'],
+      ['Ürünü bozmadan düzenleme', 'Gemini (Nano Banana 2)', 'Ürünü aynen koruyarak ortamı değiştirir; ücretsiz'],
+      ['Profesyonel görsel, 4K, çok referans', 'Nano Banana Pro', '14\'e kadar referans görsel; ücretli Gemini paketinde'],
       ['Ürün fotoğrafı (arka plan, gölge)', 'Photoroom', 'E-ticaret satıcılarının en çok önerdiği uygulama'],
       ['Sosyal medya tasarımı', 'Canva', 'Hazır şablonlar; ChatGPT ve Claude\'a bağlanır'],
-      ['Yazıdan sesli video', 'Google Flow', 'Her gün ücretsiz kredi verir'],
-      ['Fotoğraftan video', 'Kling', 'Hareket kalitesi en beğenilenlerden'],
+    ] },
+    { id: 'tablo-video', tur: 'tablo', ust: 'Hareket, kurgu ve kalite araçları', baslik: 'Video için hangi araç?', sik: true, basliklar: ['İş', 'Araç', 'Neden bu araç?'], satirlar: [
+      ['Yazıdan ve kareden sesli video', 'Google Flow (Veo 3.1)', 'Her gün ücretsiz kredi verir'],
+      ['Fotoğraftan video, karakter tutarlılığı', 'Kling (O1)', 'Karakteri ve ürünü referans olarak kaydeder'],
+      ['Farklı modelleri tek yerde denemek', 'OpenArt', 'Hailuo, Seedance, Kling ve Veo bir arada'],
       ['Maskotu konuşturmak', 'Hedra', 'İnsan olmayan karakterlerde en başarılı'],
       ['İnsan sunuculu video', 'HeyGen', 'Hazır sunucular, geniş dil desteği'],
+      ['Kurgu, altyazı, efekt', 'CapCut Pro', 'En yaygın kısa video kurgu uygulaması'],
+      ['Kaliteyi 2K ve 4K\'ya yükseltmek', 'Topaz', 'Bu işin en bilinen aracı'],
     ] },
     { id: 'akis-arac', tur: 'akis', ust: 'Bir videonun yolculuğu', baslik: 'Araçlar birlikte nasıl çalışır?', adimlar: [
       { ikon: 'brain', baslik: 'Fikir ve senaryo', metin: 'ChatGPT, Claude' },
       { ikon: 'image', baslik: 'Görsel', metin: 'ChatGPT, Gemini' },
       { ikon: 'clapperboard', baslik: 'Hareket', metin: 'Flow, Kling' },
       { ikon: 'audio-lines', baslik: 'Ses ve müzik', metin: 'ElevenLabs, Suno' },
-      { ikon: 'send', baslik: 'Birleştir ve paylaş', metin: 'Claude, Meta Business Suite' },
+      { ikon: 'send', baslik: 'Kurgu ve paylaşım', metin: 'CapCut Pro, Meta Business Suite' },
     ] },
     { id: 'az-arac', tur: 'alinti', zemin: 'koyu', ust: 'Başlangıç tavsiyesi', metin: 'Her aracı değil, __ihtiyacın olanı__ kullan.', alt: 'İlk hafta için ChatGPT, Gemini ve Canva yeterli. Diğerlerini ihtiyaç duydukça ekle.' },
     // 2.2
@@ -57,21 +64,22 @@ module.exports = {
     { id: 'ucretsiz-ucretli', tur: 'karsilastir', ust: 'Fark ne?', baslik: 'Ücretsiz paket ile ücretli paket', orta: 'vs',
       sol: { ikon: 'gift', renk: 'gri', baslik: 'Ücretsiz', maddeler: ['Az kredi, günlük sınır', 'Çoğunda filigran (logo izi)', 'Çoğunda ticari kullanım yok', 'Yoğun saatlerde bekleme'] },
       sag: { ikon: 'badge-check', baslik: 'Ücretli', maddeler: ['Daha çok kredi', 'Filigransız indirme', 'Ticari kullanım hakkı', 'En yeni modeller'] } },
-    { id: 'ticari', tur: 'alinti', zemin: 'kirmizi', ust: 'Satış yapıyorsan', metin: 'Ücretsiz paketin __ticari kullanım__ hakkı var mı, bak.', alt: 'Kling, ElevenLabs, Suno ve Photoroom\'un ücretsiz paketleri ticari kullanıma açık değil. Ayrıntılar Modül 12\'de.' },
+    { id: 'ticari', tur: 'alinti', zemin: 'kirmizi', ust: 'Satış yapıyorsan', metin: 'Ücretsiz paketin __ticari kullanım__ hakkı var mı, bak.', alt: 'Kling, ElevenLabs, Suno ve Photoroom\'un ücretsiz paketleri ticari kullanıma açık değil. Ayrıntılar Modül 13\'te.' },
     { id: 'tablo-ucretsiz', tur: 'tablo', ust: 'Ücretsiz paketlerde dikkat', baslik: 'Hangi araçta neye dikkat?', sik: true, basliklar: ['Araç', 'Ücretsiz pakette dikkat edilecek'], satirlar: [
       ['ChatGPT', 'Görsel üretme hakkı sınırlı'],
       ['Gemini', 'Günlük sınır; görsellere yapay zekâ işareti eklenir'],
       ['Canva', 'Yapay zekâ kullanımı sınırlı; arka plan silme Pro; marka kitinde 3 renk'],
       ['Google Flow', 'Günde 50 kredi; yoğun saatlerde üretim kısıtlanabilir'],
-      ['Kling, Photoroom', 'Filigran; ticari kullanım yok'],
+      ['Kling, OpenArt, Photoroom', 'Filigran; ticari kullanım yok ya da ücretli pakette'],
       ['ElevenLabs, Suno', 'Ticari kullanım yok; ElevenLabs kaynak gösterilmesini ister'],
       ['HeyGen', 'Ayda birkaç kısa, filigranlı video'],
+      ['CapCut, Topaz', 'CapCut\'ın Pro özellikleri ücretli; Topaz\'ın ücretsiz paketi yok'],
     ], not: 'Bu koşullar sık değişir. Abone olmadan önce aracın fiyat sayfasına bak.' },
     { id: 'yol', tur: 'akis', ust: 'Önerim', baslik: 'Üç adımda doğru paket', adimlar: [
       { ikon: 'gift', baslik: 'Ücretsiz dene', metin: 'Her aracı önce ücretsiz paketle dene' },
       { ikon: 'star', baslik: 'Bir araca abone ol', metin: 'En çok kullandığın tek araçla başla' },
       { ikon: 'trending-up', baslik: 'İhtiyaçla büyüt', metin: 'Satış ve hacim arttıkça diğerlerini ekle' },
-    ], not: 'Bu eğitimde ücretli paket gereken yerler: Claude Cowork ve Claude Code (Modül 8 ve 10); satış amaçlı video, ses ve müzik.' },
+    ], not: 'Bu eğitimde ücretli paket gereken yerler: Claude Cowork (Modül 11), CapCut Pro ve Topaz (Modül 9), Nano Banana Pro (Modül 5); satış amaçlı video, ses ve müzik.' },
     // 2.3
     { id: 'b23', tur: 'bolum', no: '2.3', baslik: 'ChatGPT ve Claude uygulamalarını kurmak', sure: 7 },
     { id: 'nerede-kullan', tur: 'kartlar', ust: 'Üç yerde kullanılır', baslik: 'Tarayıcı, bilgisayar uygulaması, telefon', sutun: 3, kartlar: [
@@ -83,21 +91,11 @@ module.exports = {
     { id: 'gizlilik', tur: 'madde', ust: 'İlk ayar', baslik: 'Sohbetlerin modeli eğitmesin', maddeler: [
       { ikon: 'settings', metin: '**ChatGPT:** Ayarlar → Veri kontrolleri → "Modeli herkes için geliştir" kapalı' },
       { ikon: 'settings', metin: '**Claude:** Ayarlar → Gizlilik → "Claude\'u geliştirmeye yardım et" kapalı' },
-      { ikon: 'shield-check', metin: 'Müşteri bilgisi, şifre ve kart bilgisi hiçbir sohbete yazılmaz (Modül 12).' },
+      { ikon: 'shield-check', metin: 'Müşteri bilgisi, şifre ve kart bilgisi hiçbir sohbete yazılmaz (Modül 13).' },
     ] },
     // 2.4
     { id: 'b24', tur: 'bolum', no: '2.4', baslik: 'Görsel, video ve ses araçlarına üye olmak', sure: 6 },
-    { id: 'hesaplar', tur: 'tablo', ust: 'Üyelik listesi', baslik: 'Adresler', sik: true, basliklar: ['Araç', 'Adres', 'Ne için?'], satirlar: [
-      ['Canva', 'canva.com', 'Tasarım'],
-      ['Gemini', 'gemini.google.com', 'Fotoğraf düzenleme'],
-      ['Google Flow', 'labs.google/flow', 'Yazıdan video (18 yaş üstü)'],
-      ['Photoroom', 'photoroom.com', 'Ürün fotoğrafı'],
-      ['Kling', 'kling.ai', 'Fotoğraftan video'],
-      ['ElevenLabs', 'elevenlabs.io', 'Türkçe seslendirme'],
-      ['Suno', 'suno.com', 'Müzik'],
-      ['Hedra', 'hedra.com', 'Konuşan maskot'],
-      ['HeyGen', 'heygen.com', 'Konuşan sunucu'],
-    ] },
+    { id: 'hesaplar', tur: 'etiketler', ust: 'Üyelik listesi', baslik: 'Adresler', ogeler: ['Canva · canva.com', 'Gemini · gemini.google.com', 'Google Flow · labs.google/flow', 'Photoroom · photoroom.com', 'Kling · kling.ai', 'ElevenLabs · elevenlabs.io', 'Suno · suno.com', 'OpenArt · openart.ai', 'Hedra · hedra.com', 'HeyGen · heygen.com', 'CapCut · capcut.com'], not: 'Hepsinde "Google ile devam et". Google Flow 18 yaş üstü içindir.' },
     { id: 'hesap-ipucu', tur: 'madde', ust: 'Hesap düzeni', baslik: 'Üç altın kural', maddeler: [
       { ikon: 'key', metin: '**Tek giriş yolu:** Hepsinde "Google ile devam et"i kullan; şifre karmaşası olmaz.' },
       { ikon: 'lock', metin: '**İki adımlı doğrulama:** Google hesabında mutlaka açık olsun.' },
@@ -136,7 +134,7 @@ module.exports = {
   ],
   dersler: [
     {
-      no: '2.1', baslik: 'Hangi iş için hangi araç?', sure: 8, araclar: 'Sunum',
+      no: '2.1', baslik: 'Hangi iş için hangi araç?', sure: 9, araclar: 'Sunum',
       akis: [
         ['goster', 'kapak'],
         ['soyle', [
@@ -151,25 +149,36 @@ module.exports = {
         ]],
         ['goster', 'gruplar'],
         ['soyle', [
-          `Araçlarımızı beş gruba ayırdım.`,
-          `Birinci grup "beyin": ChatGPT ve Claude. Fikir bulur, yazı yazar, senaryo hazırlar ve diğer araçlar için istek yazarlar. Her işin başında onlar var.`,
-          `İkinci grup görsel: ChatGPT, Gemini, Canva ve Photoroom.`,
-          `Üçüncü grup hareket: Google Flow, Kling, Hedra ve HeyGen. Görselleri hareketlendirir, video üretir, karakterleri konuştururlar.`,
-          `Dördüncü grup ses: ElevenLabs ile Türkçe seslendirme, Suno ile müzik. Bir de Instagram'ın kendi ses koleksiyonu var; işletme hesabında güvenle kullanabileceğin müzikler orada.`,
-          `Beşinci grup yayın: Web sitesi için Lovable ve ikas; paylaşımları planlamak için Meta Business Suite ve Buffer.`,
+          `Araçlarımızı altı gruba ayırdım.`,
+          `Bir: "Beyin" grubu, yani ChatGPT ve Claude. Fikir bulur, senaryo ve storyboard hazırlar, diğer araçlar için istek yazarlar. Her işin başında onlar var.`,
+          `İki: Görsel. ChatGPT, Gemini'nin Nano Banana modelleri, Canva, Photoroom ve OpenArt.`,
+          `Üç: Hareket. Google Flow'daki Veo 3.1, Kling, OpenArt, Hedra ve HeyGen. Görselleri hareketlendirir, video üretir, karakterleri konuştururlar.`,
+          `Dört: Ses. ElevenLabs ile Türkçe seslendirme, Suno ile müzik. Bir de Instagram'ın kendi ses koleksiyonu var; işletme hesabında güvenle kullanabileceğin müzikler orada.`,
+          `Beş: Kurgu ve kalite. Parçaları CapCut Pro'da birleştireceğiz, gerektiğinde Topaz ile videonun kalitesini yükselteceğiz.`,
+          `Altı: Yayın. Web sitesi için Lovable ve ikas; paylaşımları planlamak için Meta Business Suite ve Buffer.`,
         ]],
         ['goster', 'tablo-gorsel'],
         ['soyle', [
-          `Görsel ve hareket araçlarının neden seçildiğine biraz daha yakından bakalım; çünkü en çok bu grupta kafa karışıyor.`,
+          `Görsel araçlarının neden seçildiğine biraz daha yakından bakalım; çünkü en çok bu grupta kafa karışıyor.`,
           `Yazıdan görsel, logo ve afiş için ChatGPT kullanacağız. Görselin üzerine yazı yazdırmakta en güçlü araçlardan biri.`,
-          `Ama elimizde ürünümüzün gerçek fotoğrafı varsa ve ürünü hiç bozmadan sadece ortamı değiştirmek istiyorsak Gemini'yi kullanacağız. Ürünün telefon fotoğrafını hızlıca temiz bir satış fotoğrafına çevirmek için de Photoroom var; e-ticaret satıcılarının en çok önerdiği uygulamalardan biri.`,
+          `Ama elimizde ürünümüzün gerçek fotoğrafı varsa ve ürünü hiç bozmadan sadece ortamı değiştirmek istiyorsak Gemini'yi kullanacağız. Gemini'nin ücretsiz görsel modelinin adı Nano Banana 2. Daha profesyonel işler için bir de Nano Banana Pro var: Aynı anda çok sayıda referans görseli kullanabiliyor ve 4K üretebiliyor; ama ücretli Gemini paketinde.`,
+          `Ürünün telefon fotoğrafını hızlıca temiz bir satış fotoğrafına çevirmek için Photoroom var; e-ticaret satıcılarının en çok önerdiği uygulamalardan biri.`,
           `Sosyal medya tasarımlarını Canva'da yapacağız. Canva'nın en büyük avantajı, ChatGPT'ye ve Claude'a bağlanabilmesi; yani tasarımı yapay zekâya tarif edip Canva'da hazır hâlde alabiliyoruz.`,
-          `Video tarafında, yazıdan sesli video için Google Flow kullanacağız; her gün ücretsiz kredi veriyor. Ürün fotoğrafını hareketlendirmek için Kling. Maskotumuzu konuşturmak için Hedra; çizgi karakterleri ve nesneleri konuşturmakta en başarılı araç. İnsan görünümlü bir sunucuyla tanıtım videosu için de HeyGen.`,
+        ]],
+        ['goster', 'tablo-video'],
+        ['soyle', [
+          `Video tarafında da her işin bir aracı var.`,
+          `Yazıdan ya da bir görselden sesli video için Google Flow'daki Veo 3.1'i kullanacağız; her gün ücretsiz kredi veriyor.`,
+          `Ürün fotoğrafını hareketlendirmek ve aynı karakteri farklı sahnelerde tutarlı tutmak için Kling. Kling'in O1 modeli, karakterini ve ürününü kaydedip her sahnede aynı tutabiliyor.`,
+          `OpenArt ise bir çatı gibi: Hailuo, Seedance, Kling ve Veo gibi farklı video modellerini tek hesaptan deneyebiliyorsun. Aynı sahneyi birkaç modelde üretip en iyisini seçmek için ideal.`,
+          `Maskotumuzu konuşturmak için Hedra; çizgi karakterleri ve nesneleri konuşturmakta en başarılı araç. İnsan görünümlü bir sunucuyla tanıtım videosu için de HeyGen.`,
+          `Bütün parçaları CapCut Pro'da birleştireceğiz: kurgu, altyazı, müzik ve efekt. Videonun kalitesini 2K ya da 4K'ya yükseltmemiz gerekirse de Topaz'ı kullanacağız.`,
+          `Sora'yı soracak olursan: OpenAI, Sora uygulamasını 2026'da kapattı. Bu yüzden bu eğitimde yok. Bu da bize şunu hatırlatıyor: Araçlar değişir; öğrendiğin mantık her araçta işine yarar.`,
         ]],
         ['goster', 'akis-arac'],
         ['soyle', [
           `Bu araçlar tek başına değil, birlikte çalışır. Bir videonun yolculuğuna bak:`,
-          `Fikri ve senaryoyu ChatGPT ya da Claude yazar. Görselleri ChatGPT ya da Gemini üretir. Flow ya da Kling bu görselleri hareketlendirir. ElevenLabs seslendirir, Suno müziğini yapar. En sonda Claude bütün parçaları birleştirir ve video Meta Business Suite ile paylaşıma planlanır.`,
+          `Fikri ve senaryoyu ChatGPT ya da Claude yazar. Görselleri ChatGPT ya da Gemini üretir. Flow ya da Kling bu görselleri hareketlendirir. ElevenLabs seslendirir, Suno müziğini yapar. En sonda CapCut Pro'da bütün parçaları birleştiririz ve video Meta Business Suite ile paylaşıma planlanır.`,
           `Bu yolculuğun her adımını ayrı derslerde tek tek yapacağız.`,
         ]],
         ['goster', 'az-arac'],
@@ -197,7 +206,7 @@ module.exports = {
         ['goster', 'ticari'],
         ['soyle', [
           `Ticari kullanım ne demek? Ürettiğin içeriği para kazanmak için kullanman demek: ürün satışı, reklam, marka hesabında tanıtım.`,
-          `Bu çok önemli. Örneğin Kling, ElevenLabs, Suno ve Photoroom'un ücretsiz paketlerinde üretilen içerik ticari kullanıma açık değil. Yani bir şey satıyorsan, bu araçlarla ürettiğin içeriği marka hesabında kullanmak için ücretli pakete geçmen gerekiyor. Bu kuralları Modül 12'de ayrıntılı konuşacağız.`,
+          `Bu çok önemli. Örneğin Kling, ElevenLabs, Suno ve Photoroom'un ücretsiz paketlerinde üretilen içerik ticari kullanıma açık değil. Yani bir şey satıyorsan, bu araçlarla ürettiğin içeriği marka hesabında kullanmak için ücretli pakete geçmen gerekiyor. Bu kuralları Modül 13'te ayrıntılı konuşacağız.`,
         ]],
         ['goster', 'tablo-ucretsiz'],
         ['soyle', [
@@ -206,7 +215,7 @@ module.exports = {
         ]],
         ['dikkat', [
           `Fiyatları videoda rakamla söyleme; birkaç ay içinde eskir. İstersen bir aracın fiyat sayfasını ekranda kısaca göster.`,
-          `Aralık 2026 itibarıyla bilgi için (videoda söyleme): ChatGPT Go 249,99 TL/ay ve Plus 999,99 TL/ay (Apple Türkiye mağazası; web fiyatı farklı olabilir), Canva Pro 240 TL/ay veya 1.920 TL/yıl, Google AI Plus 199,99 TL/ay (tek kaynak), Claude Pro yaklaşık 20 $/ay. [KONTROL ET]`,
+          `Aralık 2026 itibarıyla bilgi için (videoda söyleme): ChatGPT Go 249,99 TL/ay ve Plus 999,99 TL/ay (Apple Türkiye mağazası; web fiyatı farklı olabilir), Canva Pro 240 TL/ay veya 1.920 TL/yıl, Google AI Plus 199,99 TL/ay (tek kaynak), Claude Pro yaklaşık 20 $/ay, CapCut Pro yaklaşık 399,99 TL/ay (tek kaynak), Topaz Astra 19 $/ay'dan başlıyor. [KONTROL ET]`,
         ]],
         ['goster', 'yol'],
         ['soyle', [
@@ -214,7 +223,7 @@ module.exports = {
           `Birincisi: Her aracı önce ücretsiz paketle dene. Bu eğitimin büyük bölümünü ücretsiz paketlerle takip edebilirsin.`,
           `İkincisi: Bir süre sonra en çok hangi aracı kullandığını göreceksin. Önce sadece ona abone ol.`,
           `Üçüncüsü: Satışların ve içerik sayın arttıkça diğerlerini ekle.`,
-          `Bu eğitimde ücretli paketin gerçekten gerektiği yerler belli: Claude'un Cowork ve Claude Code özellikleri, yani Modül 8'deki video birleştirme ve Modül 10'daki bazı otomasyonlar. Bir de satış amaçlı kullanacağın video, ses ve müzikler. O derslere geldiğimizde bunu tekrar hatırlatacağım.`,
+          `Bu eğitimde ücretli paketin gerçekten gerektiği yerler belli: Modül 11'deki bazı otomasyonlar için Claude Cowork; Modül 9'daki kurgu ve kalite için CapCut Pro ve Topaz; Modül 5'te göstereceğim Nano Banana Pro. Bir de satış amaçlı kullanacağın video, ses ve müzikler. O derslere geldiğimizde bunu tekrar hatırlatacağım. Hepsini aynı anda almak zorunda değilsin; önce ücretsiz sürümlerle dene.`,
         ]],
       ],
     },
@@ -226,7 +235,7 @@ module.exports = {
         ['soyle', [
           `ChatGPT ve Claude'u üç yerde kullanabilirsin: tarayıcıda, bilgisayar uygulamasında ve telefonda.`,
           `Tarayıcıda kullanmak için hiçbir şey kurmana gerek yok; chatgpt.com ve claude.ai adreslerine girip hesabınla giriş yapman yeterli.`,
-          `Ama Claude için bilgisayar uygulamasını kurmanı istiyorum. Çünkü ileride kullanacağımız iki önemli özellik, yani bilgisayarındaki klasörlerde çalışan Cowork ve videoları birleştireceğimiz Claude Code, bilgisayar uygulamasının içinde.`,
+          `Ama Claude için bilgisayar uygulamasını kurmanı istiyorum. Çünkü ileride kullanacağımız önemli bir özellik, yani bilgisayarındaki klasörlerde çalışan Cowork, bilgisayar uygulamasının içinde.`,
           `Telefon uygulamaları da çok kullanışlı: Bir ürünün fotoğrafını çekip anında "buna gönderi metni yaz" diyebilirsin.`,
           `Üçünde de aynı hesapla giriş yaptığın için sohbetlerin her yerde görünür. Şimdi Claude'un bilgisayar uygulamasını birlikte kuralım.`,
         ]],
@@ -242,7 +251,7 @@ module.exports = {
         ['goster', 'ekosistem'],
         ['soyle', [
           `Claude'un tek bir sohbet penceresinden ibaret olmadığını da bu tabloda görüyorsun.`,
-          `Sohbet bölümünde konuşuyoruz. Projeler'de markamızın bilgilerini saklayacağız; bunu Modül 4'te yapacağız. Artifacts ile hareketli tasarımlar ve şablonlar hazırlatacağız. Claude Design ile tasarım seçenekleri üreteceğiz. Cowork ile bilgisayarımızdaki klasörlerde iş yaptıracağız. Claude Code ile de videolarımızı birleştireceğiz.`,
+          `Sohbet bölümünde konuşuyoruz. Projeler'de markamızın bilgilerini saklayacağız; bunu Modül 4'te yapacağız. Artifacts ile hareketli tasarımlar ve şablonlar hazırlatacağız. Claude Design ile tasarım seçenekleri üreteceğiz. Cowork ile de bilgisayarımızdaki klasörlerde iş yaptıracağız.`,
           `Hepsini sırası gelince göstereceğim. Şimdi çok önemli bir ayarı yapalım.`,
         ]],
         ['goster', 'gizlilik'],
@@ -253,13 +262,13 @@ module.exports = {
         ['soyle', [
           `Bu araçlar varsayılan olarak sohbetlerini, yapay zekâyı geliştirmek için kullanabiliyor. İşletmenle ilgili bilgiler yazacağın için bu ayarı kapatmanı öneriyorum.`,
           `ChatGPT'de Ayarlar, Veri kontrolleri bölümüne giriyoruz ve "Modeli herkes için geliştir" seçeneğini kapatıyoruz. Claude'da Ayarlar, Gizlilik bölümüne giriyoruz ve "Claude'u geliştirmeye yardım et" seçeneğini kapatıyoruz.`,
-          `Bu ayar kapalı olsa bile bir kural değişmiyor: Müşterilerinin kişisel bilgilerini, şifreleri ve kart bilgilerini hiçbir yapay zekâ sohbetine yazmıyoruz. Bunu Modül 12'de ayrıntılı konuşacağız.`,
+          `Bu ayar kapalı olsa bile bir kural değişmiyor: Müşterilerinin kişisel bilgilerini, şifreleri ve kart bilgilerini hiçbir yapay zekâ sohbetine yazmıyoruz. Bunu Modül 13'te ayrıntılı konuşacağız.`,
         ]],
         ['sonuc', `Claude masaüstü uygulaması kurulu ve hesap açık; ChatGPT ve Claude'da eğitim verisi ayarı kapalı.`],
       ],
     },
     {
-      no: '2.4', baslik: 'Görsel, video ve ses araçlarına üye olmak', sure: 6, araclar: 'Canva, Google Flow, Photoroom, Kling, ElevenLabs, Suno, Hedra, HeyGen',
+      no: '2.4', baslik: 'Görsel, video ve ses araçlarına üye olmak', sure: 6, araclar: 'Canva, Google Flow, Photoroom, Kling, OpenArt, ElevenLabs, Suno, Hedra, HeyGen, CapCut',
       akis: [
         ['goster', 'b24'],
         ['goster', 'hesap-ipucu'],
@@ -277,12 +286,14 @@ module.exports = {
           `**Google ile devam et**'i seç ve hesabını seç.`,
           `Giriş yapınca sağ üstte kalan kredi miktarını göster. [KONTROL ET]`,
           `Ardından **labs.google/flow** adresini aç; Google hesabıyla giriş yaptığını ve günlük kredini göster. [KONTROL ET]`,
-          `Diğer araçların (canva.com, photoroom.com, elevenlabs.io, suno.com, hedra.com, heygen.com) sadece giriş ekranlarını sırayla kısaca göster.`,
+          `Diğer araçların (canva.com, photoroom.com, openart.ai, elevenlabs.io, suno.com, hedra.com, heygen.com, capcut.com) sadece giriş ekranlarını sırayla kısaca göster.`,
+          `CapCut için bilgisayar uygulamasını da **capcut.com** üzerinden indirip kur ve aynı hesapla giriş yap. [KONTROL ET]`,
         ] }],
         ['soyle', [
           `Kling'e Google hesabımla giriş yaptım. Sağ üstte kaç kredim olduğunu görüyorum. Her aracın bir köşesinde böyle bir kredi göstergesi var; ne kadar hakkın kaldığını oradan takip edersin.`,
           `Google Flow'a ayrıca üye olmana gerek yok; Google hesabınla doğrudan giriyorsun. Yalnız Flow için 18 yaşından büyük olman gerekiyor.`,
-          `Canva, Photoroom, ElevenLabs, Suno, Hedra ve HeyGen'de de aynı adımlar: Giriş yap, Google ile devam et, hesabını seç. Bu araçların hepsini şimdi açmak zorunda değilsin; ilgili derse geldiğimizde de açabilirsin.`,
+          `Canva, Photoroom, OpenArt, ElevenLabs, Suno, Hedra, HeyGen ve CapCut'ta da aynı adımlar: Giriş yap, Google ile devam et, hesabını seç. Bu araçların hepsini şimdi açmak zorunda değilsin; ilgili derse geldiğimizde de açabilirsin.`,
+          `CapCut'ın bir de bilgisayar uygulaması var. Kurguyu orada yapacağız; o yüzden onu da şimdi indirip aynı hesapla giriş yapabilirsin. Telefon uygulaması da aynı hesapla çalışıyor.`,
         ]],
         ['dikkat', `Bazı araçlar ilk girişte "ne amaçla kullanacaksın" gibi sorular sorar ya da ücretli pakete geçme ekranı gösterir. Ücretsiz devam seçeneğini (genellikle küçük yazıyla "Şimdilik geç", "Ücretsiz devam et") göster.`],
       ],

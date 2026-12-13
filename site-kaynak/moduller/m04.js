@@ -235,7 +235,7 @@ module.exports = {
           `Dört seçeneğimiz geldi. Seçmeden önce üç kontrol yapıyoruz.`,
           `Bir: Yazı harf harf doğru mu? "Köpük Atölyesi"nde büyük Ö ve küçük ü harfleri var. Yapay zekâ Türkçe harflerde bazen hata yapar.`,
           `İki: Telefonda küçülttüğümde simge hâlâ anlaşılıyor mu?`,
-          `Üç: Bilinen bir markanın logosuna benziyor mu? Yapay zekâ gördüğü örneklerden öğrendiği için bazen var olan bir logoya benzeyen bir şey üretebilir. Logoyu kullanmadan önce bunu kontrol et. Telif ve marka konusunu Modül 12'de ayrıca konuşacağız.`,
+          `Üç: Bilinen bir markanın logosuna benziyor mu? Yapay zekâ gördüğü örneklerden öğrendiği için bazen var olan bir logoya benzeyen bir şey üretebilir. Logoyu kullanmadan önce bunu kontrol et. Telif ve marka konusunu Modül 13'te ayrıca konuşacağız.`,
         ]],
         ['dal', [
           { kosul: 'Seçeneklerden birinde yazı doğruysa:', soyle: `Sağ üstteki seçeneği beğendim; yazısı da doğru. Şimdi bu logoyu tek başına ve şeffaf arka planla isteyeceğim.` },
@@ -434,7 +434,7 @@ module.exports = {
         ], istek: BECERI_ISTEK }],
         ['soyle', [
           `Claude becerimizi oluşturdu ve kaydettik. Artık Claude'a "defne sabunu için gönderi yaz" dediğimde bu tarifi kendiliğinden uygulayacak.`,
-          `Projeler ve beceriler birlikte çalışır: Proje markayı, beceri işin tarifini bilir. Modül 10'da otomasyon kurarken ikisini de çok kullanacağız.`,
+          `Projeler ve beceriler birlikte çalışır: Proje markayı, beceri işin tarifini bilir. Modül 11'de otomasyon kurarken ikisini de çok kullanacağız.`,
         ]],
         ['goster', 'uygulama'],
         ['soyle', `Şimdi sıra sende. Kendi markan için bir logo, üç renk, iki yazı tipi, bir marka kiti ve bir maskot oluştur. Sonra tek sayfalık marka dosyanı yaz ve ChatGPT'de ya da Claude'da bir proje kur.`],

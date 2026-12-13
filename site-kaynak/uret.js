@@ -12,18 +12,19 @@ const EGITIM_TAM = 'Tek Kişilik Stüdyo: Yapay Zekâ ile Tasarım, Animasyon, V
 // Plandaki bölümler (egitim-plani.md ile aynı)
 const PLAN = [
   ['m00', 'Giriş', 'Eğitime Başlarken', 10, 2],
-  ['m01', 'Modül 1', 'Yapay Zekâyı Anlamak', 45, 6],
-  ['m02', 'Modül 2', 'Araç Haritası ve Hesaplar', 35, 5],
-  ['m03', 'Modül 3', 'Yapay Zekâyla Konuşmayı Öğrenmek', 45, 6],
+  ['m01', 'Modül 1', 'Yapay Zekâyı Anlamak', 47, 6],
+  ['m02', 'Modül 2', 'Araç Haritası ve Hesaplar', 36, 5],
+  ['m03', 'Modül 3', 'Prompt Mühendisliği: Yapay Zekâyla Konuşmayı Öğrenmek', 50, 6],
   ['m04', 'Modül 4', 'Marka Kimliği: Logo, Renk ve Maskot', 50, 6],
-  ['m05', 'Modül 5', 'Yapay Zekâ ile Görsel Üretimi', 54, 6],
+  ['m05', 'Modül 5', 'Yapay Zekâ ile Görsel Üretimi ve Düzenleme', 72, 8],
   ['m06', 'Modül 6', 'Sosyal Medya Tasarımı', 55, 7],
-  ['m07', 'Modül 7', 'Animasyon: Görselleri Hareketlendirmek', 55, 7],
-  ['m08', 'Modül 8', 'Yapay Zekâ ile Video Üretimi', 84, 10],
-  ['m09', 'Modül 9', 'E-Ticaret İçin İçerik', 50, 6],
-  ['m10', 'Modül 10', 'Otomasyon: Yapay Zekâ Senin Yerine Çalışsın', 58, 7],
-  ['m11', 'Modül 11', 'Web Sitesi Kurmak ve Yayınlamak', 42, 6],
-  ['m12', 'Modül 12', 'Güvenlik, KVKK, Telif ve Etik', 35, 5],
+  ['m07', 'Modül 7', 'Animasyon: Görselleri Hareketlendirmek', 49, 6],
+  ['m08', 'Modül 8', 'Video Öncesi Planlama ve Yapay Zekâ ile Video Üretimi', 72, 9],
+  ['m09', 'Modül 9', 'Ses, Kurgu ve Kalite: Videoyu Bitirmek', 66, 8],
+  ['m10', 'Modül 10', 'E-Ticaret İçin İçerik', 57, 7],
+  ['m11', 'Modül 11', 'Otomasyon: Yapay Zekâ Senin Yerine Çalışsın', 55, 7],
+  ['m12', 'Modül 12', 'Web Sitesi Kurmak ve Yayınlamak', 42, 6],
+  ['m13', 'Modül 13', 'Güvenlik, KVKK, Telif ve Etik', 35, 5],
 ];
 
 // ---------- yardımcılar ----------
@@ -94,6 +95,17 @@ ${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${
     const etiket = (e, k, cls) => `<div class="gv-etiket ${cls}" data-adim="${k}">${ikonKutu(e.ikon, cls === 'orta' ? 'yesil' : '')}<div><b>${md(e.baslik)}</b><span>${md(e.metin)}</span></div></div>`;
     return `${telefon(hikaye, 'hk-tel')}<div class="gv-etiketler">${etiket(ustB, 1, 'ust')}${etiket(orta, 3, 'orta')}${etiket(altB, 2, 'alt')}</div>`;
   },
+  // Tarih çizelgesi: yıllar soldan sağa adım adım gelir
+  tarih: (s) => `<div class="tarih"><i class="tarih-cizgi"></i>${s.ogeler.map((o, i) => `<div class="tarih-oge${o.vurgu ? ' vurgu' : ''}" data-adim="${i + 1}" style="--i:${i}"><b>${esc(o.yil)}</b><i class="tarih-nokta"></i><h3>${md(o.baslik)}</h3><span>${md(o.metin)}</span></div>`).join('')}</div>`,
+  // Kompozisyon: üçte bir ızgarası, ürünün yeri, yazı için boş alan, arayüz payı
+  kompozisyon: (s) => {
+    const kat = `<div class="kmp-kare"><div class="kmp-zemin"></div>
+<i class="kmp-izgara" data-adim="1"><i></i><i></i><i></i><i></i><b></b><b></b><b></b><b></b></i>
+<i class="kmp-tetik" data-adim="2"></i><i class="kmp-urun"><i class="ug-sabun"><b>LAVANTA</b></i><i class="ug-dal"></i></i>
+<div class="kmp-yazi" data-adim="3"><b>${md(s.yazi || 'Banyona spa gelsin')}</b></div>
+<i class="kmp-bos" data-adim="4"></i></div>`;
+    return `<div class="kmp">${kat}<ol class="kmp-liste">${s.maddeler.map((m, i) => `<li data-adim="${i + 1}">${ikonKutu(m.ikon)}<div><b>${md(m.baslik)}</b><span>${md(m.metin)}</span></div></li>`).join('')}</ol></div>`;
+  },
   // Video zaman çizgisi: oynatma çizgisi gerçek sürede ilerler, parçalar adım adım gelir
   zaman: (s) => {
     const T = s.toplam;
@@ -134,7 +146,7 @@ const TUR = {
     `<div class="cubuk${i ? ' soluk' : ''}" style="--i:${i}"><span>${md(o[0])}</span><div class="bar"><i style="width:${o[1]}%"></i></div><span class="yuzde">%${o[1]}</span></div>`).join('')}</div>${not(s)}`,
   kareler: (s) => `${ust(s)}${bas(s)}<div class="kareler">${s.kareler.map((k, i, a) =>
     `${i ? `<div class="ok"${adimA(s, i, a.length)}>${ikon('arrow-right')}</div>` : ''}<div class="kare"${adimA(s, i, a.length)}><img src="${esc(k.src)}" alt="${esc(k.etiket)}"><span>${md(k.etiket)}</span></div>`).join('')}</div>${not(s)}`,
-  harita: (s) => `${ust(s)}${bas(s)}<div class="harita">${s.ogeler.map((o, i) => `<div class="${o.vurgu ? 'vurgu' : ''}" style="--i:${i}"><b>${esc(o.no)}</b><span>${md(o.ad)}</span></div>`).join('')}</div>${not(s)}`,
+  harita: (s) => `${ust(s)}${bas(s)}<div class="harita"${s.sutun ? ` style="--sutun:${s.sutun}"` : ''}>${s.ogeler.map((o, i) => `<div class="${o.vurgu ? 'vurgu' : ''}" style="--i:${i}"><b>${esc(o.no)}</b><span>${md(o.ad)}</span></div>`).join('')}</div>${not(s)}`,
   etiketler: (s) => `${ust(s)}${bas(s)}<div class="etiketler-s">${s.ogeler.map((o, i) => `<span style="--i:${i}"${o.startsWith('!') ? ' class="k"' : ''}>${md(o.replace(/^!/, ''))}</span>`).join('')}</div>${not(s)}`,
   serbest: (s) => `${ust(s)}${bas(s)}${s.html}${not(s)}`,
   // Hareketli anlatım sahneleri: telefon akışı, ölçüler, profil ızgarası, güvenli alan, video zaman çizgisi

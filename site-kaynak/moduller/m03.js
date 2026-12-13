@@ -1,4 +1,4 @@
-// Modül 3 — Yapay Zekâyla Konuşmayı Öğrenmek (45 dk)
+// Modül 3 — Prompt Mühendisliği: Yapay Zekâyla Konuşmayı Öğrenmek (50 dk)
 const IYI_ISTEK = `Sen el yapımı doğal sabunlar satan Köpük Atölyesi markasının sosyal medya sorumlususun. Yeni çıkan lavanta sabunumuz için bir Instagram gönderi metni yaz.
 Hedef kitle: 25-40 yaş arası, doğal ürünleri seven ve cildine özen gösteren kişiler.
 Dil: Samimi ve sıcak; okura "sen" diye hitap et.
@@ -19,6 +19,13 @@ Işık: Pencereden gelen yumuşak sabah ışığı, hafif gölgeler.
 Açı: Göz hizasından yakın çekim; arka plan hafif bulanık.
 Ölçü: Dikey.`;
 
+const KOMPOZISYON_ISTEK = `Aynı sahneyi Instagram gönderisi için dikey 4:5 ölçüde yeniden üret.
+Kompozisyon: Sabun görselin sağ alt kısmında dursun. Üstteki üçte birlik bölüm sade ve boş kalsın; oraya sonradan yazı koyacağım. Önemli hiçbir şey kenarlara değmesin.
+Görselde olmasın: yazı, logo, filigran, insan eli, ikinci bir sabun.`;
+
+const STIL_AKTAR = `Yüklediğim fotoğraftaki sabunu, bu sohbetteki son görselin stilinde yeniden çiz: aynı sevimli 3B çizgi film tarzı, aynı renkler ve aynı yumuşak ışık.
+Sabunun şekli, rengi ve üzerindeki desen aynı kalsın.`;
+
 const VIDEO_ISTEK = `Dikey 9:16 video, 8 saniye.
 Sahne: Beyaz mermer bir banyo tezgâhında mor bir lavanta sabunu duruyor; yanında taze lavanta dalları var.
 Hareket: Sabunun üzerine yukarıdan yavaşça su damlaları düşüyor ve sabunun yüzeyinde hafif köpük oluşuyor.
@@ -34,21 +41,29 @@ const YAZDIR_CEVAP = `Arka plan beyaz mermer bir banyo tezgâhı. Video dikey ol
 
 module.exports = {
   kod: 'm03',
-  baslik: 'Yapay Zekâyla Konuşmayı Öğrenmek',
-  ozet: `Yapay zekâdan iyi sonuç almanın yolu doğru istek yazmak. Bu modülde yazı, görsel ve video için herkesin uygulayabileceği basit bir istek yazma yöntemi, isteği yapay zekâya yazdırma ve sonucu düzeltme öğretilir.`,
+  baslik: 'Prompt Mühendisliği: Yapay Zekâyla Konuşmayı Öğrenmek',
+  ozet: `Yapay zekâdan iyi sonuç almanın yolu doğru istek yazmak. Bu modülde prompt mühendisliğinin beş temeli (hedef, bağlam, stil, kompozisyon, tutarlılık), yazı, görsel ve video için herkesin uygulayabileceği basit bir istek yazma yöntemi, negatif istek, referans görselle yönlendirme, isteği yapay zekâya yazdırma ve sonucu düzeltme öğretilir.`,
   araclar: 'ChatGPT, Claude',
   hazirlik: [
     `ChatGPT ve Claude'u ayrı sekmelerde aç; her derse **yeni sohbetle** başla.`,
     `3.1'deki "kötü istek" denemesini ChatGPT'de **Geçici sohbet** ile yap (sağ üstteki simge [KONTROL ET]). ChatGPT'nin hafızası önceki Köpük Atölyesi sohbetlerini hatırlarsa kötü istek bile iyi sonuç verir ve gösterim bozulur.`,
-    `3.3'te iki görsel, 3.6'da bir görsel üreteceksin. Her biri bir dakika kadar sürebilir; beklerken söyleyeceğin cümleler kılavuzda var.`,
+    `3.6'daki referans görsel gösterimi için **Köpük Atölyesi lavanta sabunu fotoğrafını** (ya da kendi ürün fotoğrafını) masaüstünde hazır tut; dosya adı **lavanta-sabun.jpg**.`,
+    `3.3'te üç görsel, 3.6'da iki görsel üreteceksin. Her biri bir dakika kadar sürebilir; beklerken söyleyeceğin cümleler kılavuzda var.`,
     `3.4 için çekimden önce **Google Flow**'da kılavuzdaki video isteğiyle bir klip üret ve masaüstüne **ornek-video-istegi.mp4** adıyla kaydet. Videoda sadece oynatacaksın; Flow'u Modül 8'de anlatacaksın.`,
     `3.6'da gösterilen şablonları (bu sayfadaki bütün isteklerin metni) katılımcılara ders kaynağı olarak ekle.`,
   ],
   slaytlar: [
-    { id: 'kapak', tur: 'kapak', ust: 'Modül 3', baslik: 'Yapay Zekâyla Konuşmayı Öğrenmek', alt: 'Yazı, görsel ve video için doğru istek yazmak', bilgi: '6 ders · 45 dakika' },
+    { id: 'kapak', tur: 'kapak', ust: 'Modül 3 · Prompt mühendisliği', baslik: 'Yapay Zekâyla Konuşmayı Öğrenmek', alt: 'Yazı, görsel ve video için doğru istek yazmak', bilgi: '6 ders · 50 dakika' },
     // 3.1
-    { id: 'b31', tur: 'bolum', no: '3.1', baslik: 'İyi bir istek nasıl yazılır?', sure: 8 },
+    { id: 'b31', tur: 'bolum', no: '3.1', baslik: 'İyi bir istek nasıl yazılır? Prompt mühendisliğinin temelleri', sure: 10 },
     { id: 'akil', tur: 'alinti', zemin: 'koyu', ust: 'Önce şunu bil', metin: 'Yapay zekâ __aklını okuyamaz.__\nSöylemediğin her şeyi tahmin eder.', alt: 'İyi sonuç = açık istek' },
+    { id: 'bes-temel', tur: 'kartlar', ust: 'Prompt mühendisliği', baslik: 'İyi isteğin beş temeli', sutun: 5, sik: true, kartlar: [
+      { ikon: 'target', baslik: 'Hedef', metin: 'Ne üretilecek, ne işe yarayacak?' },
+      { ikon: 'book-open', baslik: 'Bağlam', metin: 'Marka, ürün, müşteri, nerede yayınlanacak?' },
+      { ikon: 'palette', baslik: 'Stil', metin: 'Dil ya da görünüş: samimi, profesyonel, 3B' },
+      { ikon: 'layout-grid', baslik: 'Kompozisyon', metin: 'Neyin nerede duracağı, düzen ve ölçü' },
+      { ikon: 'repeat', baslik: 'Tutarlılık', metin: 'Her seferinde aynı marka sesi ve görünüşü' },
+    ], not: 'Prompt mühendisliği = yapay zekâya ne istediğini açık ve düzenli anlatma becerisi.' },
     { id: 'kotu-iyi', tur: 'karsilastir', ust: 'Aynı iş, iki istek', baslik: 'Kötü istek, iyi istek', orta: 'vs',
       sol: { ikon: 'frown', baslik: 'Kötü istek', alt: '"Sabun için gönderi yaz."', isaret: 'x', maddeler: ['Hangi sabun?', 'Kim okuyacak?', 'Nasıl bir dil?', 'Ne kadar uzun?'] },
       sag: { ikon: 'smile', baslik: 'İyi istek', alt: 'Beş soruya cevap veriyor', maddeler: ['Lavanta sabunu için Instagram metni', '25-40 yaş, doğal ürün seven', 'Samimi, "sen" diye hitap', 'En fazla 4 cümle, 5 hashtag'] },
@@ -61,6 +76,12 @@ module.exports = {
       { ikon: 'quote', baslik: 'Örneğim var mı?', metin: 'Beğendiğin bir cümle ya da görsel' },
     ], not: 'Bonus: İsteğe bir rolle başla. "Sen markamın sosyal medya sorumlususun."' },
     { id: 'iyi-istek', tur: 'istek', ust: 'Beş soruya cevap veren istek', arac: 'ChatGPT', kucuk: true, metin: IYI_ISTEK },
+    { id: 'tutarlilik', tur: 'madde', ust: 'Beşinci temel', baslik: 'Tutarlılık: her seferinde aynı marka', maddeler: [
+      { ikon: 'user', metin: 'Her isteğe **aynı rol cümlesiyle** başla.' },
+      { ikon: 'bookmark', metin: 'Marka kurallarını tek bir metinde topla, her isteğe ekle (Modül 4).' },
+      { ikon: 'quote', metin: 'Beğendiğin bir sonucu **örnek** olarak ver.' },
+      { ikon: 'image', metin: 'Görselde aynı **stil kelimelerini** ve aynı **referans görseli** kullan.' },
+    ] },
     { id: 'kural31', tur: 'alinti', zemin: 'kirmizi', ust: 'Aklında kalsın', metin: 'Yapay zekâya bir __yeni çalışan__ gibi davran:\nNe istediğini açıkça anlat.' },
     // 3.2
     { id: 'b32', tur: 'bolum', no: '3.2', baslik: 'Gönderi yazısı, başlık ve hashtag istemek', sure: 7, araclar: 'ChatGPT, Claude' },
@@ -84,7 +105,7 @@ module.exports = {
       { ikon: 'pencil-line', metin: 'Son okumayı **sen** yap: Marka sesine uyuyor mu?' },
     ] },
     // 3.3
-    { id: 'b33', tur: 'bolum', no: '3.3', baslik: 'Görsel isteği yazmak', sure: 9, araclar: 'ChatGPT' },
+    { id: 'b33', tur: 'bolum', no: '3.3', baslik: 'Görsel isteği yazmak: kompozisyon ve negatif istek', sure: 10, araclar: 'ChatGPT' },
     { id: 'gorsel-parca', tur: 'kartlar', ust: 'Görsel isteğinin parçaları', baslik: 'Altı parça', sutun: 3, sik: true, kartlar: [
       { ikon: 'box', baslik: 'Konu', metin: 'Ne görünüyor? Renk, şekil, malzeme' },
       { ikon: 'house', baslik: 'Arka plan', metin: 'Nerede? Yanında neler var?' },
@@ -103,6 +124,19 @@ module.exports = {
       { ikon: 'type', metin: 'Yazının **yerini** söyle: üstte, altta, ortada.' },
       { ikon: 'search', metin: 'Sonuçta yazıyı **harf harf** kontrol et.' },
     ] },
+    { id: 'kompozisyon', tur: 'canli', sahne: 'kompozisyon', ust: 'Kompozisyon', baslik: 'Ürün nerede, yazı nerede?', yazi: 'Banyona spa gelsin', maddeler: [
+      { ikon: 'grid-3x3', baslik: 'Üçte bir kuralı', metin: 'Kareyi üçe böl; önemli şeyi çizgilerin kesiştiği yere koy.' },
+      { ikon: 'box', baslik: 'Ürünün yeri', metin: '"Sabun sağ altta dursun."' },
+      { ikon: 'type', baslik: 'Yazı için boş alan', metin: '"Üst kısım sade ve boş kalsın."' },
+      { ikon: 'square-dashed', baslik: 'Kenarlarda pay', metin: 'Önemli hiçbir şey kenara değmesin; kırpılabilir.' },
+    ] },
+    { id: 'negatif', tur: 'madde', ust: 'Negatif istek', baslik: 'İstemediğini de söyle', maddeler: [
+      { ikon: 'ban', metin: '**Ne olmasın?** Yazı, logo, filigran, insan eli, fazladan ürün.' },
+      { ikon: 'message-circle', metin: 'ChatGPT ve Gemini\'de isteğin sonuna ekle: **"Görselde yazı ve logo olmasın."**' },
+      { ikon: 'sliders-horizontal', metin: 'Bazı araçlarda ayrı bir **"Negatif istek" (Negative prompt)** kutusu var; örneğin Kling ve OpenArt.' },
+      { ikon: 'sparkles', metin: 'Mümkünse olumlu söyle: "kalabalık olmasın" yerine **"sade, boş arka plan"**.' },
+    ] },
+    { id: 'kompozisyon-istek', tur: 'istek', ust: 'Kompozisyon ve negatif istek', arac: 'ChatGPT', kucuk: true, metin: KOMPOZISYON_ISTEK },
     // 3.4
     { id: 'b34', tur: 'bolum', no: '3.4', baslik: 'Video isteği yazmak', sure: 8 },
     { id: 'video-fark', tur: 'alinti', zemin: 'koyu', ust: 'Fark ne?', metin: 'Video isteği = görsel isteği + __zaman__', alt: 'Ne oluyor, kamera ne yapıyor, ne duyuluyor?' },
@@ -140,7 +174,7 @@ module.exports = {
       sol: { ikon: 'message-circle', baslik: 'Önce Türkçe dene', maddeler: ['ChatGPT, Gemini, Canva ve Flow Türkçe anlar', 'Sonuç iyiyse çevirmeye gerek yok'] },
       sag: { ikon: 'globe', baslik: 'Gerekirse çevirt', maddeler: ['Sonuç isteğe uymuyorsa', 'Araç Türkçeyi iyi anlamıyorsa (örneğin Kling)', 'Ekrandaki yazı ve konuşma **Türkçe kalsın**'] } },
     // 3.6
-    { id: 'b36', tur: 'bolum', no: '3.6', baslik: 'Sonucu düzeltmek ve hazır şablonlar', sure: 6, araclar: 'ChatGPT' },
+    { id: 'b36', tur: 'bolum', no: '3.6', baslik: 'Sonucu düzeltmek, referans görsel ve hazır şablonlar', sure: 8, araclar: 'ChatGPT' },
     { id: 'duzelt', tur: 'karsilastir', ust: 'Beğenmedin mi?', baslik: 'Baştan başlama, düzelt', orta: 'vs',
       sol: { ikon: 'refresh-cw', baslik: 'Baştan başlamak', isaret: 'x', maddeler: ['Beğendiğin kısımlar da kaybolur', 'Her seferinde yeni bir sürpriz'] },
       sag: { ikon: 'pencil-line', baslik: 'Düzeltme istemek', maddeler: ['Aynı sohbette devam et', 'Sadece değişecek şeyi söyle', 'Geri kalanı korunur'] } },
@@ -150,12 +184,17 @@ module.exports = {
       { ikon: 'repeat', metin: 'Olmadıysa aynı düzeltmeyi farklı kelimelerle tekrar iste.' },
     ] },
     { id: 'cumleler', tur: 'etiketler', ust: 'Düzeltme için hazır cümleler', baslik: 'Kopyala, kullan', ogeler: ['Daha kısa yap', 'Daha samimi yaz', '!2. seçeneği geliştir', 'İlk cümleyi daha merak uyandırıcı yap', '!Geri kalan her şey aynı kalsın', 'Sadece arka planı değiştir', 'Ürünü hiç değiştirme', 'Yazıyı büyüt', 'Işığı daha sıcak yap', 'Kamerayı sabit tut'] },
+    { id: 'referans', tur: 'karsilastir', ust: 'Referans görselle yönlendirme', baslik: 'Göster, anlatması kolaylaşsın', orta: '+', sagVurgu: false,
+      sol: { ikon: 'box', baslik: 'Ürün referansı', maddeler: ['Ürününün gerçek fotoğrafını yükle', '"Bu sabunu aynen koru"', 'Ürün bozulmaz, sahne değişir (Modül 5)'] },
+      sag: { ikon: 'palette', baslik: 'Stil referansı', maddeler: ['Beğendiğin bir görseli yükle', '"Bu görselin renklerini, ışığını ve tarzını kullan"', 'Buna stil aktarımı denir'] },
+      not: 'Stil referansı olarak kendi görsellerini kullan. Başkasının görselini kopyalamak telif sorunudur (Modül 13).' },
+    { id: 'stil-aktar', tur: 'istek', ust: 'Stil aktarımı', arac: 'ChatGPT', kucuk: true, metin: STIL_AKTAR },
     { id: 'sablonlar', tur: 'kartlar', ust: 'Ders kaynaklarında', baslik: 'Hazır istek şablonların', sutun: 3, sik: true, kartlar: [
       { ikon: 'file-text', baslik: 'Gönderi metni', metin: '3 seçenek, gerçek soru, 5 hashtag' },
-      { ikon: 'image', baslik: 'Görsel', metin: 'Altı parçalı görsel isteği' },
+      { ikon: 'image', baslik: 'Görsel', metin: 'Altı parça, kompozisyon, negatif istek' },
       { ikon: 'clapperboard', baslik: 'Video', metin: 'Beş parçalı video isteği' },
       { ikon: 'circle-help', baslik: 'İstek yazdırma', metin: '"Önce bana soru sor"' },
-      { ikon: 'pencil-line', baslik: 'Düzeltme', metin: 'Hazır düzeltme cümleleri' },
+      { ikon: 'pencil-line', baslik: 'Düzeltme ve stil aktarımı', metin: 'Hazır düzeltme cümleleri, referans isteği' },
       { ikon: 'bookmark', baslik: 'Kendi şablonun', metin: 'Beğendiğin istekleri bir notta sakla' },
     ] },
     { id: 'uygulama', tur: 'akis', ust: 'Uygulama', baslik: 'Kendi ürünün için üç istek', adimlar: [
@@ -163,21 +202,24 @@ module.exports = {
       { ikon: 'image', baslik: 'Görsel isteği', metin: 'Altı parçayı doldur' },
       { ikon: 'clapperboard', baslik: 'Video isteği', metin: 'Beş parçayı doldur' },
     ], not: 'Bu üç isteği sakla; sonraki modüllerde kullanacağız.' },
-    { id: 'ozet', tur: 'madde', ust: 'Modül 3 özeti', baslik: 'Neler öğrendik?', maddeler: [
+    { id: 'ozet', tur: 'madde', ust: 'Modül 3 özeti', baslik: 'Neler öğrendik?', kucuk: true, maddeler: [
+      { ikon: 'target', metin: 'Prompt mühendisliğinin 5 temeli: **hedef, bağlam, stil, kompozisyon, tutarlılık.**' },
       { ikon: 'list-checks', metin: 'İstekten önce **5 soru**: ne, kimin için, nasıl bir dil, hangi ölçü, örnek.' },
       { ikon: 'hand', metin: 'Gönderide **ilk cümle** kaydırmayı durdurur; etkileşim dilenmez, gerçek soru sorulur.' },
-      { ikon: 'image', metin: 'Görsel: konu, arka plan, stil, ışık, açı, ölçü. Video: sahne, hareket, kamera, ses, süre.' },
-      { ikon: 'pencil-line', metin: 'İsteği yapay zekâya yazdır; sonucu **tek tek** düzelt.' },
+      { ikon: 'image', metin: 'Görsel: konu, arka plan, stil, ışık, açı, ölçü; yerleşimi ve **istemediğini** de söyle.' },
+      { ikon: 'clapperboard', metin: 'Video: sahne, hareket, kamera, ses, süre.' },
+      { ikon: 'pencil-line', metin: 'İsteği yapay zekâya yazdır; sonucu **tek tek** düzelt; **referans görselle** yönlendir.' },
     ] },
   ],
   dersler: [
     {
-      no: '3.1', baslik: 'İyi bir istek nasıl yazılır?', sure: 8, araclar: 'ChatGPT', ortak: 'Benzer',
+      no: '3.1', baslik: 'İyi bir istek nasıl yazılır? Prompt mühendisliğinin temelleri', sure: 10, araclar: 'ChatGPT', ortak: 'Benzer',
       akis: [
         ['goster', 'kapak'],
         ['soyle', [
           `Üçüncü modüle hoş geldin. Araçlarımız hazır. Şimdi onlarla nasıl konuşacağımızı öğreneceğiz.`,
           `Yapay zekâya yazdığımız her mesaja "istek" diyoruz. İngilizcede buna "prompt" deniyor; bu kelimeyi çok duyacaksın. Bu eğitimde ben "istek" diyeceğim.`,
+          `İyi istek yazma becerisinin de bir adı var: prompt mühendisliği. Kulağa çok teknik geliyor, değil mi? Aslında hiç değil. Prompt mühendisliği, yapay zekâya ne istediğini açık ve düzenli anlatma becerisi. Kod yok, formül yok; sadece doğru cümleler var.`,
           `Bu modül, eğitimin en önemli modüllerinden biri. Çünkü yazı, görsel ya da video, ne üretirsen üret, sonucun kalitesi isteğinin kalitesine bağlı.`,
         ]],
         ['goster', 'b31'],
@@ -186,6 +228,16 @@ module.exports = {
           `Önce şunu bilmen gerekiyor: Yapay zekâ aklını okuyamaz.`,
           `Sen ona "bir gönderi yaz" dediğinde, aklındaki ürünü, müşterini, markanın üslubunu bilmez. Söylemediğin her şeyi tahmin eder. Tahmin ettiği şey de genellikle en sıradan cevaptır.`,
           `İsteğin ne kadar açıksa, sonuç o kadar sana özel olur.`,
+        ]],
+        ['goster', 'bes-temel'],
+        ['soyle', [
+          `İyi bir isteğin beş temeli var.`,
+          `Bir: Hedef. Ne üretilecek ve ne işe yarayacak? Sadece "gönderi" değil; "yeni ürünü tanıtan, yorum getiren bir gönderi".`,
+          `İki: Bağlam. Markan, ürünün, müşterin kim ve bu içerik nerede yayınlanacak? Instagram mı, web sitesi mi, ürün sayfası mı?`,
+          `Üç: Stil. Yazıda dilin nasıl olacağı; görselde nasıl görüneceği. Samimi mi, profesyonel mi; fotoğraf mı, üç boyutlu çizgi film mi?`,
+          `Dört: Kompozisyon. Neyin nerede duracağı. Yazıda hangi sırayla, kaç cümle; görselde ürün nerede, yazı nerede, ölçüsü ne?`,
+          `Beş: Tutarlılık. Bugün ürettiğin içerik ile yarın ürettiğin içerik aynı markaya ait gibi durmalı. Aynı ses, aynı renkler, aynı görünüş.`,
+          `Bu beş temeli her istekte tek tek düşünmek zor gelebilir. Merak etme; birazdan sana bunları kolayca uygulamanın yolunu göstereceğim.`,
         ]],
         ['goster', 'kotu-iyi'],
         ['soyle', [
@@ -200,13 +252,14 @@ module.exports = {
         ['soyle', `Cevaba bak. Fena değil ama hiçbir markaya ait değil. Bu metni dünyadaki herhangi bir sabun markası kullanabilir.`],
         ['goster', 'bes-soru'],
         ['soyle', [
-          `İyi bir istek yazmak için sana çok basit bir yöntem vereceğim: İstek yazmadan önce kendine beş soru sor.`,
+          `İşte beş temeli kolayca uygulamanın yolu: İstek yazmadan önce kendine beş soru sor.`,
           `Bir: Ne istiyorum? Gönderi metni mi, görsel mi, video mu?`,
           `İki: Kimin için? Müşterin kim; kaç yaşında, neyi seviyor?`,
           `Üç: Nasıl bir dille? Samimi mi, resmî mi, esprili mi?`,
           `Dört: Hangi ölçüde? Kaç cümle, kaç saniye, hangi boyut?`,
           `Beş: Örneğim var mı? Beğendiğin bir cümleyi ya da görseli örnek olarak verirsen, yapay zekâ ne istediğini çok daha iyi anlar.`,
           `Bir de bonus: İsteğe bir rolle başla. "Sen markamın sosyal medya sorumlususun" gibi. Böylece yapay zekâ o işi bilen biri gibi cevap verir.`,
+          `Bu beş soruyu cevapladığında hedefi, bağlamı, stili ve ölçüyü zaten söylemiş olursun.`,
         ]],
         ['goster', 'iyi-istek'],
         ['soyle', `İşte beş soruya cevap veren isteğimiz. Rolü var, ürünü var, hedef kitlesi var, dili, uzunluğu ve örneği var. Aynı geçici sohbette deneyelim.`],
@@ -217,6 +270,14 @@ module.exports = {
         ['soyle', [
           `Farkı görüyor musun? Bu metin artık bizim markamıza ait. Lavanta sabunundan bahsediyor, müşterimize "sen" diye sesleniyor ve ilk cümlesi merak uyandırıyor.`,
           `İsteği yazmak bir dakikamı aldı ama sonucu düzeltmek için harcayacağım on dakikayı kurtardı.`,
+        ]],
+        ['goster', 'tutarlilik'],
+        ['soyle', [
+          `Beşinci temele, yani tutarlılığa biraz daha yakından bakalım; çünkü bir markayı tanınır yapan şey bu.`,
+          `Her isteğe aynı rol cümlesiyle başla: "Sen Köpük Atölyesi'nin sosyal medya sorumlususun."`,
+          `Markanın kurallarını, yani dilini, renklerini, sevmediğin kelimeleri tek bir metinde topla ve her isteğe ekle. Bunu Modül 4'te birlikte hazırlayacağız ve yapay zekâya kalıcı olarak öğreteceğiz.`,
+          `Beğendiğin bir sonucu örnek olarak ver: "Bu gönderinin üslubuyla yaz."`,
+          `Görsellerde de aynı stil kelimelerini ve aynı referans görseli kullan. Referans görselle çalışmayı bu modülün son dersinde göreceğiz.`,
         ]],
         ['sonuc', `Aynı sohbette iki gönderi metni: sıradan bir metin ve Köpük Atölyesi'ne özel bir metin.`],
         ['goster', 'kural31'],
@@ -268,7 +329,7 @@ module.exports = {
       ],
     },
     {
-      no: '3.3', baslik: 'Görsel isteği yazmak', sure: 9, araclar: 'ChatGPT',
+      no: '3.3', baslik: 'Görsel isteği yazmak: kompozisyon ve negatif istek', sure: 10, araclar: 'ChatGPT',
       akis: [
         ['goster', 'b33'],
         ['soyle', [
@@ -314,8 +375,34 @@ module.exports = {
         ]],
         ['goster', 'yazi-ipucu'],
         ['soyle', `Bir ipucu daha: Görselin üzerinde yazı olacaksa, yazılacak cümleyi tırnak içinde ve tam olarak ver, yerini de söyle. Sonuç gelince de yazıyı harf harf kontrol et.`],
-        ['sonuc', `Aynı sohbette iki görsel: tek kelimelik istekle ve altı parçalı istekle üretilmiş lavanta sabunu.`],
-        ['dikkat', `İkinci görseli silme; 3.6'da aynı sohbette düzeltme yapacaksın.`],
+        ['goster', 'kompozisyon'],
+        ['soyle', [
+          `Şimdi beş temelden biri olan kompozisyona geçelim. Kompozisyon, görselde neyin nerede duracağı demek.`,
+          `Bir: Üçte bir kuralı. Kareyi hayalinde yatay ve dikey olarak üçe böl. Önemli şeyi tam ortaya değil, bu çizgilerin kesiştiği noktalardan birine koyduğunda görsel daha canlı ve dengeli durur.`,
+          `İki: Ürünün yeri. Bunu isteğinde açıkça söyleyebilirsin: "Sabun sağ altta dursun."`,
+          `Üç: Yazı için boş alan. Görselin üzerine sonradan yazı koyacaksan, o alanı baştan iste: "Üst kısım sade ve boş kalsın." Yoksa yazıyı koyacak yer bulamazsın.`,
+          `Dört: Kenarlarda pay. Önemli hiçbir şey kenara değmesin. Modül 6'da göreceğiz: Instagram görselleri bazı yerlerde kenarlarından kırpıyor.`,
+          `Ürünü tek başına tanıtırken ortada durması da doğru. Ama üzerine yazı koyacaksan ürünü bir kenara al.`,
+        ]],
+        ['goster', 'negatif'],
+        ['soyle', [
+          `Bazen istediğini söylemek yetmez; istemediğini de söylemen gerekir. Buna negatif istek diyoruz.`,
+          `Görsel araçları bazen kendiliğinden yazı, logo, fazladan bir ürün ya da yarım bir insan eli ekler. Bunları istemiyorsan isteğin sonuna ekle: "Görselde yazı ve logo olmasın."`,
+          `Bazı araçlarda negatif istek için ayrı bir kutu bulunuyor; Kling ve OpenArt'ta göreceksin. İstemediğin şeyleri oraya yazarsın.`,
+          `Bir ipucu: Mümkünse olumlu söyle. "Kalabalık olmasın" yerine "sade, boş bir arka plan" demek çoğu zaman daha iyi sonuç verir.`,
+          `Şimdi kompozisyonu ve negatif isteği aynı sohbette birlikte deneyelim.`,
+        ]],
+        ['goster', 'kompozisyon-istek'],
+        ['yap', { ekran: 'ChatGPT, aynı sohbet', adimlar: [
+          `Kompozisyon isteğini yapıştır, **Enter**.`,
+          `Görsel gelince büyüt; sabunun yerini ve üstteki boş alanı fareyle göster.`,
+        ], istek: KOMPOZISYON_ISTEK }],
+        ['dal', [
+          { kosul: 'Kompozisyon istendiği gibiyse:', soyle: `Bak: Sabun sağ altta, üst kısım boş ve sade. Bu alana kampanya yazımızı rahatça koyabiliriz. Görselde ne yazı var ne logo. Bunu Modül 6'da Canva'da kullanacağız.` },
+          { kosul: 'Sabun yerinde değilse ya da istenmeyen bir şey varsa:', soyle: `Görsel istediğime yakın ama şu kısım olmadı. Görsel araçları yerleşimi her zaman yüzde yüz tutturamıyor. Bunu baştan üreterek değil, düzeltme isteyerek çözeceğiz; bu modülün son dersinde göstereceğim.` },
+        ]],
+        ['sonuc', `Aynı sohbette üç görsel: tek kelimelik istekle, altı parçalı istekle ve kompozisyonu belirlenmiş, yazı için üstü boş bırakılmış lavanta sabunu.`],
+        ['dikkat', `Bu sohbeti silme; 3.6'da aynı sohbette düzeltme ve referans görselle çalışma yapacaksın.`],
       ],
     },
     {
@@ -345,7 +432,7 @@ module.exports = {
         ['goster', 'tek-sahne'],
         ['soyle', [
           `Video isteğinde en sık yapılan hata, bir klibe çok fazla şey sığdırmaya çalışmak.`,
-          `Video araçları bir seferde genellikle beş ile on saniye arasında bir klip üretir. Bu kadar kısa bir sürede tek bir sahne ve tek bir ana hareket iste. Daha uzun bir video istiyorsan, birden fazla klip üretip birleştireceğiz; bunu Modül 8'de yapacağız.`,
+          `Video araçları bir seferde genellikle beş ile on saniye arasında bir klip üretir. Bu kadar kısa bir sürede tek bir sahne ve tek bir ana hareket iste. Daha uzun bir video istiyorsan, birden fazla klip üretip birleştireceğiz: Klipleri Modül 8'de üretecek, Modül 9'da CapCut'ta birleştireceğiz.`,
           `Videoda biri konuşacaksa söyleyeceği cümleyi tırnak içinde yaz ve kısa tut.`,
           `Videoda ürünün varsa şu cümleyi mutlaka ekle: "Ürünün şekli ve rengi hiç değişmesin." Video araçları hareket ettirirken ürünü bozmaya meyillidir.`,
         ]],
@@ -408,7 +495,7 @@ module.exports = {
       ],
     },
     {
-      no: '3.6', baslik: 'Sonucu düzeltmek ve hazır şablonlar', sure: 6, araclar: 'ChatGPT',
+      no: '3.6', baslik: 'Sonucu düzeltmek, referans görsel ve hazır şablonlar', sure: 8, araclar: 'ChatGPT, ürün fotoğrafı',
       akis: [
         ['goster', 'b36'],
         ['goster', 'duzelt'],
@@ -425,7 +512,7 @@ module.exports = {
           `3.3'te ürettiğimiz görselin stilini değiştirerek deneyelim.`,
         ]],
         ['yap', { ekran: 'ChatGPT, 3.3\'teki sohbet', adimlar: [
-          `3.3'te altı parçalı görseli ürettiğin sohbeti sol menüden aç.`,
+          `3.3'teki sohbeti sol menüden aç; en alttaki kompozisyon görseli ekranda olsun.`,
           `Düzeltme isteğini yaz, **Enter**.`,
           `Yeni görsel gelince önceki görselle karşılaştır: sabunun yeri, mermer, cam şişe, lavanta dalları.`,
         ], istek: `Bu görseldeki her şey aynı kalsın. Sadece stili sevimli 3B çizgi film tarzına çevir.` }],
@@ -435,9 +522,28 @@ module.exports = {
         ]],
         ['goster', 'cumleler'],
         ['soyle', `Düzeltme için en çok kullanacağın cümleleri bir araya getirdim: "Daha kısa yap", "Daha samimi yaz", "Sadece arka planı değiştir", "Ürünü hiç değiştirme" ve en önemlisi "Geri kalan her şey aynı kalsın".`],
+        ['goster', 'referans'],
+        ['soyle', [
+          `Şimdiye kadar her şeyi kelimelerle anlattık. Ama bazen bir görsel, yüz kelimeden daha iyi anlatır. İsteğine görsel eklemeye referans görselle yönlendirme diyoruz. İki şekilde kullanacağız.`,
+          `Soldaki ürün referansı: Ürününün gerçek fotoğrafını yüklersin ve "Bu sabunu aynen koru" dersin. Yapay zekâ ürünü uydurmaz, senin ürününü kullanır. Bunu Modül 5'te ayrıntılı yapacağız.`,
+          `Sağdaki stil referansı: Beğendiğin bir görseli yüklersin ve "Bu görselin renklerini, ışığını ve tarzını kullan" dersin. Buna stil aktarımı deniyor.`,
+          `Önemli bir kural: Stil referansı olarak kendi görsellerini kullan. Başkasının görselini kopyalamak telif sorunu doğurur; bunu Modül 13'te konuşacağız.`,
+          `Şimdi gerçek sabun fotoğrafımızı az önceki 3B görselin stiline aktaralım.`,
+        ]],
+        ['goster', 'stil-aktar'],
+        ['yap', { ekran: 'ChatGPT, aynı sohbet', adimlar: [
+          `Mesaj kutusunun solundaki **+** simgesine tıkla, **Fotoğraf ve dosya ekle**'yi seç. [KONTROL ET]`,
+          `Masaüstündeki **lavanta-sabun.jpg** dosyasını seç.`,
+          `Stil aktarımı isteğini yapıştır, **Enter**.`,
+          `Yeni görseli, yüklediğin fotoğrafla yan yana göster: sabunun şekli, rengi ve deseni.`,
+        ], istek: STIL_AKTAR }],
+        ['dal', [
+          { kosul: 'Sabun korunduysa:', soyle: `Bak: Bu bizim gerçek sabunumuz; şekli ve rengi aynı. Ama artık az önceki 3B görselin tarzında. Bu yöntemle bütün ürünlerini aynı stilde gösterebilirsin; yani tutarlılık.` },
+          { kosul: 'Sabun değiştiyse:', soyle: `Stil aktarıldı ama sabunun şu kısmı değişti. Stil değiştirirken ürünü yüzde yüz korumak zor olabiliyor. Ürünün aynen kalması gereken işlerde Modül 5'te göreceğimiz Gemini daha başarılı.` },
+        ]],
         ['goster', 'sablonlar'],
         ['soyle', [
-          `Bu modülde kullandığımız bütün istekleri hazır şablon olarak ders kaynaklarına ekledim. Gönderi metni, görsel, video, istek yazdırma ve düzeltme cümleleri. Kopyalayıp kendi ürününe göre değiştirerek kullanabilirsin.`,
+          `Bu modülde kullandığımız bütün istekleri hazır şablon olarak ders kaynaklarına ekledim. Gönderi metni, görsel, kompozisyon, video, istek yazdırma, düzeltme cümleleri ve stil aktarımı. Kopyalayıp kendi ürününe göre değiştirerek kullanabilirsin.`,
           `Bir de alışkanlık edin: Güzel sonuç veren bir istek yazdığında onu bir not dosyasında sakla. Zamanla kendi şablon kütüphanen oluşur.`,
         ]],
         ['goster', 'uygulama'],
@@ -447,10 +553,10 @@ module.exports = {
         ]],
         ['goster', 'ozet'],
         ['soyle', [
-          `Özetleyelim. İstek yazmadan önce beş soru soruyoruz. Gönderide ilk cümle kaydırmayı durdurur; etkileşimi dilenmiyor, gerçek bir soru soruyoruz. Görselin altı, videonun beş parçası var. İsteği yapay zekâya yazdırabiliriz ve sonucu baştan üretmek yerine tek tek düzeltiyoruz.`,
+          `Özetleyelim. İyi bir isteğin beş temeli var: hedef, bağlam, stil, kompozisyon ve tutarlılık. Bunları uygulamak için istek yazmadan önce beş soru soruyoruz. Gönderide ilk cümle kaydırmayı durdurur; etkileşimi dilenmiyor, gerçek bir soru soruyoruz. Görselin altı, videonun beş parçası var; görselde ürünün yerini ve istemediğimiz şeyleri de söylüyoruz. İsteği yapay zekâya yazdırabiliriz, referans görselle yönlendirebiliriz ve sonucu baştan üretmek yerine tek tek düzeltiyoruz.`,
           `Bir sonraki modülde bu bilgilerle markamızın kimliğini oluşturacağız: logo, renkler ve markamızın maskotu Baloncuk.`,
         ]],
-        ['sonuc', `3.3'teki görselin 3B çizgi film stilindeki hâli; katılımcıya verilen şablon listesi.`],
+        ['sonuc', `3.3'teki görselin 3B çizgi film stilindeki hâli; gerçek ürün fotoğrafının aynı stile aktarılmış hâli; katılımcıya verilen şablon listesi.`],
       ],
     },
   ],
@@ -458,6 +564,7 @@ module.exports = {
     `Instagram'ın hashtag sınırı (gönderi başına 5, Aralık 2025): [[Social Media Today|https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/]], [[Business Today|https://www.businesstoday.in/technology/news/story/no-more-hashtag-stuffing-instagram-limits-hashtag-usage-to-just-5-per-reel-and-post-507444-2025-12-19]].`,
     `Etkileşim tuzağının takipçi olmayanlara önerilmemesi: [[Instagram Yardım Merkezi: Öneri yönergeleri|https://help.instagram.com/313829416281232]], [[Instagram Creators: Recommendations|https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators]].`,
     `Akışta metnin ilk bir iki satırının (yaklaşık 125 karakter) görünmesi resmî bir sayı değildir, ölçümlere dayanır: [[Sendible|https://www.sendible.com/insights/instagram-character-limit]].`,
+    `Negatif istek kutusu: Kling'in görsel ve video ekranında "Negative prompt" alanı bulunur; OpenArt'ta bazı modellerde aynı alan vardır. Arayüzler sık değişir. [KONTROL ET]`,
     `Instagram'ın en önemli sinyalleri (izlenme süresi, beğeni, gönderme): Adam Mosseri'nin 2025 açıklamaları; ayrıntı Modül 8.1'de.`,
   ],
 };

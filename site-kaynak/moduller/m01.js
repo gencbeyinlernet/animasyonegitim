@@ -1,4 +1,4 @@
-// Modül 1 — Yapay Zekâyı Anlamak (45 dk)
+// Modül 1 — Yapay Zekâyı Anlamak (47 dk)
 const KLIP_ISTEGI = `Kamera yavaşça ürüne yaklaşıyor. Sabunun üzerinde hafif bir ışık parlaması geziniyor. Arka plan sabit kalıyor. Ürünün şekli, rengi ve üzerindeki yazı hiç değişmesin.`;
 
 module.exports = {
@@ -16,9 +16,9 @@ module.exports = {
     `Masaüstünde **hatali-gorsel.png**: yazısı ya da eli bozuk çıkmış bir yapay zekâ görseli (1.6 için; nasıl üretileceği 1.6 hazırlık kutusunda).`,
   ],
   slaytlar: [
-    { id: 'kapak', tur: 'kapak', ust: 'Modül 1', baslik: 'Yapay Zekâyı Anlamak', alt: 'Kullanacağımız bütün araçların arkasındaki sistem, en basit hâliyle', bilgi: '6 ders · 45 dakika' },
+    { id: 'kapak', tur: 'kapak', ust: 'Modül 1', baslik: 'Yapay Zekâyı Anlamak', alt: 'Kullanacağımız bütün araçların arkasındaki sistem, en basit hâliyle', bilgi: '6 ders · 47 dakika' },
     // 1.1
-    { id: 'b11', tur: 'bolum', no: '1.1', baslik: 'Yapay zekâ nedir?', sure: 8 },
+    { id: 'b11', tur: 'bolum', no: '1.1', baslik: 'Yapay zekâ nedir? Üretken yapay zekânın kısa tarihi', sure: 9 },
     { id: 'hergun', tur: 'kartlar', ust: 'Günlük hayatta yapay zekâ', baslik: 'Sen zaten her gün yapay zekâ kullanıyorsun', sutun: 4, kartlar: [
       { ikon: 'keyboard', baslik: 'Klavye', metin: 'Yazarken bir sonraki kelimeyi tahmin eder' },
       { ikon: 'navigation', baslik: 'Navigasyon', metin: 'Trafiğe bakıp varış süresini hesaplar' },
@@ -36,6 +36,20 @@ module.exports = {
       { ikon: 'mic', baslik: 'Ses', metin: 'Türkçe seslendirme' },
       { ikon: 'music', baslik: 'Müzik', metin: 'Videoya özel müzik' },
     ], not: 'Eski sistemler daha çok ayırır ve önerir. Üreten yapay zekâ yeni içerik ortaya koyar.' },
+    { id: 'tarihce', tur: 'canli', sahne: 'tarih', ust: 'Kısa tarih', baslik: 'Üretken yapay zekâ nereden geldi?', ogeler: [
+      { yil: '2014', baslik: 'GAN', metin: 'İki yapay zekâ birbirini eğitir; makine görsel üretmeyi öğrenir.' },
+      { yil: '2017', baslik: 'Transformer', metin: 'Bugünkü dil modellerinin temeli yayımlanır.' },
+      { yil: '2021–22', baslik: 'DALL-E, Midjourney, Stable Diffusion', metin: 'Yazıdan görsel herkesin eline geçer.' },
+      { yil: '2022', baslik: 'ChatGPT', metin: '30 Kasım: üretken yapay zekâ milyonlara ulaşır.', vurgu: true },
+      { yil: '2024–25', baslik: 'Sora, Kling, Veo 3', metin: 'Gerçekçi video; sonra sesiyle birlikte video.' },
+      { yil: '2026', baslik: 'Hız ve değişim', metin: 'Daha uzun, sesli klipler; Sora kapanır, yenileri gelir.' },
+    ] },
+    { id: 'gelecek', tur: 'kartlar', ust: 'Önümüzdeki yıllar', baslik: 'Neler bekleniyor?', sutun: 4, kartlar: [
+      { ikon: 'film', baslik: 'Daha uzun videolar', metin: 'Tek seferde dakikalarca tutarlı sahne' },
+      { ikon: 'zap', baslik: 'Anında üretim', metin: 'Konuşurken değişen görüntü, canlı düzenleme' },
+      { ikon: 'bot', baslik: 'İşi bitiren ajanlar', metin: 'Fikirden paylaşıma kadar bütün adımlar' },
+      { ikon: 'tag', baslik: 'Etiket kuralları', metin: 'Yapay zekâ içeriğini işaretleme zorunluluğu artıyor' },
+    ], not: 'Tahminler kesin değil; ama yön belli: Araçlar değişir, istek yazma ve kontrol etme becerisi kalır.' },
     { id: 'istek-terim', tur: 'istek', ust: 'İlk terimimiz: istek (prompt)', baslik: 'Yapay zekâya yazdığın talimat', arac: 'ChatGPT', metin: 'Yapay zekâyı 10 yaşındaki bir çocuğa iki cümleyle anlat.', not: 'İngilizcesi "prompt". Bu eğitimde "istek" diyeceğiz. İyi istek yazmayı Modül 3\'te öğreneceğiz.' },
     // 1.2
     { id: 'b12', tur: 'bolum', no: '1.2', baslik: 'ChatGPT, Claude ve Gemini nasıl çalışır?', sure: 9 },
@@ -58,7 +72,7 @@ module.exports = {
     ], not: 'Claude fotoğraf gibi görsel üretmez. Tasarımı kodla oluşturur ya da Canva gibi araçlara bağlanarak yapar.' },
     { id: 'deney', tur: 'istek', ust: 'Deney: aynı istek, üç araç', baslik: 'Hangisinin cevabını daha çok beğeneceksin?', arac: 'ChatGPT · Claude · Gemini', metin: 'El yapımı doğal sabun satan küçük bir marka için Instagram gönderi metni yaz. Samimi bir dil kullan. En fazla 3 cümle olsun ve sonuna 3 hashtag ekle.' },
     // 1.3
-    { id: 'b13', tur: 'bolum', no: '1.3', baslik: 'Resim yapan yapay zekâ nasıl çalışır?', sure: 8 },
+    { id: 'b13', tur: 'bolum', no: '1.3', baslik: 'Resim yapan yapay zekâ nasıl çalışır? Difüzyon', sure: 9 },
     { id: 'gorsel-ogrenir', tur: 'akis', ust: 'Görsel modeli nasıl öğrenir?', baslik: 'Kelimeler ile görüntüler arasındaki bağ', adimlar: [
       { ikon: 'images', baslik: 'Milyonlarca görsel', metin: 'Fotoğraflar, çizimler, tasarımlar' },
       { ikon: 'message-square-text', baslik: 'Her birinin açıklaması', metin: '"Ahşap masada duran mor bir sabun"' },
@@ -69,7 +83,12 @@ module.exports = {
       { src: '../assets/img/m01-adim2.webp', etiket: 'Kaba şekiller' },
       { src: '../assets/img/m01-adim3.webp', etiket: 'Ayrıntılar' },
       { src: '../assets/img/m01-adim4.webp', etiket: 'Bitmiş görsel' },
-    ], not: 'Birçok görsel modeli bu yolla çalışır. Her model aynı yöntemi kullanmaz ama sonuç aynıdır: yazdığın her kelime görseli etkiler.' },
+    ], not: 'Bu yönteme difüzyon denir. Her model aynı yöntemi kullanmaz ama sonuç aynıdır: yazdığın her kelime görseli etkiler.' },
+    { id: 'ilk-araclar', tur: 'kartlar', ust: 'İlk ünlü görsel modelleri', baslik: 'Üç isim çok duyacaksın', sutun: 3, kartlar: [
+      { ikon: 'sparkles', baslik: 'DALL-E', metin: 'OpenAI, 2021. Yazıdan görseli geniş kitleye tanıttı; 2022\'deki ikinci sürümü difüzyonla çalıştı.' },
+      { ikon: 'cpu', baslik: 'Stable Diffusion', metin: '2022. Açık kaynak; bilgisayara kurulur, güçlü ekran kartı ve teknik bilgi ister.' },
+      { ikon: 'palette', baslik: 'Midjourney', metin: '2022. Sanatsal ve estetik görselleriyle ünlü; ücretli.' },
+    ], not: 'Bu eğitimde kurulum gerektirmeyen araçları kullanacağız: ChatGPT, Gemini (Nano Banana), Kling ve OpenArt.' },
     { id: 'bozulur', tur: 'kartlar', ust: 'Nerede hata yapar?', baslik: 'Üç klasik hata', sutun: 3, kartlar: [
       { ikon: 'hand', baslik: 'Eller', metin: 'Parmaklar üst üste biner; fazla ya da eksik parmak çıkabilir.' },
       { ikon: 'type', baslik: 'Yazılar', metin: 'Harfleri okumaz, şekil olarak çizer. Ş, Ğ, İ ve ı karışabilir.' },
@@ -89,7 +108,7 @@ module.exports = {
       { ikon: 'cpu', metin: 'Her saniye onlarca kare demek; çok büyük işlem gücü gerekir.' },
       { ikon: 'coins', metin: 'Araçlar kredi ile çalışır; en çok krediyi video harcar.' },
       { ikon: 'triangle-alert', metin: 'Video uzadıkça her şeyi tutarlı tutmak zorlaşır.' },
-      { ikon: 'layers', metin: '**Çözüm:** kısa klipler üretip birleştirmek. Bunu Modül 8\'de montajsız yapacağız.' },
+      { ikon: 'layers', metin: '**Çözüm:** kısa klipler üretip birleştirmek. Bunu Modül 9\'da CapCut ile yapacağız.' },
     ] },
     { id: 'baslat', tur: 'karsilastir', ust: 'Videoyu nereden başlatırsın?', baslik: 'Ürün videosunda fotoğraftan başla', ortaIkon: 'arrow-right',
       sol: { ikon: 'type', renk: 'gri', baslik: 'Yazıdan video', alt: 'Sadece tarif yazarsın', maddeler: ['Sahne, karakter, atmosfer için güçlü', 'Ürünü model hayal eder'] },
@@ -114,12 +133,12 @@ module.exports = {
       ['Sohbet botu', 'Soruya cevap verir', '"İndirim gönderisi için metin yaz."'],
       ['Otomasyon', 'Belirlenen işi belirlenen zamanda tekrarlar', '"Her pazartesi 09.00\'da haftanın gönderi fikirlerini hazırla."'],
       ['Ajan', 'Hedefe göre plan yapar, araç kullanır', '"İndirim gönderisini Canva\'da hazırla."'],
-    ], not: 'Ajan ile otomasyon birleşince yapay zekâ senin yerine düzenli iş yapar (Modül 10).' },
+    ], not: 'Ajan ile otomasyon birleşince yapay zekâ senin yerine düzenli iş yapar (Modül 11).' },
     { id: 'nerede', tur: 'kartlar', ust: 'Bu eğitimde ajanlar', baslik: 'Yapay zekâya iş yaptıracağımız yerler', sutun: 4, kartlar: [
       { ikon: 'palette', baslik: 'Canva\'da tasarım', metin: 'Modül 6' },
-      { ikon: 'clapperboard', baslik: 'Video birleştirme', metin: 'Modül 8' },
-      { ikon: 'folder', baslik: 'Klasördeki fotoğraflar', metin: 'Modül 10' },
-      { ikon: 'calendar-clock', baslik: 'Zamanlanmış görevler', metin: 'Modül 10' },
+      { ikon: 'file-spreadsheet', baslik: 'Excel\'den toplu içerik', metin: 'Modül 11' },
+      { ikon: 'folder', baslik: 'Klasördeki fotoğraflar', metin: 'Modül 11' },
+      { ikon: 'calendar-clock', baslik: 'Zamanlanmış görevler', metin: 'Modül 11' },
     ] },
     { id: 'canva-demo', tur: 'istek', ust: 'Canlı deneme', baslik: 'Claude, Canva\'yı kendisi kullanıyor', arac: 'Claude + Canva bağlantısı', kucuk: true, metin: 'Köpük Atölyesi adlı el yapımı sabun markası için Canva\'da bir Instagram gönderisi tasarla. Ölçü 1080x1350 olsun. Mor ve krem renkleri kullan. Büyük yazı: "Yeni: Lavanta Sabunu". Küçük yazı: "%100 doğal, el yapımı".' },
     // 1.6
@@ -155,7 +174,7 @@ module.exports = {
   ],
   dersler: [
     {
-      no: '1.1', baslik: 'Yapay zekâ nedir?', sure: 8, araclar: 'Sunum, ChatGPT',
+      no: '1.1', baslik: 'Yapay zekâ nedir? Üretken yapay zekânın kısa tarihi', sure: 9, araclar: 'Sunum, ChatGPT',
       akis: [
         ['goster', 'kapak'],
         ['soyle', [
@@ -186,6 +205,25 @@ module.exports = {
           `Son yıllarda ortaya çıkan ve bu eğitimin asıl konusu olan şey ise üreten yapay zekâ. İngilizcesiyle "generative AI".`,
           `Az önce saydığımız örneklerdeki yapay zekâ daha çok ayırıyor ya da öneriyordu: Bu mesaj spam mi, değil mi? Bu kişiye hangi video gösterilsin?`,
           `Üreten yapay zekâ ise yeni bir şey ortaya koyuyor: Yazı yazıyor, resim çiziyor, video üretiyor, ses ve müzik yapıyor. Hem de bizim Türkçe yazdığımız tek bir cümleden yola çıkarak. Biz bu eğitimde bu gücü sosyal medya içerikleri için kullanacağız.`,
+        ]],
+        ['goster', 'tarihce'],
+        ['soyle', [
+          `Bu teknoloji aslında çok yeni. Kısa bir yolculuk yapalım.`,
+          `[>] 2014'te araştırmacılar iki yapay zekâyı birbirine karşı çalıştırdı: Biri görsel üretti, diğeri üretilen görselin sahte olduğunu yakalamaya çalıştı. Böylece makineler görsel üretmeyi öğrenmeye başladı. Bu yönteme GAN deniyor.`,
+          `[>] 2017'de Google araştırmacıları "Transformer" adlı bir yöntem yayımladı. Bugün kullandığımız ChatGPT, Claude ve Gemini'nin temeli bu yöntem.`,
+          `[>] 2021 ve 2022'de DALL-E, Midjourney ve Stable Diffusion geldi. Yazıdan görsel üretmek ilk kez herkesin eline geçti.`,
+          `[>] 30 Kasım 2022'de ChatGPT çıktı ve üretken yapay zekâ birkaç ay içinde milyonlarca kişiye ulaştı.`,
+          `[>] 2024 ve 2025'te gerçekçi video geldi: Sora, Kling ve görüntüyle birlikte sesi de üreten Veo 3.`,
+          `[>] 2026'da klipler uzadı, sesli hâle geldi ve araçlar çok hızlı değişti. Hatta bir dönemin en ünlü video aracı Sora bu yıl kapatıldı. Bu yüzden ben sana düğmelerden çok mantığı öğreteceğim.`,
+        ]],
+        ['goster', 'gelecek'],
+        ['soyle', [
+          `Peki önümüzdeki yıllarda neler bekleniyor?`,
+          `Bir: Daha uzun videolar. Bugün birkaç saniyelik klipler üretiyoruz; tek seferde dakikalarca tutarlı sahne üretmek hedefleniyor.`,
+          `İki: Anında üretim. Konuşurken değişen görüntüler ve canlı düzenleme.`,
+          `Üç: İşi baştan sona yapan ajanlar. Fikirden paylaşıma kadar bütün adımları yapay zekâya vermek.`,
+          `Dört: Kurallar. Yapay zekâ ile üretilen içeriği etiketleme zorunluluğu artıyor. Bunu Modül 13'te konuşacağız.`,
+          `Bunlar tahmin; kesin değil. Ama yön belli: Araçlar değişir, iyi istek yazma ve sonucu kontrol etme becerisi kalır.`,
         ]],
         ['goster', 'istek-terim'],
         ['soyle', [
@@ -261,7 +299,7 @@ module.exports = {
       ],
     },
     {
-      no: '1.3', baslik: 'Resim yapan yapay zekâ nasıl çalışır?', sure: 8, araclar: 'ChatGPT, Gemini',
+      no: '1.3', baslik: 'Resim yapan yapay zekâ nasıl çalışır? Difüzyon', sure: 9, araclar: 'ChatGPT, Gemini',
       akis: [
         ['goster', 'b13'],
         ['goster', 'gorsel-ogrenir'],
@@ -274,7 +312,15 @@ module.exports = {
           `Peki çizimi nasıl yapıyor? Bugün yaygın kullanılan birçok görsel modeli şöyle çalışır:`,
           `Tıpkı eski televizyonlardaki karıncalanma gibi, rastgele noktalardan oluşan karışık bir görüntüyle başlar. Sonra senin yazdığın isteğe bakarak bu karışıklığı adım adım temizler. Her adımda görüntü biraz daha netleşir; sonunda istediğin resim ortaya çıkar.`,
           `Ekrandaki dört kareye bak: Soldaki tamamen karışık, sağdaki bitmiş görsel.`,
-          `Her model tam olarak bu yöntemi kullanmıyor; bazıları görüntüyü farklı bir yolla oluşturuyor. Ama senin için önemli olan sonuç: Yazdığın her kelime, çıkan görseli etkiler.`,
+          `Bu yönteme difüzyon deniyor. Her model tam olarak bu yöntemi kullanmıyor; bazıları görüntüyü farklı bir yolla oluşturuyor. Ama senin için önemli olan sonuç: Yazdığın her kelime, çıkan görseli etkiler.`,
+        ]],
+        ['goster', 'ilk-araclar'],
+        ['soyle', [
+          `Bu alanda üç isim çok duyacaksın.`,
+          `Bir: DALL-E. OpenAI 2021'de tanıttı ve yazıdan görsel üretmeyi geniş kitlelere gösterdi. 2022'deki ikinci sürümü difüzyon yöntemiyle çalıştı.`,
+          `İki: Stable Diffusion. 2022'de açık kaynak olarak yayımlandı; yani herkes indirip kendi bilgisayarında çalıştırabiliyor. Ama güçlü bir ekran kartı ve teknik bilgi istiyor.`,
+          `Üç: Midjourney. Sanatsal, estetik görselleriyle ünlü, ücretli bir hizmet.`,
+          `Bu eğitimde kurulum gerektirmeyen, tarayıcıdan çalışan araçları kullanacağız: ChatGPT, Gemini'nin Nano Banana modelleri, Kling ve OpenArt. Mantık aynı; kullanımı çok daha kolay.`,
         ]],
         ['goster', 'bozulur'],
         ['soyle', [
@@ -335,7 +381,7 @@ module.exports = {
           `Peki bu klipler neden kısa?`,
           `Çünkü her saniye için onlarca kare üretmek çok büyük işlem gücü istiyor. Bu araçların çoğu kredi sistemiyle çalışır ve en çok krediyi video harcatır.`,
           `Ayrıca video uzadıkça her şeyi tutarlı tutmak zorlaşır. Bu yüzden araçların çoğu tek seferde birkaç saniyelik klip üretir.`,
-          `Daha uzun videolar, bu kısa kliplerin arka arkaya eklenmesiyle yapılır. Biz bunu Modül 8'de, montaj programı açmadan, yine yapay zekâya yaptıracağız.`,
+          `Daha uzun videolar, bu kısa kliplerin arka arkaya eklenmesiyle yapılır. Biz bunu Modül 9'da, CapCut'ın en basit özellikleriyle yapacağız.`,
         ]],
         ['goster', 'baslat'],
         ['soyle', [
@@ -359,7 +405,7 @@ module.exports = {
         ['soyle', [
           `Ses yapan yapay zekâ da aynı mantıkla çalışıyor. Binlerce saatlik insan sesinden öğrenip, yazdığın metni doğal bir sesle okuyor. Bu eğitimde Türkçe seslendirmeyi böyle yapacağız.`,
           `Bazı araçlar kısa bir ses kaydından bir sesin kopyasını, yani klonunu çıkarabiliyor. Burada çok net bir kural var: Sadece kendi sesini ya da açıkça izin aldığın birinin sesini kopyalayabilirsin. Ünlü birinin sesini izinsiz kullanmak hem etik değil hem de hukuki sorun doğurur.`,
-          `Müzik yapan yapay zekâlar da var; tek bir cümleyle şarkı ya da fon müziği üretebiliyorlar. Bunların ticari kullanım koşullarına Modül 8'de ve Modül 12'de ayrıca bakacağız.`,
+          `Müzik yapan yapay zekâlar da var; tek bir cümleyle şarkı ya da fon müziği üretebiliyorlar. Bunların ticari kullanım koşullarına Modül 9'da ve Modül 13'te ayrıca bakacağız.`,
         ]],
       ],
     },
@@ -382,10 +428,10 @@ module.exports = {
         ['goster', 'uc-sistem'],
         ['soyle', [
           `Bir kavram daha var: otomasyon. Otomasyon, belirlenen bir işi belirlenen zamanda ya da belirli bir olay olduğunda kendiliğinden tekrarlar. Örneğin: "Her pazartesi sabah dokuzda bu haftanın gönderi fikirlerini hazırla."`,
-          `Ajan ile otomasyon birleşince, yapay zekâ senin yerine düzenli olarak iş yapmaya başlar. Bunu Modül 10'da birlikte kuracağız.`,
+          `Ajan ile otomasyon birleşince, yapay zekâ senin yerine düzenli olarak iş yapmaya başlar. Bunu Modül 11'de birlikte kuracağız.`,
         ]],
         ['goster', 'nerede'],
-        ['soyle', `Bu eğitimde ajanları dört yerde kullanacağız: Canva'da tasarım yaptırırken, videoları birleştirirken, bilgisayardaki fotoğrafları toplu düzenlerken ve zamanlanmış görevlerde. Şimdi canlı görelim.`],
+        ['soyle', `Bu eğitimde ajanları dört yerde kullanacağız: Canva'da tasarım yaptırırken, bir Excel listesinden toplu içerik hazırlatırken, bilgisayardaki fotoğrafları toplu düzenlerken ve zamanlanmış görevlerde. Şimdi canlı görelim.`],
         ['goster', 'canva-demo'],
         ['yap', { ekran: 'Claude (claude.ai)', adimlar: [
           `Claude'da **Yeni sohbet** aç.`,
@@ -466,10 +512,11 @@ module.exports = {
     },
   ],
   kaynaklar: [
+    `Kısa tarih: GAN (Goodfellow ve ark., 2014), Transformer ("Attention Is All You Need", Google, 2017), DALL-E (Ocak 2021), DALL-E 2 (Nisan 2022, difüzyon), Midjourney açık beta (Temmuz 2022), Stable Diffusion (Ağustos 2022), ChatGPT (30 Kasım 2022), Sora tanıtımı (Şubat 2024), Kling (Haziran 2024), Veo 3 (Mayıs 2025, sesli video). Sora'nın kapanışı: [[OpenAI: Sora 2|https://openai.com/index/sora-2/]] (26 Nisan 2026). [KONTROL ET]`,
     `Claude'un görsel üretmediği: [[Can Claude generate images? (2026)|https://www.ai-toolbox.co/claude-management-and-productivity/can-claude-generate-images-2026]]. Çekim günü Claude'da yeni bir görsel üretme özelliği gelmiş mi kontrol et.`,
     `"Gürültüden görüntüye" anlatımı difüzyon modellerini anlatır; her görsel modeli bu yöntemi kullanmaz. Metinde bu nedenle "birçok görsel modeli" denmiştir.`,
     `Video kare sayısı: sinema 24, telefon videoları çoğunlukla 30 kare/saniye. 8 sn × 24–30 = 192–240 kare.`,
-    `Kozmetik ürünlerde hastalık tedavisi iddiası: Türkiye'de kozmetik mevzuatı ve Reklam Kurulu kararları bu tür iddiaları yasaklar; ayrıntı Modül 12'de.`,
+    `Kozmetik ürünlerde hastalık tedavisi iddiası: Türkiye'de kozmetik mevzuatı ve Reklam Kurulu kararları bu tür iddiaları yasaklar; ayrıntı Modül 13'te.`,
     `Slayt 1.6'daki "riskler" infografiği ajan eğitiminden alınmıştır.`,
   ],
 };
