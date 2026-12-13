@@ -516,6 +516,24 @@ li.gorunur > .ikon-kutu { animation: pop .6s cubic-bezier(.3, 1.6, .5, 1) both; 
 .kmp-liste b { display: block; font-size: 32px; font-weight: 800; }
 .kmp-liste span { display: block; font-size: 24px; color: #66655F; margin-top: 4px; line-height: 1.35; }
 
+/* Plan türleri */
+.canli-planlar { align-items: center; }
+.planlar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; width: 100%; }
+.plan-kare { position: relative; height: 430px; aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 18px; overflow: hidden; background: #F4EEE4; box-shadow: 0 24px 40px -26px rgba(0,0,0,.45); }
+.plan-sahne { position: absolute; inset: 0; transform: scale(var(--k)) translate(calc(50% - var(--x)), calc(50% - var(--y))); transform-origin: 50% 50%; transition: transform 1.3s cubic-bezier(.2, .8, .2, 1) .25s; }
+.slayt .plan[data-adim]:not(.gorunur) .plan-sahne { transform: scale(1) translate(0, 0); }
+.ps-pencere { position: absolute; left: 14%; top: 10%; width: 36%; height: 24%; border-radius: 8px; background: linear-gradient(#CFE3F0, #EEF5F9); border: 6px solid #fff; box-shadow: 0 2px 0 #E2DACB; }
+.ps-tezgah { position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(#ECE7F3, #D8CFEA); }
+.plan-sahne .ug-sabun { position: absolute; left: 50%; top: 72%; width: 72px; height: 46px; margin: -23px 0 0 -36px; border-radius: 12px; }
+.plan-sahne .ug-sabun b { font-size: 7px; letter-spacing: .16em; }
+.plan-sahne .ug-dal { right: 22%; bottom: 25%; height: 46px; width: 3px; }
+.plan-sahne .ug-dal::before { top: -6px; left: -4px; width: 11px; height: 26px; background-size: 5px 5px; }
+.ps-balon { position: absolute; left: 18%; top: 60%; width: 48px; height: 48px; border-radius: 50%; background: radial-gradient(circle at 34% 30%, #fff 0 10%, rgba(214,232,255,.75) 26%, rgba(196,170,234,.6) 68%, rgba(141,168,139,.5) 100%); border: 2px solid rgba(255,255,255,.95); box-shadow: 0 8px 14px -8px rgba(90,66,132,.6); }
+.ps-balon i { position: absolute; top: 42%; width: 6px; height: 8px; border-radius: 50%; background: #2A2346; }
+.ps-balon i:first-child { left: 32%; } .ps-balon i:last-child { left: 56%; }
+.plan > b { display: block; text-align: center; font-size: 28px; font-weight: 800; margin-top: 18px; }
+.plan > small { display: block; text-align: center; font-size: 21px; color: #66655F; margin-top: 4px; line-height: 1.3; }
+
 /* Kumandalı sunumda denetim çubuğu gizli; önizleme ve hareket istemeyenler için hareket yok */
 body.kumandali .kontroller { opacity: 0; pointer-events: none; }
 body.onizleme .kontroller { display: none; }

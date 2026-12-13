@@ -106,6 +106,8 @@ ${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${
 <i class="kmp-bos" data-adim="4"></i></div>`;
     return `<div class="kmp">${kat}<ol class="kmp-liste">${s.maddeler.map((m, i) => `<li data-adim="${i + 1}">${ikonKutu(m.ikon)}<div><b>${md(m.baslik)}</b><span>${md(m.metin)}</span></div></li>`).join('')}</ol></div>`;
   },
+  // Plan türleri: aynı sahne, kamera giderek yaklaşır (geniş, orta, yakın, detay)
+  planlar: (s) => `<div class="planlar">${s.ogeler.map((o, i) => `<div class="plan" data-adim="${i + 1}"><div class="plan-kare"><div class="plan-sahne" style="--k:${o.olcek};--x:${o.x || '50%'};--y:${o.y || '50%'}"><i class="ps-pencere"></i><i class="ps-tezgah"></i><i class="ps-balon"><i></i><i></i></i><i class="ug-sabun"><b>LAVANTA</b></i><i class="ug-dal"></i></div></div><b>${md(o.ad)}</b><small>${md(o.metin)}</small></div>`).join('')}</div>`,
   // Video zaman çizgisi: oynatma çizgisi gerçek sürede ilerler, parçalar adım adım gelir
   zaman: (s) => {
     const T = s.toplam;
