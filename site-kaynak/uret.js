@@ -108,6 +108,11 @@ ${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${
   },
   // Plan türleri: aynı sahne, kamera giderek yaklaşır (geniş, orta, yakın, detay)
   planlar: (s) => `<div class="planlar">${s.ogeler.map((o, i) => `<div class="plan" data-adim="${i + 1}"><div class="plan-kare"><div class="plan-sahne" style="--k:${o.olcek};--x:${o.x || '50%'};--y:${o.y || '50%'}"><i class="ps-pencere"></i><i class="ps-tezgah"></i><i class="ps-balon"><i></i><i></i></i><i class="ug-sabun"><b>LAVANTA</b></i><i class="ug-dal"></i></div></div><b>${md(o.ad)}</b><small>${md(o.metin)}</small></div>`).join('')}</div>`,
+  // Pazaryeri ana görseli: zemin beyazlar, yazı ve filigran kalkar, ürün kareyi doldurur
+  pazaryeri: (s) => {
+    const etiket = (e, k) => `<div class="pz-etiket" data-adim="${k}">${ikonKutu(e.ikon)}<div><b>${md(e.baslik)}</b><span>${md(e.metin)}</span></div></div>`;
+    return `<div class="pazaryeri"><div class="pz-kare"><i class="pz-t1" data-adim="1"></i><i class="pz-t2" data-adim="2"></i><i class="pz-t3" data-adim="3"></i><i class="pz-zemin"></i><span class="pz-yazi">${md(s.yazi || '%20 İNDİRİM')}</span><span class="pz-filigran">kopukatolyesi</span><div class="pz-urun"><i class="ug-sabun"><b>LAVANTA</b></i></div><i class="pz-cerceve"></i></div><div class="pz-etiketler">${s.etiketler.map((e, i) => etiket(e, i + 1)).join('')}</div></div>`;
+  },
   // Kurgu izleri: video, yazı, seslendirme ve müzik izleri adım adım eklenir; oynatma çizgisi gerçek sürede ilerler
   kurgu: (s) => {
     const T = s.toplam;
