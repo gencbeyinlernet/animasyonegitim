@@ -95,12 +95,12 @@ module.exports = {
     ] },
     // 2.4
     { id: 'b24', tur: 'bolum', no: '2.4', baslik: 'Görsel, video ve ses araçlarına üye olmak', sure: 6 },
-    { id: 'hesaplar', tur: 'etiketler', ust: 'Üyelik listesi', baslik: 'Adresler', ogeler: ['Canva · canva.com', 'Gemini · gemini.google.com', 'Google Flow · labs.google/flow', 'Photoroom · photoroom.com', 'Kling · kling.ai', 'ElevenLabs · elevenlabs.io', 'Suno · suno.com', 'OpenArt · openart.ai', 'Hedra · hedra.com', 'HeyGen · heygen.com', 'CapCut · capcut.com'], not: 'Hepsinde "Google ile devam et". Google Flow 18 yaş üstü içindir.' },
     { id: 'hesap-ipucu', tur: 'madde', ust: 'Hesap düzeni', baslik: 'Üç altın kural', maddeler: [
       { ikon: 'key', metin: '**Tek giriş yolu:** Hepsinde "Google ile devam et"i kullan; şifre karmaşası olmaz.' },
       { ikon: 'lock', metin: '**İki adımlı doğrulama:** Google hesabında mutlaka açık olsun.' },
       { ikon: 'credit-card', metin: '**Kart bilgisini sadece abone olurken gir;** deneme sürelerinin bitiş tarihini not al.' },
     ] },
+    { id: 'hesaplar', tur: 'etiketler', ust: 'Üyelik listesi', baslik: 'Adresler', ogeler: ['Canva · canva.com', 'Gemini · gemini.google.com', 'Google Flow · labs.google/flow', 'Photoroom · photoroom.com', 'Kling · kling.ai', 'ElevenLabs · elevenlabs.io', 'Suno · suno.com', 'OpenArt · openart.ai', 'Hedra · hedra.com', 'HeyGen · heygen.com', 'CapCut · capcut.com'], not: 'Hepsinde "Google ile devam et". Google Flow 18 yaş üstü içindir.' },
     // 2.5
     { id: 'b25', tur: 'bolum', no: '2.5', baslik: 'Canva\'yı ChatGPT ve Claude\'a bağlamak', sure: 7 },
     { id: 'baglanti', tur: 'akis', ust: 'Bağlayıcı nedir?', baslik: 'Yapay zekâ ile Canva arasında köprü', adimlar: [

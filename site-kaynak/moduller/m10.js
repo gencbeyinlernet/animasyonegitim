@@ -118,6 +118,7 @@ module.exports = {
       ['Hepsiburada', 'En az 600 × 600; önerilen 1200 × 1200 ve üstü', 'Beyaz zemin, JPG'],
       ['Amazon', 'Uzun kenar en az 1000 piksel (yakınlaştırma için)', 'Saf beyaz, ürün %85, gerçek ürün'],
     ], not: 'Kurallar kategoriye göre değişebilir; satıcı panelindeki güncel rehbere bak.' },
+    { id: 'gercek-urun', tur: 'alinti', zemin: 'kirmizi', ust: 'En önemli kural', metin: 'Ana görselde ürün __gerçek__ olmalı.', alt: 'Arka planı değiştir, ışığı düzelt; ama ürünün rengini, şeklini ve etiketini yapay zekâyla değiştirme.' },
     { id: 'gorsel-seti', tur: 'kartlar', ust: 'Görsel seti', baslik: 'Bir ürüne altı görsel', sutun: 3, sik: true, kartlar: [
       { ikon: 'square', baslik: '1. Ana görsel', metin: 'Beyaz zemin, gerçek ürün', vurgu: true },
       { ikon: 'bath', baslik: '2. Kullanım', metin: 'Banyoda, elde' },
@@ -126,7 +127,6 @@ module.exports = {
       { ikon: 'list', baslik: '5. Fayda', metin: 'İkonlu ek görsel' },
       { ikon: 'gift', baslik: '6. Paket', metin: 'Kutusu ve kargo paketi' },
     ] },
-    { id: 'gercek-urun', tur: 'alinti', zemin: 'kirmizi', ust: 'En önemli kural', metin: 'Ana görselde ürün __gerçek__ olmalı.', alt: 'Arka planı değiştir, ışığı düzelt; ama ürünün rengini, şeklini ve etiketini yapay zekâyla değiştirme.' },
     { id: 'ek-gorsel-istek', tur: 'istek', ust: 'Fayda ek görseli', arac: 'Claude · Canva bağlayıcısı', kucuk: true, metin: EK_GORSEL_ISTEK },
     // 10.4
     { id: 'b104', tur: 'bolum', no: '10.4', baslik: 'Kampanya içerikleri: indirimler ve özel günler', sure: 8, araclar: 'Claude, ChatGPT' },

@@ -204,13 +204,13 @@ module.exports = {
       { ikon: 'clapperboard', baslik: 'Sahneyi üret', metin: 'Aynı karakter, aynı mekân' },
       { ikon: 'repeat', baslik: 'Devam et', metin: 'Son kare, sonraki sahnenin ilk karesi' },
     ] },
+    { id: 'kling-sahne1', tur: 'istek', ust: 'Sahne 1: elementlerle', arac: 'Kling O1', kucuk: true, metin: KLING_SAHNE1 },
     { id: 'sureklilik', tur: 'madde', ust: 'Sahne sürekliliği', baslik: 'Sahneler aynı dünyada geçmeli', maddeler: [
       { ikon: 'sun', metin: '**Aynı ışık** ve günün aynı saati.' },
       { ikon: 'arrow-right', metin: '**Aynı yön:** Karakter sağa çıktıysa sonraki sahneye soldan girsin.' },
       { ikon: 'sparkles', metin: '**Aynı ayrıntı:** Baloncuk\'un lavanta dalı her sahnede.' },
       { ikon: 'film', metin: '**Son kare = ilk kare:** Bir sahnenin son karesiyle sonrakini başlat.' },
     ] },
-    { id: 'kling-sahne1', tur: 'istek', ust: 'Sahne 1: elementlerle', arac: 'Kling O1', kucuk: true, metin: KLING_SAHNE1 },
     { id: 'kling-sahne4', tur: 'istek', ust: 'Sahne 4: elementlerle', arac: 'Kling O1', kucuk: true, metin: KLING_SAHNE4 },
     // 8.8
     { id: 'b88', tur: 'bolum', no: '8.8', baslik: 'OpenArt\'ta Hailuo ve Seedance: aynı sahne, farklı modeller', sure: 8, araclar: 'OpenArt, CapCut' },
