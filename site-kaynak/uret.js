@@ -56,6 +56,53 @@ const ESIK = 6;
 const adimA = (s, i, n) => (s.adim === false || n > ESIK ? ` style="--i:${i}"` : ` data-adim="${i + 1}" style="--i:${i}"`);
 const not = (s) => s.not ? `<div class="s-not">${ikon(s.notIkon || 'lightbulb')}<span>${md(s.not)}</span></div>` : '';
 
+// ---------- hareketli sahneler (canli) ----------
+const telefon = (ic, cls = '', ek = '') => `<div class="telefon ${cls}"${ek}><div class="tel-ekran">${ic}</div><i class="tel-centik"></i></div>`;
+const gonderi = (cls, resim) => `<div class="g-post ${cls}"><div class="g-bas"><i></i><b></b></div>${resim}<div class="g-alt">${ikon('heart')}${ikon('message-circle')}${ikon('send')}<span></span>${ikon('bookmark')}</div></div>`;
+const urunGorseli = (yazi, cls = '') => `<div class="urun-gorsel ${cls}"><span class="ug-yazi">${md(yazi)}</span><i class="ug-sabun"><b>LAVANTA</b></i><i class="ug-dal"></i></div>`;
+const SAHNE = {
+  // Hızla kayan akış; 1. adımda güçlü gönderide durur
+  akis: (s) => {
+    const soluk = [0, 1, 2, 0, 1, 2, 0, 1, 2].map((r) => gonderi('soluk r' + r, '<div class="g-resim"><i></i><i></i></div>')).join('');
+    const guclu = gonderi('guclu', `<div class="g-resim">${urunGorseli(s.guclu || 'Banyon küçük bir spa\'ya dönüşsün')}</div>`);
+    return `<div class="canli-sol"><div class="canli-buyuk">${md(s.metin)}</div>${s.alt ? `<div class="canli-alt" data-adim="1">${md(s.alt)}</div>` : ''}</div>
+${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${guclu}${gonderi('soluk r1', '<div class="g-resim"><i></i><i></i></div>')}</div><div class="parmak">${ikon('hand')}</div><span class="durdu-rozet" data-adim="1">Durdu!</span>`, 'akis-tel')}`;
+  },
+  // Aynı genişlik (1080), farklı yükseklik: oranlar ölçekli çizilir
+  oranlar: (s) => {
+    const H = 400, enBuyuk = Math.max(...s.ogeler.map((o) => o.h / o.w)), W = Math.round(H / enBuyuk);
+    return `<div class="oranlar">${s.ogeler.map((o, i) => `<div class="oran${o.vurgu ? ' vurgu' : ''}" data-adim="${i + 1}" style="--i:${i}">
+<div class="oran-kutu" style="width:${W}px;height:${Math.round(W * o.h / o.w)}px"><span>${esc(o.oran)}</span></div><b>${esc(o.w)} × ${esc(o.h)}</b><small>${md(o.ad)}</small></div>`).join('')}</div>`;
+  },
+  // Profil ızgarası 3:4; 4:5 ve 1:1 gönderiler kenarlardan kırpılır
+  izgara: (s) => {
+    const kare = (i) => `<i class="iz-kare r${i % 3}${i === 0 ? ' ilk' : ''}">${i === 0 ? urunGorseli('Spa günü', 'mini') : ''}</i>`;
+    const ornek = (o, k) => {
+      const kirp = Math.max(0, +(50 * (1 - (o.h * 3) / (o.w * 4))).toFixed(1)); // 3:4 kutuyu yükseklikle doldurunca her yandan kırpılan yüzde
+      return `<div class="iz-ornek" data-adim="${k}"><div class="iz-gorsel" style="aspect-ratio:${o.w}/${o.h};--kirp:${kirp}%">${urunGorseli(o.yazi || 'Spa günü')}<i class="kirp sol"></i><i class="kirp sag"></i></div><b>${esc(o.oran)}</b><small>${md(o.ad)}</small></div>`;
+    };
+    return `<div class="iz-sahne">${telefon(`<div class="iz-profil"><i class="iz-avatar"></i><div><b>kopukatolyesi</b><span></span><span></span></div></div><div class="iz-izgara">${Array.from({ length: 9 }, (_, i) => kare(i)).join('')}</div>`, 'iz-tel', ' data-adim="1"')}
+<div class="iz-ornekler">${s.ogeler.map((o, i) => ornek(o, i + 2)).join('')}</div></div>`;
+  },
+  // Hikâye/Reels güvenli alanı: üst ve alt bantlar, ortada yazı
+  guvenli: (s) => {
+    const [ustB, altB, orta] = s.etiketler;
+    const hikaye = `<div class="hk-zemin">${urunGorseli(s.yazi || '%20 indirim', 'buyuk')}</div>
+<div class="hk-ust"><div class="hk-cubuk"><i></i><i></i><i></i></div><div class="hk-profil"><i></i><b>kopukatolyesi</b><span>2 sa</span></div></div>
+<div class="hk-alt"><span>Mesaj gönder</span>${ikon('heart')}${ikon('send')}</div>
+<i class="bant ust" data-adim="1"><em>≈250 px</em></i><i class="bant alt" data-adim="2"><em>≈250 px</em></i><i class="guvenli-alan" data-adim="3"></i>`;
+    const etiket = (e, k, cls) => `<div class="gv-etiket ${cls}" data-adim="${k}">${ikonKutu(e.ikon, cls === 'orta' ? 'yesil' : '')}<div><b>${md(e.baslik)}</b><span>${md(e.metin)}</span></div></div>`;
+    return `${telefon(hikaye, 'hk-tel')}<div class="gv-etiketler">${etiket(ustB, 1, 'ust')}${etiket(orta, 3, 'orta')}${etiket(altB, 2, 'alt')}</div>`;
+  },
+  // Video zaman çizgisi: oynatma çizgisi gerçek sürede ilerler, parçalar adım adım gelir
+  zaman: (s) => {
+    const T = s.toplam;
+    const parca = (p, i) => `<div class="zc-parca${p.vurgu ? ' vurgu' : ''}" data-adim="${i + 1}" style="left:${(p.bas / T) * 100}%;width:${((p.son - p.bas) / T) * 100}%"><div class="zc-blok"><b>${md(p.ad)}</b><small>${p.bas}–${p.son} sn</small></div><span>${md(p.metin || '')}</span></div>`;
+    const cizgiler = Array.from({ length: T + 1 }, (_, i) => `<i style="left:${(i / T) * 100}%">${i % (T > 20 ? 5 : 1) === 0 ? `<em>${i}</em>` : ''}</i>`).join('');
+    return `<div class="zc" style="--toplam:${T}s"><div class="zc-cetvel">${cizgiler}</div><div class="zc-parcalar">${s.parcalar.map(parca).join('')}</div><i class="zc-oynat"></i></div>`;
+  },
+};
+
 // ---------- slayt türleri ----------
 const TUR = {
   kapak: (s) => `<img class="kapak-logo" src="../assets/logo-beyaz.png" alt="Novarge">
@@ -90,6 +137,8 @@ const TUR = {
   harita: (s) => `${ust(s)}${bas(s)}<div class="harita">${s.ogeler.map((o, i) => `<div class="${o.vurgu ? 'vurgu' : ''}" style="--i:${i}"><b>${esc(o.no)}</b><span>${md(o.ad)}</span></div>`).join('')}</div>${not(s)}`,
   etiketler: (s) => `${ust(s)}${bas(s)}<div class="etiketler-s">${s.ogeler.map((o, i) => `<span style="--i:${i}"${o.startsWith('!') ? ' class="k"' : ''}>${md(o.replace(/^!/, ''))}</span>`).join('')}</div>${not(s)}`,
   serbest: (s) => `${ust(s)}${bas(s)}${s.html}${not(s)}`,
+  // Hareketli anlatım sahneleri: telefon akışı, ölçüler, profil ızgarası, güvenli alan, video zaman çizgisi
+  canli: (s) => `${ust(s)}${s.baslik ? bas(s) : ''}<div class="canli canli-${s.sahne}">${SAHNE[s.sahne](s)}</div>${not(s)}`,
 };
 
 // ---------- sayfa iskeleti ----------

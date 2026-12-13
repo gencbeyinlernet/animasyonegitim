@@ -62,7 +62,7 @@ module.exports = {
     { id: 'kapak', tur: 'kapak', ust: 'Modül 6', baslik: 'Sosyal Medya Tasarımı', alt: 'Gönderi, hikâye, kampanya afişi ve kaydırmalı gönderi', bilgi: '7 ders · 55 dakika' },
     // 6.1
     { id: 'b61', tur: 'bolum', no: '6.1', baslik: 'Çok beğeni alan görselin kuralları', sure: 7 },
-    { id: 'saniye', tur: 'alinti', zemin: 'koyu', ust: 'Akışta', metin: 'Görselin __bir saniyesi__ var.', alt: 'Ya durdurur ya da kaydırılır.' },
+    { id: 'saniye', tur: 'canli', sahne: 'akis', zemin: 'koyu', ust: 'Akışta', metin: 'Görselin __bir saniyesi__ var.', alt: 'Ya durdurur ya da kaydırılır.' },
     { id: 'durdur-kural', tur: 'kartlar', ust: 'Durdurmak için', baslik: 'Kaydırmayı durduran görselin dört kuralı', sutun: 4, kartlar: [
       { ikon: 'target', baslik: 'Tek ana fikir', metin: 'Bir görsel, bir mesaj' },
       { ikon: 'palette', baslik: 'Güçlü zıtlık', metin: 'Açık zeminde koyu yazı ya da tersi' },
@@ -82,22 +82,21 @@ module.exports = {
       sag: { ikon: 'smile', baslik: 'Durdurur', maddeler: ['Tek mesaj', 'Az ve büyük yazı', 'Güçlü zıtlık', 'Başlık: "Banyon küçük bir spa\'ya dönüşsün"'] } },
     // 6.2
     { id: 'b62', tur: 'bolum', no: '6.2', baslik: 'Doğru ölçüler', sure: 5 },
-    { id: 'olculer', tur: 'tablo', ust: 'Ölçü tablosu', baslik: 'Hangi içerik, hangi ölçü?', basliklar: ['İçerik', 'Ölçü (piksel)', 'Oran'], satirlar: [
-      ['Instagram gönderisi (önerilen)', '1080 × 1350', '4:5'],
-      ['Instagram gönderisi (profil ızgarasını tam doldurur)', '1080 × 1440', '3:4'],
-      ['Kare gönderi', '1080 × 1080', '1:1'],
-      ['Hikâye, Reels, TikTok, YouTube Shorts', '1080 × 1920', '9:16'],
+    { id: 'olculer', tur: 'canli', sahne: 'oranlar', ust: 'Ölçüler', baslik: 'Genişlik hep 1080, yükseklik değişir', ogeler: [
+      { oran: '4:5', w: 1080, h: 1350, ad: 'Gönderi (önerilen)', vurgu: true },
+      { oran: '3:4', w: 1080, h: 1440, ad: 'Gönderi (profil ızgarasına tam oturur)' },
+      { oran: '1:1', w: 1080, h: 1080, ad: 'Kare gönderi' },
+      { oran: '9:16', w: 1080, h: 1920, ad: 'Hikâye, Reels, TikTok, Shorts' },
     ] },
-    { id: 'izgara', tur: 'madde', ust: 'Profilde nasıl görünür?', baslik: 'Profil ızgarası 3:4 kırpar', maddeler: [
-      { ikon: 'crop', metin: 'Instagram profilinde gönderiler **3:4** oranında kırpılarak görünür.' },
-      { ikon: 'target', metin: '4:5 tasarlıyorsan önemli yazı ve ürünü **ortada** tut; üst ve alt kenar kırpılabilir.' },
-      { ikon: 'images', metin: 'Kaydırmalı gönderide profilde **ilk sayfa** görünür.' },
+    { id: 'izgara', tur: 'canli', sahne: 'izgara', ust: 'Profilde nasıl görünür?', baslik: 'Profil ızgarası 3:4 gösterir', ogeler: [
+      { oran: '4:5 gönderi', w: 1080, h: 1350, ad: 'Kenarlardan çok az kırpılır' },
+      { oran: '1:1 gönderi', w: 1080, h: 1080, ad: 'Kenarlardan daha çok kırpılır' },
     ] },
-    { id: 'guvenli', tur: 'kartlar', ust: 'Hikâye ve Reels', baslik: 'Güvenli alanı boş bırak', sutun: 3, kartlar: [
-      { ikon: 'panels-top-left', baslik: 'Üst kısım', metin: 'Profil adı ve süre çubuğu çıkar' },
-      { ikon: 'target', baslik: 'Orta kısım', metin: 'Yazı ve ürün burada', vurgu: true },
-      { ikon: 'message-circle', baslik: 'Alt kısım', metin: 'Mesaj kutusu, açıklama ve düğmeler çıkar' },
-    ], not: 'Üstten ve alttan yaklaşık 250 piksellik alana önemli bir şey koyma.' },
+    { id: 'guvenli', tur: 'canli', sahne: 'guvenli', ust: 'Hikâye ve Reels', baslik: 'Güvenli alanı boş bırak', etiketler: [
+      { ikon: 'panels-top-left', baslik: 'Üst ≈250 piksel', metin: 'Profil adı ve süre çubuğu çıkar' },
+      { ikon: 'message-circle', baslik: 'Alt ≈250 piksel', metin: 'Mesaj kutusu, açıklama ve düğmeler çıkar' },
+      { ikon: 'target', baslik: 'Orta: güvenli alan', metin: 'Yazı ve ürün burada' },
+    ] },
     // 6.3
     { id: 'b63', tur: 'bolum', no: '6.3', baslik: 'ChatGPT ve Claude ile Canva\'da gönderi tasarlatmak', sure: 10, araclar: 'ChatGPT, Claude, Canva' },
     { id: 'canva-akis', tur: 'akis', ust: 'Nasıl çalışır?', baslik: 'Tarif et, Canva\'da açılsın', adimlar: [
@@ -175,7 +174,8 @@ module.exports = {
         ['goster', 'b61'],
         ['goster', 'saniye'],
         ['soyle', [
-          `İnsanlar Instagram'da akışı çok hızlı kaydırıyor. Senin görselinin bir saniyesi var. O bir saniyede ya durdurur ya da kaydırılır.`,
+          `İnsanlar Instagram'da akışı çok hızlı kaydırıyor; tıpkı ekrandaki gibi. Gönderiler gelip geçiyor, çoğu fark edilmiyor bile.`,
+          `[>] Ama bazı gönderiler parmağı durdurur. İşte böyle. Senin görselinin bir saniyesi var: O bir saniyede ya durdurur ya da kaydırılır.`,
           `Durdurmazsa ne kadar güzel olduğunun bir önemi kalmaz; çünkü kimse görmez.`,
         ]],
         ['goster', 'durdur-kural'],
@@ -213,23 +213,26 @@ module.exports = {
         ['goster', 'olculer'],
         ['soyle', [
           `Tasarıma başlamadan önce ölçüleri doğru bilmemiz gerekiyor. Yanlış ölçüde bir görsel kırpılır ya da kenarlarında boşluk kalır.`,
-          `Instagram gönderisi için önerilen ölçü 1080'e 1350 piksel; yani 4'e 5 oranında, dikey bir görsel. Akışta en çok yer kaplayan ölçü bu olduğu için en çok bunu kullanacağız.`,
-          `Bir de 1080'e 1440, yani 3'e 4 oranı var. Bu ölçü profil ızgarasını tam doldurur.`,
-          `Kare gönderi 1080'e 1080. Hikâye, Reels, TikTok ve YouTube Shorts için ise 1080'e 1920; yani telefon ekranını tamamen dolduran dikey ölçü.`,
+          `[>] Instagram gönderisi için önerilen ölçü 1080'e 1350 piksel; yani 4'e 5 oranında, dikey bir görsel. Akışta en çok yer kaplayan ölçü bu olduğu için en çok bunu kullanacağız.`,
+          `[>] Bir de 1080'e 1440, yani 3'e 4 oranı var. Bu ölçü profil ızgarasına tam oturur.`,
+          `[>>] Kare gönderi 1080'e 1080. Hikâye, Reels, TikTok ve YouTube Shorts için ise 1080'e 1920; yani telefon ekranını tamamen dolduran dikey ölçü.`,
+          `Dikkat edersen hepsinin genişliği aynı: 1080 piksel. Değişen sadece yükseklik.`,
         ]],
         ['goster', 'izgara'],
         ['soyle', [
-          `Profil ızgarası konusunda bir ayrıntı var. Instagram, profil sayfasında gönderileri 3'e 4 oranında kırparak gösteriyor.`,
-          `Bu yüzden 4'e 5 bir tasarım yapıyorsan önemli yazıyı ve ürünü ortada tut; üst ve alt kenar profilde kırpılabilir.`,
+          `[>] Profil ızgarası konusunda bir ayrıntı var. Instagram, profil sayfasında gönderileri 3'e 4 oranında, dikey dikdörtgenler olarak gösteriyor.`,
+          `[>] 4'e 5 bir gönderi profilde sağdan ve soldan çok az kırpılır. Yazıyı ve ürünü kenara dayamazsan sorun olmaz.`,
+          `[>] Kare gönderide kırpma daha fazladır. Bu yüzden önemli yazıyı ve ürünü her zaman ortada tut.`,
           `Kaydırmalı gönderilerde de profilde sadece ilk sayfa görünür.`,
         ]],
         ['goster', 'guvenli'],
         ['soyle', [
           `Hikâye ve Reels'te başka bir tuzak var: ekran üzerindeki öğeler.`,
-          `Üstte profil adın ve süre çubuğu çıkar. Altta mesaj kutusu, açıklama ve düğmeler çıkar. Bu alanlara yazı koyarsan üstü kapanır.`,
-          `Basit kural: Üstten ve alttan yaklaşık 250 piksellik alana önemli bir şey koyma. Yazıyı ve ürünü ortada tut. Tasarım isterken bunu yapay zekâya da söyleyeceğiz.`,
+          `[>] Üstte profil adın ve süre çubuğu çıkar.`,
+          `[>] Altta mesaj kutusu, açıklama ve düğmeler çıkar. Bu alanlara yazı koyarsan üstü kapanır.`,
+          `[>] Basit kural: Üstten ve alttan yaklaşık 250 piksellik alana önemli bir şey koyma. Yazıyı ve ürünü ortada tut. Tasarım isterken bunu yapay zekâya da söyleyeceğiz.`,
         ]],
-        ['dikkat', `Instagram ölçüleri sık değişir. Çekim günü Instagram Yardım Merkezi'nden gönderi oranlarını kontrol et; özellikle 3:4 ızgara bilgisini. [KONTROL ET]`],
+        ['dikkat', `Instagram ölçüleri sık değişir. Çekim günü Instagram Yardım Merkezi'nden gönderi oranlarını kontrol et; özellikle 3:4 ızgara ve kenar kırpma bilgisini. [KONTROL ET]`],
       ],
     },
     {
