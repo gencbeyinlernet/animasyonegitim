@@ -113,6 +113,16 @@ ${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${
     const etiket = (e, k) => `<div class="pz-etiket" data-adim="${k}">${ikonKutu(e.ikon)}<div><b>${md(e.baslik)}</b><span>${md(e.metin)}</span></div></div>`;
     return `<div class="pazaryeri"><div class="pz-kare"><i class="pz-t1" data-adim="1"></i><i class="pz-t2" data-adim="2"></i><i class="pz-t3" data-adim="3"></i><i class="pz-zemin"></i><span class="pz-yazi">${md(s.yazi || '%20 İNDİRİM')}</span><span class="pz-filigran">kopukatolyesi</span><div class="pz-urun"><i class="ug-sabun"><b>LAVANTA</b></i></div><i class="pz-cerceve"></i></div><div class="pz-etiketler">${s.etiketler.map((e, i) => etiket(e, i + 1)).join('')}</div></div>`;
   },
+  // Bağlayıcılar: ortadaki yapay zekâya uygulamalar tek tek bağlanır (çizgi uzar, kutu belirir)
+  baglanti: (s) => {
+    const W = 1380, H = 540, cx = W / 2, cy = H / 2, rx = 470, ry = 205, n = s.ogeler.length;
+    const ogeler = s.ogeler.map((o, i) => {
+      const a = (-90 + (i * 360) / n) * Math.PI / 180, x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a);
+      const boy = Math.hypot(x - cx, y - cy), aci = Math.atan2(y - cy, x - cx) * 180 / Math.PI;
+      return `<i class="bg-cizgi" data-adim="${i + 1}" style="left:${cx}px;top:${cy}px;width:${boy.toFixed(0)}px;--a:${aci.toFixed(1)}deg"></i><div class="bg-oge" data-adim="${i + 1}" style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px">${ikonKutu(o.ikon)}<div><b>${md(o.ad)}</b><span>${md(o.metin)}</span></div></div>`;
+    }).join('');
+    return `<div class="baglanti" style="width:${W}px;height:${H}px">${ogeler}<div class="bg-merkez" style="left:${cx}px;top:${cy}px">${ikon(s.ikon || 'sparkles')}<b>${md(s.merkez || 'Yapay zekâ')}</b><span>${md(s.alt || 'MCP')}</span></div></div>`;
+  },
   // Kurgu izleri: video, yazı, seslendirme ve müzik izleri adım adım eklenir; oynatma çizgisi gerçek sürede ilerler
   kurgu: (s) => {
     const T = s.toplam;

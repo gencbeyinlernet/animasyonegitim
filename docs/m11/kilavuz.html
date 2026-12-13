@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modül 11 Kılavuz · Otomasyon: Yapay Zekâ Senin Yerine Çalışsın</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/ikon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="ust">
+  <a href="../index.html"><img class="logo logo-dark" src="../assets/logo.png" alt="Novarge"><img class="logo logo-light" src="../assets/logo-beyaz.png" alt="Novarge"></a>
+  <div class="baslik">Modül 11 · Otomasyon: Yapay Zekâ Senin Yerine Çalışsın<small>Çekim kılavuzu · 55 dakika · 7 ders</small></div>
+  <div class="araclar">
+    <a class="btn kirmizi" href="konusmaci.html" target="konusmaci" title="Okuduğun metinle sunumu eş zamanlı ilerletir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20" /> <path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603" /> <path d="M17 15a3.5 3.5 0 0 0-.025-4.975" /></svg>Konuşmacı ekranı</a>
+    <a class="btn" href="sunum.html" target="sunum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 7.75a.75.75 0 0 1 1.142-.638l3.664 2.249a.75.75 0 0 1 0 1.278l-3.664 2.25a.75.75 0 0 1-1.142-.64z" /> <path d="M12 17v4" /> <path d="M8 21h8" /> <rect x="2" y="3" width="20" height="14" rx="2" /></svg>Sunum</a>
+    <button class="btn" data-fs="-1" type="button" title="Yazıyı küçült">A−</button>
+    <button class="btn" data-fs="1" type="button" title="Yazıyı büyüt">A+</button>
+    <button class="btn" id="tema" type="button" title="Açık / koyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></button>
+    <button class="btn" onclick="window.print()" type="button" title="Yazdır"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></button>
+  </div>
+</header>
+<div class="kilavuz-duzen">
+<aside class="yan"><h4>Dersler</h4><ol><li><a href="#d11-1"><b>11.1</b><span>Otomasyon nedir?</span><i>7 dk</i></a></li><li><a href="#d11-2"><b>11.2</b><span>Yapay zekâ diğer uygulamalara nasıl bağlanır?</span><i>7 dk</i></a></li><li><a href="#d11-3"><b>11.3</b><span>Zamanlanmış görevler</span><i>8 dk</i></a></li><li><a href="#d11-4"><b>11.4</b><span>Claude Cowork ile klasördeki fotoğrafları toplu düzenletmek</span><i>8 dk</i></a></li><li><a href="#d11-5"><b>11.5</b><span>Excel ürün listesinden toplu içerik</span><i>8 dk</i></a></li><li><a href="#d11-6"><b>11.6</b><span>Canlı içerik takvimi panosu</span><i>8 dk</i></a></li><li><a href="#d11-7"><b>11.7</b><span>Paylaşımları planlamak ve sonucu ölçmek: Meta Business Suite</span><i>9 dk</i></a></li></ol>
+    <h4>Sayfa</h4><ol><li><a href="#hazirlik"><b>✓</b><span>Çekim hazırlığı</span><i></i></a></li><li><a href="#kaynaklar"><b>§</b><span>Kaynaklar ve notlar</span><i></i></a></li></ol></aside>
+<main class="icerik">
+  <h1>Modül 11: Otomasyon: Yapay Zekâ Senin Yerine Çalışsın</h1>
+  <p class="giris-metni">Otomasyonun tetikleyici, iş ve sonuç mantığı; yapay zekânın bağlayıcılar ve MCP ile diğer uygulamalara bağlanması öğrenilir. Haftalık içerik planı zamanlanmış göreve dönüştürülür; Claude Cowork ile klasördeki fotoğraflar düzenlenir, Excel ürün listesinden toplu içerik üretilir, canlı bir içerik takvimi panosu kurulur. Paylaşımlar Meta Business Suite ve Buffer ile planlanır, sonuçlar ölçülüp yapay zekâya yorumlatılır.<br><b>Araçlar:</b> ChatGPT, Claude, Claude Cowork, Google Takvim, Canva, Meta Business Suite, Buffer · <b>Süre:</b> 55 dakika · <span class="kontrol">KONTROL ET</span> 14 yer çekim günü güncel ekranda kontrol edilmeli</p>
+  <div class="lejant"><span style="background:var(--b-soyle);color:var(--c-soyle);border:1px solid var(--line)">SÖYLE: aynen oku</span><span class="ileri" style="font-size:13px">→ ileri: paragrafa başlarken sunumda ileri tuşuna bas</span><span style="background:var(--b-yap);color:var(--c-yap)">YAP: ekranda uygula</span><span style="background:var(--b-goster);color:var(--c-goster)">GÖSTER: sunumda bu slaytı aç</span><span style="background:var(--b-sonuc);color:var(--c-sonuc)">BEKLENEN SONUÇ</span><span style="background:var(--b-dikkat);color:var(--c-dikkat)">DİKKAT</span></div>
+  <div class="modul-hazirlik" id="hazirlik"><h3>Çekimden önce hazırla</h3><ul class="kontrol-listesi"><li><label><input type="checkbox" data-k="h0"><span><b>Claude masaüstü uygulaması</b> kurulu ve ücretli pakette olsun (Cowork ve zamanlanmış görevler ücretli paketlerde). Google Takvim bağlayıcısı Claude'da bağlı olsun. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></span></label></li><li><label><input type="checkbox" data-k="h1"><span>Masaüstünde <b>urun-fotograflari</b> klasörü olsun: içinde telefondan aktarılmış, adları &quot;IMG_2041.jpg&quot; gibi karışık 10-12 ürün fotoğrafı (biri bulanık, biri karanlık). Bu klasörün bir <b>yedeğini</b> ayrıca sakla; ders bitince geri yükleyip tekrar çekebilirsin.</span></label></li><li><label><input type="checkbox" data-k="h2"><span>Masaüstünde <b>icerik-isleri</b> klasörü ve içinde <b>urunler.xlsx</b> olsun. Sütunlar: Ürün, Fiyat, İçerik, Öne çıkan. Satırlar: Lavanta Sabunu (149 TL), Defne Sabunu (149 TL), Zeytinyağlı Sabun (129 TL), Üçlü Hediye Kutusu (399 TL).</span></label></li><li><label><input type="checkbox" data-k="h3"><span>Canva'da (Pro) kare bir gönderi şablonu hazırla: üstte başlık, ortada metin, altta fiyat alanı. 11.5'te Toplu oluştur ile kullanacaksın. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></span></label></li><li><label><input type="checkbox" data-k="h4"><span>Instagram hesabı profesyonel hesap olsun ve bir Facebook sayfasına bağlı olsun; Meta Business Suite'e (business.facebook.com) giriş yapılmış olsun. Son 4 haftanın istatistik ekran görüntülerini önceden al.</span></label></li></ul>
+    <p style="margin:10px 0 0"><button class="btn" id="listeyi-sifirla" type="button">İşaretleri temizle</button></p></div>
+<section class="ders" id="d11-1">
+  <div class="ders-bas"><span class="ders-no">11.1</span><div><h2>Otomasyon nedir?</h2>
+  <div class="ders-meta">7 dakika · Araçlar: Sunum</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#1" target="sunum">Slayt 1 · Otomasyon: Yapay Zekâ Senin Yerine Çalışsın</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>On birinci modüle hoş geldin. Şimdiye kadar yapay zekâya her seferinde biz bir şey söyledik, o da yaptı. Bu modülde yapay zekâyı, biz söylemeden düzenli çalışan bir yardımcıya dönüştüreceğiz.</p><p>Tek kişilik bir stüdyoda en kıt şey zaman. Her pazartesi oturup plan yapmak, fotoğrafları tek tek adlandırmak, her ürün için ayrı metin yazmak saatler alır. Bunları yapay zekâya devredeceğiz.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#2" target="sunum">Slayt 2 · Otomasyon nedir?</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#3" target="sunum">Slayt 3 · Her otomasyon üç parça</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Otomasyon, &quot;şu olunca bunu yap&quot; demektir. Her otomasyon üç parçadan oluşur.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Tetikleyici. İşi başlatan şey: bir saat, bir tarih ya da bir olay. &quot;Her pazartesi sabah dokuzda&quot; ya da &quot;klasöre yeni fotoğraf gelince&quot;.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: İş. Yapay zekânın yaptığı şey: plan yazmak, dosya düzenlemek, metin üretmek.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Sonuç. İşin bittiği yer: bir dosya, bir mesaj, bir takvim etkinliği ya da bir paylaşım.</p><p>Aslında hayatımız otomasyonlarla dolu: Her sabah yedide çalan alarm, faturayı her ay kendiliğinden ödeyen talimat. Hepsi tetikleyici, iş ve sonuç.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#4" target="sunum">Slayt 4 · Neler otomatik olabilir?</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 3 kez ileri</span> İçerik üretiminden beş örnek; bu modülde hepsini kuracağız.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 2 kez ileri</span> Her pazartesi sabah dokuzda yapay zekâ haftalık içerik planını hazırlıyor. Bir klasöre yeni ürün fotoğrafları atıldığında onları adlandırıyor, ayırıyor ve boyutlandırıyor. Excel'deki ürün listesinden her ürüne gönderi metni yazıyor. İçerik panosunu açtığında takvimi okuyup haftayı özetliyor. Ve planladığın saatte gönderin kendiliğinden yayınlanıyor.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#5" target="sunum">Slayt 5 · Yapay zekâ hazırlar,
+sen onaylarsın.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Ama bir altın kural var: Yapay zekâ hazırlar, sen onaylarsın.</p><p>Müşteriye giden bir mesaj, yayınlanan bir gönderi ya da silinen bir dosya; bunlarda son kontrol her zaman sende olmalı. Yapay zekâ yanılabilir; Modül 1'de bunu konuşmuştuk. Otomasyon zamanı kazandırır, sorumluluğu değil.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#6" target="sunum">Slayt 6 · Üç tür otomasyon</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bu modülde üç tür otomasyon kuracağız.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Zamanlanmış görevler. ChatGPT ve Claude'da belli bir saatte kendiliğinden çalışan istekler.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Claude Cowork. Bilgisayarındaki bir klasörde çalışan, dosyalarla iş yapan yapay zekâ.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Paylaşım planlama. Meta Business Suite ve Buffer ile gönderileri ileri tarihe planlamak.</p></div>
+</section>
+<section class="ders" id="d11-2">
+  <div class="ders-bas"><span class="ders-no">11.2</span><div><h2>Yapay zekâ diğer uygulamalara nasıl bağlanır?</h2>
+  <div class="ders-meta">7 dakika · Araçlar: Sunum, Claude</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#7" target="sunum">Slayt 7 · Yapay zekâ diğer uygulamalara nasıl bağlanır?</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Modül 2'de Claude'a Canva'yı bağlamıştık; Modül 6'da da Claude'a Canva'da tasarım yaptırmıştık. Şimdi bunun nasıl çalıştığına daha yakından bakalım.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#8" target="sunum">Slayt 8 · Yapay zekâ uygulamalarına bağlanır</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Ortada Claude var. Tek başına sadece sohbet eder. Ama bağlayıcılarla başka uygulamalara bağlandığında iş yapmaya başlar.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Canva'ya bağlanınca tasarım açar ve düzenler.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Google Takvim'e bağlanınca etkinlikleri okur ve yenilerini ekler.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Gmail'e bağlanınca e-postaları okur, taslak yazar.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Google Drive'a bağlanınca dosyalarını bulur ve okur.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Excel ve Google E-Tablolar'la tablo okur ve yazar.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Ve Cowork ile bilgisayarında, senin izin verdiğin klasörde çalışır.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#9" target="sunum">Slayt 9 · MCP, yapay zekânın
+USB girişi.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bu bağlantıların arkasında MCP adında bir standart var. En kolay benzetme USB girişi.</p><p>Eskiden her cihazın ayrı bir şarj kablosu vardı. USB gelince tek bir giriş her şeye uydu. MCP de yapay zekâ için aynı şeyi yapıyor: Bir uygulama MCP'ye uyarsa Claude, ChatGPT ve diğer yapay zekâlar ona aynı yoldan bağlanabiliyor.</p><p>Senin MCP'nin teknik ayrıntısını bilmen gerekmiyor. Bilmen gereken şu: Ayarlar'daki bağlayıcılar listesinde bir uygulamayı görüyorsan, onu birkaç tıkla bağlayabilirsin.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Claude (claude.ai)</span></div>
+        <ol><li>Sol altta profil → <b>Ayarlar → Bağlayıcılar</b> (Connectors) ekranını aç. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li>Bağlı Canva'yı göster; <b>Google Takvim</b>'i bul, <b>Bağlan</b>.</li><li>Google hesabını seç; izin ekranındaki izinleri sesli oku; <b>İzin ver</b>.</li><li>Bağlayıcının yanındaki ayarlardan araçların &quot;her seferinde onay iste&quot; seçeneğini göster. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li></ol>
+        
+        </div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#10" target="sunum">Slayt 10 · İzinlere dikkat</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Bağlarken dört şeye dikkat et.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Okuma ve yazma ayrı izinlerdir. Sadece okuma izni verdiğinde yapay zekâ bakar; yazma izni verdiğinde değiştirebilir.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Sadece ihtiyacın olanı bağla. Kullanmadığın bağlayıcıyı kapat.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Önemli işlemlerde onay iste. E-posta göndermek, dosya silmek, bir şey yayınlamak gibi işlemlerde yapay zekâ önce sana sorsun.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Dört: Bağlantıyı istediğin an kesebilirsin. Aynı ayarlar ekranından tek tıkla.</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Claude'da Google Takvim bağlayıcısı bağlanmış; izinler ve onay ayarları gösterilmiş.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>Bağlayıcı menüsünün adı ve yeri (Ayarlar → Bağlayıcılar, Connectors, Uygulamalar) sürüme göre değişebiliyor. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></p></div>
+</section>
+<section class="ders" id="d11-3">
+  <div class="ders-bas"><span class="ders-no">11.3</span><div><h2>Zamanlanmış görevler</h2>
+  <div class="ders-meta">8 dakika · Araçlar: ChatGPT, Claude</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#11" target="sunum">Slayt 11 · Zamanlanmış görevler</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İlk otomasyonumuzu kuruyoruz: Her pazartesi sabah kendiliğinden hazırlanan haftalık içerik planı.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#12" target="sunum">Slayt 12 · Bir görev dört bilgiyle kurulur</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Zamanlanmış bir görev dört bilgiyle kurulur.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Ne zaman çalışacak? Her pazartesi sabah dokuz.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Ne yapacak? Yani isteğin kendisi.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Sana nasıl haber verecek? Telefonuna bildirim gelir, sonuç sohbette durur.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Dört: Nasıl durur? İstediğin zaman duraklatır, değiştirir ya da silersin.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#13" target="sunum">Slayt 13 · Her pazartesi sabah 09:00'da şunu yap:
+Köpük Atölyesi (el yapımı doğal sabun markası, Instagram: @kopukatolyesi) için bu haftanın Instagram içerik planını hazırla.
+5 içerik olsun; denge: 1 fayda, 1 ürün, 2 güven, 1 kampanya.
+Her içerik için: gün, saat, tür, başlık (kanca), 40 kelimelik metin ve görsel ya da video fikri.
+Bu haftaya denk gelen özel bir gün varsa (Anneler Günü gibi) kampanyayı ona göre kur.
+Sonunda tek satırlık bir &quot;bu haftanın odağı&quot; yaz.</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İsteği Modül 10'daki haftalık dengeye göre yazdım: bir fayda, bir ürün, iki güven, bir kampanya. Her içerik için gün, saat, başlık, metin ve görsel fikri istiyorum.</p><p>Bir de o haftaya denk gelen özel günleri kontrol etmesini istedim. ChatGPT internette arama yapabildiği için bunu bilebiliyor.</p><p>Görevi ChatGPT'de kuracağım; ücretsiz pakette de çalışıyor.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: ChatGPT (chatgpt.com)</span></div>
+        <ol><li>Sol kenar çubuğunda <b>Zamanlanmış</b> (Scheduled) ekranını aç; <b>Yeni görev</b> (New task). <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li>İsteği yapıştır; zamanı <b>Haftalık → Pazartesi → Sabah</b> olarak seç; <b>Kaydet</b>.</li><li>Görevin listede göründüğünü göster; üç noktadan <b>Duraklat</b>, <b>Düzenle</b>, <b>Sil</b> seçeneklerini göster.</li><li>Sonucu hemen görmek için aynı isteği normal bir sohbette de gönder.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Her pazartesi sabah 09:00'da şunu yap:
+Köpük Atölyesi (el yapımı doğal sabun markası, Instagram: @kopukatolyesi) için bu haftanın Instagram içerik planını hazırla.
+5 içerik olsun; denge: 1 fayda, 1 ürün, 2 güven, 1 kampanya.
+Her içerik için: gün, saat, tür, başlık (kanca), 40 kelimelik metin ve görsel ya da video fikri.
+Bu haftaya denk gelen özel bir gün varsa (Anneler Günü gibi) kampanyayı ona göre kur.
+Sonunda tek satırlık bir &quot;bu haftanın odağı&quot; yaz.</pre></div>
+        </div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>Plan iyi geldiyse:</b><p>İşte bu haftanın planı: beş içerik, her biri için gün, saat, kanca başlığı, metin ve görsel fikri. Denge de istediğimiz gibi. Bundan sonra her pazartesi sabah bu plan, ben daha kahvemi içerken hazır olacak.</p></div><div class="dal"><b>Görev kurulamadıysa:</b><p>Ücretsiz pakette zamanlanmış görevler sınırlı olabiliyor. Bu durumda sohbette &quot;bu isteği her pazartesi sabah tekrarla&quot; yazmak da görevi oluşturuyor. Olmazsa her pazartesi bu isteği kendin yapıştırırsın; yine de dakikalar sürer.</p></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#14" target="sunum">Slayt 14 · ChatGPT ve Claude görevleri</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 2 kez ileri</span> ChatGPT ve Claude'daki görevleri karşılaştıralım.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> ChatGPT'de görevler kenar çubuğundaki Zamanlanmış ekranında. Ücretsiz pakette günde en fazla bir kez ve sabah, öğle, akşam gibi esnek saatlerde çalışıyor. Ücretli pakette tam saat seçebiliyorsun. Görevin bağlı olduğu sohbeti silersen görev de durur.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Claude'da zamanlanmış görevler masaüstü uygulamasındaki Cowork'te ve ücretli paketlerde var. Büyük farkı şu: Claude'un görevi bilgisayarındaki bir klasörle çalışabiliyor. Ama o zaman bilgisayarın açık olmalı.</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>ChatGPT'de her pazartesi sabah çalışan haftalık içerik planı görevi.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>ChatGPT'de &quot;Zamanlanmış&quot; ekranının adı ve ücretsiz paketteki sınırlar değişebiliyor; masaüstü uygulamasında görünmeyebilir, web sürümünü kullan. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></p></div>
+</section>
+<section class="ders" id="d11-4">
+  <div class="ders-bas"><span class="ders-no">11.4</span><div><h2>Claude Cowork ile klasördeki fotoğrafları toplu düzenletmek</h2>
+  <div class="ders-meta">8 dakika · Araçlar: Claude Cowork</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#15" target="sunum">Slayt 15 · Claude Cowork ile klasördeki fotoğrafları toplu düzenletmek</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#16" target="sunum">Slayt 16 · Sohbet değil, iş arkadaşı</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Claude Cowork, Claude'un masaüstü uygulamasında çalışan bir mod. Ona sohbet arkadaşı değil, iş arkadaşı gibi bakabilirsin.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Bilgisayarındaki bir klasörde çalışır; sadece senin izin verdiğin klasörde.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Dosyalarla iş yapar. Okur, yeniden adlandırır, taşır, yeni dosyalar oluşturur.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Önce sorar. Ne yapacağını planlar, sana gösterir ve onayını bekler.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#17" target="sunum">Slayt 17 · Önce ve sonra</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Telefondan bilgisayara attığın ürün fotoğraflarını düşün. Adları IMG iki bin kırk bir, WhatsApp Image falan; hangisi hangi ürün belli değil. Soldaki hâl bu.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Cowork'ten istediğimiz sağdaki hâl: Her ürün kendi klasöründe, anlamlı adlarla; Instagram için kırpılmış kopyalar ayrı bir klasörde; bulanık olanlar da elenecekler klasöründe.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#18" target="sunum">Slayt 18 · Bu klasördeki ürün fotoğraflarını düzenle:
+1) Her fotoğrafa bak; hangi ürün olduğunu anla (lavanta, defne, zeytinyağlı ya da hediye kutusu).
+2) Fotoğrafları &quot;urun-adi-01.jpg&quot; biçiminde yeniden adlandır.
+3) Her ürün için ayrı bir klasör aç ve fotoğrafları oraya taşı.
+4) Bulanık ya da çok karanlık fotoğrafları &quot;elenecek&quot; klasörüne koy.
+5) Her iyi fotoğrafın 1080×1350 (4:5) kırpılmış bir kopyasını &quot;instagram&quot; klasörüne kaydet.
+Hiçbir dosyayı silme. Başlamadan önce planını göster ve onayımı bekle. Sonunda yaptıklarını bir tabloda özetle.</a></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Claude masaüstü uygulaması</span></div>
+        <ol><li>Claude uygulamasını aç; üstten <b>Cowork</b> moduna geç. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li><b>Klasör seç</b> ile masaüstündeki <b>urun-fotograflari</b> klasörünü seç; izin isteğini onayla.</li><li>İsteği yapıştır, <b>Enter</b>.</li><li>Claude'un planını sesli oku; doğruysa <b>Onayla</b>.</li><li>Çalışırken sağdaki ilerleme adımlarını göster; bitince klasörü bilgisayarında aç ve önce-sonra karşılaştır.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Bu klasördeki ürün fotoğraflarını düzenle:
+1) Her fotoğrafa bak; hangi ürün olduğunu anla (lavanta, defne, zeytinyağlı ya da hediye kutusu).
+2) Fotoğrafları &quot;urun-adi-01.jpg&quot; biçiminde yeniden adlandır.
+3) Her ürün için ayrı bir klasör aç ve fotoğrafları oraya taşı.
+4) Bulanık ya da çok karanlık fotoğrafları &quot;elenecek&quot; klasörüne koy.
+5) Her iyi fotoğrafın 1080×1350 (4:5) kırpılmış bir kopyasını &quot;instagram&quot; klasörüne kaydet.
+Hiçbir dosyayı silme. Başlamadan önce planını göster ve onayımı bekle. Sonunda yaptıklarını bir tabloda özetle.</pre></div>
+        </div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>İş doğru yapıldıysa:</b><p>Bak: Lavanta, defne, zeytinyağlı ve hediye kutusu klasörleri oluşmuş; her fotoğrafın anlamlı bir adı var. Instagram klasöründe dört beşe beş ölçüsünde kopyalar, elenecekler klasöründe de bulanık iki fotoğraf. Elle yarım saat sürecek bir işi birkaç dakikada yaptı ve hiçbir dosyayı silmedi.</p></div><div class="dal"><b>Bir fotoğraf yanlış ürüne gittiyse:</b><p>Bir defne fotoğrafını zeytinyağlı sanmış; iki sabun birbirine çok benziyor. Claude'a &quot;defne-03 aslında zeytinyağlı; düzelt&quot; diyorum. Sonuç tablosunu bu yüzden kontrol ediyoruz.</p></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#19" target="sunum">Slayt 19 · Dört kural</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Cowork dosyalarına dokunabildiği için dört güvenlik kuralı.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Önce yedek al. İlk denemelerde klasörün bir kopyasıyla çalış.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: &quot;Hiçbir dosyayı silme&quot; cümlesini her isteğe yaz.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Planı onayla. Claude başlamadan önce ne yapacağını gösterir; okumadan onaylama.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Dört: Sadece gereken klasörü paylaş. Bütün belgelerini ya da bütün diskini değil.</p><p>Bu işi her hafta tekrarlamak istersen, 11.3'teki gibi Cowork'te zamanlanmış görev yapabilirsin: &quot;Her cuma bu klasördeki yeni fotoğrafları düzenle.&quot;</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Claude Cowork'te ürünlere göre adlandırılmış, klasörlere ayrılmış, Instagram için kırpılmış ve elenecekleri ayrılmış ürün fotoğrafları; yapılanların özet tablosu.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><ul><li>Cowork ücretli paketlerde ve masaüstü uygulamasında. Mod ve düğme adları değişebilir. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li>Ders bitince <b>urun-fotograflari</b> klasörünü yedekten geri yükle; tekrar çekim gerekirse aynı başlangıç hâli olsun.</li></ul></div>
+</section>
+<section class="ders" id="d11-5">
+  <div class="ders-bas"><span class="ders-no">11.5</span><div><h2>Excel ürün listesinden toplu içerik</h2>
+  <div class="ders-meta">8 dakika · Araçlar: Claude Cowork, Canva</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#20" target="sunum">Slayt 20 · Excel ürün listesinden toplu içerik</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#21" target="sunum">Slayt 21 · Bir tablo, onlarca içerik</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Elinde onlarca ürün varsa her biri için ayrı ayrı metin ve görsel hazırlamak günler sürer. Toplu içerik dört adımda.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Bir Excel ürün listesi.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Cowork her satır için metinleri yazar.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Canva'nın Toplu oluştur özelliği bu metinleri bir şablona yerleştirir.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Dört: Her ürün için hazır bir görsel, tek klasörde.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#22" target="sunum">Slayt 22 · Başlangıç tablosu</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 4 kez ileri</span> Başlangıç tablomuz bu: dört ürün, fiyatları, içerikleri ve öne çıkan özellikleri. Gerçekte yüz ürün de olsa yöntem aynı.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#23" target="sunum">Slayt 23 · Bu klasördeki &quot;urunler.xlsx&quot; dosyasını aç. Her ürün için şunları yaz ve aynı tabloya yeni sütunlar olarak ekle:
+- Gönderi başlığı (en fazla 6 kelime, kanca)
+- Instagram metni (en fazla 40 kelime, sıcak ve samimi)
+- Hikâye metni (en fazla 8 kelime)
+- 3 etiket
+Proje dosyalarındaki marka sesini kullan; sağlık iddiası yazma.
+Sonucu &quot;icerik.xlsx&quot; adıyla kaydet ve bana ilk iki satırı göster.</a></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Claude masaüstü, Cowork</span></div>
+        <ol><li>Cowork'te <b>Klasör seç</b> ile <b>icerik-isleri</b> klasörünü seç.</li><li>İsteği yapıştır, <b>Enter</b>; planı onayla.</li><li>Bitince <b>icerik.xlsx</b>'i Excel'de aç; yeni sütunları göster.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Bu klasördeki &quot;urunler.xlsx&quot; dosyasını aç. Her ürün için şunları yaz ve aynı tabloya yeni sütunlar olarak ekle:
+- Gönderi başlığı (en fazla 6 kelime, kanca)
+- Instagram metni (en fazla 40 kelime, sıcak ve samimi)
+- Hikâye metni (en fazla 8 kelime)
+- 3 etiket
+Proje dosyalarındaki marka sesini kullan; sağlık iddiası yazma.
+Sonucu &quot;icerik.xlsx&quot; adıyla kaydet ve bana ilk iki satırı göster.</pre></div>
+        </div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>Tablo doğru oluştuysa:</b><p>Her ürünün yanına dört yeni sütun gelmiş: başlık, Instagram metni, hikâye metni ve etiketler. Metinler markamızın sesinde, fiyatlar doğru. Dört ürün için birkaç saniye; dört yüz ürün için de birkaç dakika.</p></div><div class="dal"><b>Bir metin uzunsa:</b><p>Bir metin kırk kelimeyi geçmiş. Claude'a &quot;üçüncü satırın Instagram metnini kırk kelimeye indir&quot; diyorum; dosyayı kendisi güncelliyor.</p></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#24" target="sunum">Slayt 24 · Tablodan tasarıma</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 4 kez ileri</span> Şimdi bu tabloyu görsellere dönüştürelim. Canva'nın Toplu oluştur özelliği, tablodaki her satır için şablonun bir kopyasını yapıp yazıları yerleştiriyor.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Canva (masaüstü tarayıcı)</span></div>
+        <ol><li>Hazırladığın kare gönderi şablonunu aç.</li><li>Sol menüden <b>Uygulamalar → Toplu oluştur</b> (Bulk create); <b>Veri yükle</b> ile <b>icerik.xlsx</b>'i seç. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li>Başlık yazısına sağ tıkla → <b>Veri bağla</b> → <b>Gönderi başlığı</b>; metne <b>Instagram metni</b>; fiyata <b>Fiyat</b> sütununu bağla.</li><li><b>Devam et → Tasarımlar oluştur</b>; oluşan dört tasarımı göster; <b>Paylaş → İndir → PNG</b> (hepsi tek zip).</li></ol>
+        
+        </div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>Tasarımlar oluştuysa:</b><p>Dört ürün, dört tasarım; hepsi aynı şablonda, marka renklerimizle ve her biri kendi metniyle. Ürün sayın arttıkça kazancın da artar.</p></div><div class="dal"><b>Toplu oluştur yoksa:</b><p>Toplu oluştur Canva Pro'da ve masaüstünde çalışıyor. Ücretsiz hesapta yoksa Modül 6'daki gibi Claude'a Canva bağlayıcısıyla her ürün için tasarım açtırabilirsin; biraz daha yavaş ama ücretsiz.</p></div></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Cowork'ün her ürün için metin yazdığı içerik tablosu (icerik.xlsx) ve Canva Toplu oluştur ile tek şablondan üretilmiş ürün gönderileri.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>Canva Toplu oluştur Pro, Teams ve bazı paketlerde, yalnızca masaüstünde; CSV ve XLSX kabul eder. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></p></div>
+</section>
+<section class="ders" id="d11-6">
+  <div class="ders-bas"><span class="ders-no">11.6</span><div><h2>Canlı içerik takvimi panosu</h2>
+  <div class="ders-meta">8 dakika · Araçlar: Claude, Google Takvim</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#25" target="sunum">Slayt 25 · Canlı içerik takvimi panosu</a></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#26" target="sunum">Slayt 26 · Plan takvime, takvim panoya</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Haftalık planımız her pazartesi hazırlanıyor. Ama plan bir sohbette kalırsa unutulur. Bu derste onu takvime, takvimi de bir panoya bağlayacağız.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Haftalık plan, 11.3'teki görevden geliyor.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Claude, Google Takvim bağlayıcısıyla her içeriği bir etkinlik olarak takvime ekliyor.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Canlı bir pano, her açıldığında takvimi okuyup haftanın durumunu gösteriyor.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#27" target="sunum">Slayt 27 · Bu haftanın içerik planını Google Takvimime ekle:
+- Her içerik için ayrı bir etkinlik, saat 19:00, 30 dakika.
+- Başlık: &quot;İçerik: [tür] – [başlık]&quot; (örnek: &quot;İçerik: Güven – Paketleme videosu&quot;).
+- Açıklamaya gönderi metnini ve görsel fikrini yaz.
+Eklemeden önce listeyi göster ve onayımı bekle.</a></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Claude, Köpük Atölyesi projesi</span></div>
+        <ol><li>11.3'te gelen haftalık planı kopyala; Claude'da projede <b>Yeni sohbet</b> aç, planı yapıştır.</li><li>Altına takvim isteğini yapıştır, <b>Enter</b>.</li><li>Claude'un listesini kontrol et; <b>onayla</b>. Google Takvim'i açıp etkinlikleri göster.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Bu haftanın içerik planını Google Takvimime ekle:
+- Her içerik için ayrı bir etkinlik, saat 19:00, 30 dakika.
+- Başlık: &quot;İçerik: [tür] – [başlık]&quot; (örnek: &quot;İçerik: Güven – Paketleme videosu&quot;).
+- Açıklamaya gönderi metnini ve görsel fikrini yaz.
+Eklemeden önce listeyi göster ve onayımı bekle.</pre></div>
+        </div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Beş içerik, beş etkinlik; her biri saat yedide ve açıklamasında gönderi metni var. Telefonumdaki takvim bana o gün ne paylaşacağımı hatırlatacak.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#28" target="sunum">Slayt 28 · Google Takvimimdeki &quot;İçerik:&quot; ile başlayan etkinliklerden canlı bir içerik takvimi panosu yap.
+Pano her açıldığında takvimden güncel bilgiyi çeksin.
+Göster:
+- Bu haftanın 7 günü ve her günün içeriği
+- İçerik türü renkli etiketle (ürün, güven, fayda, kampanya)
+- Haftanın tür dengesi (kaç ürün, kaç güven…)
+- Bir sonraki özel güne kaç gün kaldığı
+Marka renklerimizi kullan; sade ve okunaklı olsun.</a></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Claude masaüstü, Cowork</span></div>
+        <ol><li>Cowork'te yeni bir görev aç; pano isteğini yapıştır, <b>Enter</b>. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li>Pano oluşunca göster; bir etkinliği Google Takvim'de başka güne taşı.</li><li>Panoyu kapatıp yeniden aç (ya da yenile); değişikliğin panoya geldiğini göster.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Google Takvimimdeki &quot;İçerik:&quot; ile başlayan etkinliklerden canlı bir içerik takvimi panosu yap.
+Pano her açıldığında takvimden güncel bilgiyi çeksin.
+Göster:
+- Bu haftanın 7 günü ve her günün içeriği
+- İçerik türü renkli etiketle (ürün, güven, fayda, kampanya)
+- Haftanın tür dengesi (kaç ürün, kaç güven…)
+- Bir sonraki özel güne kaç gün kaldığı
+Marka renklerimizi kullan; sade ve okunaklı olsun.</pre></div>
+        </div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#29" target="sunum">Slayt 29 · Tek bakışta hafta</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Panomuzda dört şey var.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Haftanın yedi günü ve her günün içeriği.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Renkli tür etiketleri: ürün, güven, fayda, kampanya.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Haftanın dengesi. Bu hafta üç kampanya koymuşsam pano hemen gösterir.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Dört: Bir sonraki özel güne kaç gün kaldığı.</p><p>Ve en önemlisi: Pano verileri kendisi saklamıyor. Her açıldığında senin takvimini okuyor. Takvimi değiştirdiğinde pano da değişiyor; sen hiçbir şeyi iki yerde güncellemiyorsun.</p></div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>Pano güncellendiyse:</b><p>Takvimde perşembedeki içeriği cumaya taşıdım; panoyu yeniden açtığımda cumaya geçmiş. İşte canlı pano bu.</p></div><div class="dal"><b>Pano kendiliğinden güncellenmediyse:</b><p>Pano eski bilgiyi gösteriyor. Sağ üstteki yenileme düğmesine basıyorum; takvimden yeniden okuyor.</p></div></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Google Takvim'e eklenmiş haftalık içerik etkinlikleri ve takvimi her açılışta okuyan canlı içerik takvimi panosu.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>Canlı panolar (canlı artifact) ücretli paketlerde; Cowork'te ve bağlayıcılarla çalışıyor. Menü adları ve yenileme davranışı çekim günü kontrol edilmeli. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></p></div>
+</section>
+<section class="ders" id="d11-7">
+  <div class="ders-bas"><span class="ders-no">11.7</span><div><h2>Paylaşımları planlamak ve sonucu ölçmek: Meta Business Suite</h2>
+  <div class="ders-meta">9 dakika · Araçlar: Meta Business Suite, Buffer, Claude</div></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#30" target="sunum">Slayt 30 · Paylaşımları planlamak ve sonucu ölçmek: Meta Business Suite</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>İçeriklerimiz hazır, takvimimiz hazır. Şimdi paylaşımları ileri tarihe planlayacağız; böylece her akşam saat yedide telefonun başında olmana gerek kalmayacak.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#31" target="sunum">Slayt 31 · Reels'i ileri tarihe planla</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Instagram ve Facebook için Meta'nın ücretsiz aracı Meta Business Suite'i kullanıyoruz. Dört adım.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Sol menüden Planlayıcı.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Reels oluştur. Videonu, açıklamanı ve kapağını eklersin.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: Tarih ve saat. Takipçilerinin en aktif olduğu saati seç; Meta bunu sana öneriyor.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Dört: Planla. Gönderi o saatte kendiliğinden yayınlanır.</p><p>Bunun için Instagram hesabın profesyonel hesap olmalı ve bir Facebook sayfasına bağlı olmalı.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Meta Business Suite (business.facebook.com)</span></div>
+        <ol><li>Sol menüden <b>Planlayıcı</b>'yı (Planner) aç; takvimde perşembe gününe gel. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li><b>Oluştur → Reels</b>; <b>kopuk-reels-9x16.mp4</b>'ü (Modül 9) yükle.</li><li>Açıklamaya 11.3 planındaki metni yapıştır; kapak karesini seç; paylaşım yeri olarak <b>Instagram</b> (istersen Facebook da) işaretli olsun.</li><li><b>Planla</b>'yı seç; tarihi ve <b>19:00</b>'u gir; <b>Planla</b>. Takvimde görünen planlı Reels'i göster.</li></ol>
+        
+        </div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#32" target="sunum">Slayt 32 · Buffer</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 2 kez ileri</span> TikTok ve YouTube Shorts için de bir planlama aracı gerekiyor. Buffer bunlardan biri.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Tek yerden Instagram, TikTok, YouTube Shorts ve başka platformlara paylaşım planlayabiliyorsun. Ücretsiz pakette üç kanal bağlayabiliyor, her kanalda aynı anda on planlı gönderi tutabiliyorsun. TikTok için işletme hesabı gerekiyor.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#33" target="sunum">Slayt 33 · Beş metrik</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Paylaşmak işin yarısı. Diğer yarısı ölçmek. Beş sayıya bak.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Erişim: Kaç kişiye ulaştı? Düşükse kancana ve paylaşım saatine bak.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İzlenme süresi: Ne kadar izlendi? Düşükse tempo ve ilk saniye zayıf.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Beğeni: Takipçilerin sevdi mi? Hangi türü daha çok seviyorlar?</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Gönderme: Arkadaşına gönderen oldu mu? Modül 8'de söylediğimiz gibi, yeni kişilere ulaşmanın anahtarı bu.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Kaydetme: Sonra tekrar bakmak için kaydeden oldu mu? Fayda içerikleri genelde en çok kaydedilenlerdir.</p></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Meta Business Suite</span></div>
+        <ol><li>Sol menüden <b>İstatistikler</b> (Insights) → <b>İçerik</b>'i aç; son 28 günü seç. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></li><li>Gönderileri erişime göre sırala; tabloyu göster; ekran görüntüsünü al (hazırlıkta aldıkların da olur).</li></ol>
+        
+        </div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#34" target="sunum">Slayt 34 · Bu ekran görüntüleri, son 4 haftadaki Instagram gönderilerimin istatistikleri.
+1) Erişim, izlenme süresi, gönderme ve kaydetmeye göre en iyi 3 ve en zayıf 3 içeriği bul.
+2) En iyilerin ortak özelliklerini çıkar: tür, kanca, süre, paylaşım saati.
+3) Gelecek hafta için 3 somut öneri ver.
+4) Bu önerileri, her pazartesi çalışan içerik planı görevime eklenecek 3 kısa kural olarak yaz.
+Kesin olmayan yorumlarda &quot;tahmin&quot; de.</a></div>
+  <div class="blok yap"><div class="etiket">YAP <span class="ekran">Ekran: Claude, Köpük Atölyesi projesi</span></div>
+        <ol><li>Projede <b>Yeni sohbet</b> aç; istatistik ekran görüntülerini yükle; isteği yapıştır, <b>Enter</b>.</li><li>En iyi ve en zayıf içerikleri, ortak özellikleri ve üç kuralı sesli oku.</li><li>Üç kuralı kopyala; ChatGPT'deki pazartesi görevini <b>Düzenle</b> ile aç ve isteğin sonuna &quot;Şu kurallara uy:&quot; diye ekle; <b>Kaydet</b>.</li></ol>
+        <div class="istek"><div class="istek-bas"><span>Yazılacak istek</span><button class="btn kopyala" type="button">Kopyala</button></div><pre>Bu ekran görüntüleri, son 4 haftadaki Instagram gönderilerimin istatistikleri.
+1) Erişim, izlenme süresi, gönderme ve kaydetmeye göre en iyi 3 ve en zayıf 3 içeriği bul.
+2) En iyilerin ortak özelliklerini çıkar: tür, kanca, süre, paylaşım saati.
+3) Gelecek hafta için 3 somut öneri ver.
+4) Bu önerileri, her pazartesi çalışan içerik planı görevime eklenecek 3 kısa kural olarak yaz.
+Kesin olmayan yorumlarda &quot;tahmin&quot; de.</pre></div>
+        </div>
+  <div class="blok dikkat"><div class="etiket">SONUCA GÖRE SÖYLE</div><div class="dal"><b>Yorum anlamlıysa:</b><p>Claude'a göre en iyi üç içeriğin ikisi Baloncuk'lu Reels; hepsi ilk saniyede bir soruyla açılıyor ve akşam yedi ile dokuz arasında paylaşılmış. En zayıflar ise yazı ağırlıklı ürün gönderileri. Üç kural da bundan çıktı: Haftada iki Baloncuk Reels'i, ilk saniyede soru, paylaşım akşam yedide. Bu kuralları pazartesi görevine ekledim; gelecek haftanın planı bu öğrendiklerimizle gelecek.</p></div><div class="dal"><b>Veri azsa:</b><p>Claude, veri az olduğu için yorumlarının tahmin olduğunu söyledi. Haklı: Dört haftalık ve birkaç gönderilik veriden kesin sonuç çıkmaz. Yine de önerilerini bir ay deneyip tekrar bakacağız.</p></div></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#35" target="sunum">Slayt 35 · Planla, paylaş, ölç, öğren</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p>Ve böylece döngü tamamlandı.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Bir: Pazartesi görev planı hazırlıyor.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> İki: Gönderiler planlanmış saatlerde paylaşılıyor.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Üç: İstatistikleri ölçüyoruz.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ ileri</span> Dört: Öğrendiklerimizi kural olarak göreve ekliyoruz. Her hafta biraz daha iyi bir plan.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#36" target="sunum">Slayt 36 · Kendi içerik akışını kur</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 3 kez ileri</span> Şimdi sıra sende. Kendi markan için her pazartesi çalışan bir plan görevi kur. Planı takvimine ve panoya aktar. Bir haftalık paylaşımı planla; hafta bitince istatistiklerini Claude'a yorumlat ve kuralları görevine ekle.</p></div>
+  <div class="blok goster"><div class="etiket">GÖSTER <span class="ekran">Sunum ekranı</span></div><a href="sunum.html#37" target="sunum">Slayt 37 · Neler öğrendik?</a></div>
+  <div class="blok soyle"><div class="etiket">SÖYLE</div><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 2 kez ileri</span> Özetleyelim. Otomasyon tetikleyici, iş ve sonuçtan oluşur; son onay her zaman sende.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 2 kez ileri</span> Bağlayıcılar ve MCP, yapay zekânın USB girişi; izinlere dikkat ediyoruz. Zamanlanmış görevle her pazartesi içerik planı hazır geliyor. Cowork klasördeki dosyaları düzenliyor ve Excel'den toplu metin yazıyor; Canva da bunları toplu tasarıma çeviriyor. Takvimden beslenen canlı bir panomuz var. Paylaşımları planlıyor, ölçüyor ve öğreniyoruz.</p><p><span class="ileri" title="Sunumda ileri tuşuna bas">→ 2 kez ileri</span> Bir sonraki modülde markamız için bir web sitesi kurup yayınlayacağız.</p></div>
+  <div class="blok sonuc"><div class="etiket">BEKLENEN SONUÇ</div><p>Meta Business Suite'te planlanmış Reels; istatistiklerden Claude'un çıkardığı üç kural ve bu kurallarla güncellenmiş haftalık plan görevi.</p></div>
+  <div class="blok dikkat"><div class="etiket">DİKKAT</div><p>Meta Business Suite'in menü adları (Planlayıcı, İstatistikler) ve metrik adları sık değişiyor; Buffer ücretsiz paket koşulları da değişebilir. <span class="kontrol" title="Çekimden önce güncel ekranda kontrol et">KONTROL ET</span></p></div>
+</section>
+<section class="ders" id="kaynaklar"><div class="ders-bas"><span class="ders-no">§</span><div><h2>Kaynaklar ve doğrulama notları</h2></div></div>
+    <ul class="notlar"><li>ChatGPT zamanlanmış görevler: <a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt" target="_blank" rel="noopener">OpenAI yardım: Scheduled tasks in ChatGPT</a>.</li><li>Claude Cowork ve zamanlanmış görevler: <a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" target="_blank" rel="noopener">Claude yardım: Cowork'e başlarken</a>, <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork" target="_blank" rel="noopener">Claude yardım: Cowork'te tekrarlanan görevler</a>.</li><li>Canlı artifact ve bağlayıcılarla veri yenileme: <a href="https://code.claude.com/docs/en/artifacts" target="_blank" rel="noopener">Claude belgeleri: artifacts</a>, <a href="https://yourstory.com/ai-story/claude-cowork-live-dashboards-ai-bi-disruption" target="_blank" rel="noopener">YourStory: Cowork canlı panolar</a>.</li><li>Canva Toplu oluştur: <a href="https://www.canva.com/help/bulk-create/" target="_blank" rel="noopener">Canva yardım: Bulk create</a>.</li><li>Buffer ücretsiz paket: <a href="https://buffer.com/pricing" target="_blank" rel="noopener">Buffer fiyatlar</a>, <a href="https://buffer.com/faq/plans-pricing/" target="_blank" rel="noopener">Buffer SSS</a>.</li><li>Meta Business Suite ile Reels planlama: <a href="https://blog.hubspot.com/marketing/scheduling-instagram-reels" target="_blank" rel="noopener">HubSpot rehberi</a>; Instagram sinyalleri için Modül 8 kaynaklarına bak.</li></ul></section>
+<div class="dugmeler" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:40px">
+    <a class="btn" href="../m10/kilavuz.html">← Modül 10</a>
+    <a class="btn" href="../index.html">Tüm modüller</a>
+    </div>
+</main>
+</div>
+<script src="../assets/kilavuz.js"></script>
+</body>
+</html>
