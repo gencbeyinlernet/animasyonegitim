@@ -56,7 +56,7 @@ module.exports = {
     `Bu modülde üretilen dört klip (sahne-1 … sahne-4) Modül 9'da seslendirilip kurgulanacak; dosya adlarını kılavuzdaki gibi kaydet.`,
   ],
   slaytlar: [
-    { id: 'kapak', tur: 'kapak', ust: 'Modül 8', baslik: 'Video Öncesi Planlama ve Yapay Zekâ ile Video Üretimi', alt: 'Fikirden senaryoya, storyboard\'dan sesli kliplere', bilgi: '9 ders · 75 dakika' },
+    { id: 'kapak', tur: 'kapak', ust: 'Modül 8', baslik: 'Video Öncesi Planlama ve Yapay Zekâ ile Video Üretimi', alt: 'Fikirden senaryoya, storyboard\'dan sesli kliplere', bilgi: '9 ders · 72 dakika' },
     // 8.1
     { id: 'b81', tur: 'bolum', no: '8.1', baslik: 'Çok izlenen kısa video nasıl olur?', sure: 7 },
     { id: 'sinyaller', tur: 'kartlar', ust: 'Instagram neye bakıyor?', baslik: 'Üç sinyal', sutun: 3, kartlar: [
@@ -130,7 +130,7 @@ module.exports = {
       { ikon: 'quote', metin: 'Diyalog varsa **kısa** ve tırnak içinde.' },
     ] },
     // 8.4
-    { id: 'b84', tur: 'bolum', no: '8.4', baslik: 'Storyboard: plan, açı, süre, geçiş, aksiyon ve diyalog notları', sure: 11, araclar: 'Claude, Gemini' },
+    { id: 'b84', tur: 'bolum', no: '8.4', baslik: 'Storyboard: plan, açı, süre, geçiş, aksiyon ve diyalog notları', sure: 9, araclar: 'Claude, Gemini' },
     { id: 'planlar', tur: 'canli', sahne: 'planlar', ust: 'Plan türleri', baslik: 'Kamera ne kadar yakın?', ogeler: [
       { ad: 'Geniş plan', metin: 'Ortamı gösterir', olcek: 1 },
       { ad: 'Orta plan', metin: 'Karakter ve ürün birlikte', olcek: 1.8, x: '40%', y: '68%' },
@@ -157,12 +157,6 @@ module.exports = {
     ] },
     { id: 'storyboard-istek', tur: 'istek', ust: 'Senaryodan storyboard\'a', arac: 'Claude', kucuk: true, metin: STORYBOARD_ISTEK },
     { id: 'storyboard-gorsel', tur: 'istek', ust: 'Storyboard\'u görsel olarak hazırla', arac: 'Gemini', kucuk: true, metin: STORYBOARD_GORSEL },
-    { id: 'sesli-taslak', tur: 'akis', ust: 'Sesli taslak', baslik: 'Kredi harcamadan videoyu izle', adimlar: [
-      { ikon: 'image', baslik: 'Kareleri ayır', metin: 'Dört kare, dört dosya' },
-      { ikon: 'scissors', baslik: 'CapCut\'a diz', metin: '3, 5, 5, 3 saniye' },
-      { ikon: 'mic', baslik: 'Sesli oku', metin: 'Telefonla geçici kayıt' },
-      { ikon: 'eye', baslik: 'İzle ve düzelt', metin: 'Önce sessiz, sonra sesli' },
-    ], not: 'Ses geçici, kareler taslak. Amaç hatayı video üretmeden bulmak.' },
     // 8.5
     { id: 'b85', tur: 'bolum', no: '8.5', baslik: 'Video modelleri haritası: Veo 3.1, Kling O1, Hailuo, Seedance ve OpenArt', sure: 7 },
     { id: 'model-harita', tur: 'tablo', ust: 'Video modelleri', baslik: 'Kim, nerede, neyde güçlü?', sik: true, basliklar: ['Model', 'Nerede?', 'Güçlü yanı'], satirlar: [
@@ -188,7 +182,7 @@ module.exports = {
     ], not: 'Koşullar sık değişir; çekim ve abonelik öncesi fiyat sayfasına bak.' },
     { id: 'sora', tur: 'alinti', zemin: 'koyu', ust: 'Araçlar değişir', metin: 'Sora, 26 Nisan 2026\'da __kapandı.__', alt: 'Mantık kalır: iyi istek, referans görsel, kontrol. Model adı değişse de yöntem aynı.' },
     // 8.6
-    { id: 'b86', tur: 'bolum', no: '8.6', baslik: 'Google Flow ile Veo 3.1: yazıdan ve kareden sesli klip', sure: 10, araclar: 'Google Flow, Gemini' },
+    { id: 'b86', tur: 'bolum', no: '8.6', baslik: 'Google Flow ile Veo 3.1: yazıdan ve kareden sesli klip', sure: 9, araclar: 'Google Flow, Gemini' },
     { id: 'flow-modlar', tur: 'kartlar', ust: 'Google Flow', baslik: 'Üç yoldan video', sutun: 3, kartlar: [
       { ikon: 'type', baslik: 'Yazıdan video', metin: 'Sahneyi yazarak tarif et' },
       { ikon: 'image', baslik: 'Karelerden video', metin: 'Başlangıç (ve bitiş) karesinden' },
@@ -196,14 +190,6 @@ module.exports = {
     ], not: 'Aralık 2026: Flow\'da Veo 3.1 Lite ve Omni Flash var; günde 50 ücretsiz kredi.' },
     { id: 'flow-yazi-istek', tur: 'istek', ust: 'Sahne 3: yazıdan sesli video', arac: 'Google Flow · Veo 3.1', kucuk: true, metin: FLOW_YAZI },
     { id: 'flow-kare-istek', tur: 'istek', ust: 'Sahne 2: başlangıç karesinden video', arac: 'Google Flow · Veo 3.1', kucuk: true, metin: FLOW_KARE },
-    { id: 'video-formul', tur: 'kartlar', ust: 'Video isteminin yapısı', baslik: 'İlk kareden sonra ne olacak?', sutun: 3, sik: true, kartlar: [
-      { ikon: 'image', baslik: 'İlk kare', metin: 'Hareketten hemen önce' },
-      { ikon: 'move', baslik: 'Ana hareket', metin: 'Sabuna sarılıyor' },
-      { ikon: 'sparkles', baslik: 'Tepki', metin: 'Köpük, gözler kapanır' },
-      { ikon: 'video', baslik: 'Kamera', metin: 'Sabit, orta plan' },
-      { ikon: 'volume-2', baslik: 'Ses', metin: 'Köpük, müzik yok' },
-      { ikon: 'lock', baslik: 'Korunacak', metin: 'Sabunun şekli, rengi' },
-    ] },
     { id: 'flow-ipucu', tur: 'madde', ust: 'İyi sonuç için', baslik: 'Flow\'da dört ipucu', maddeler: [
       { ikon: 'clapperboard', metin: '**Tek sahne, tek ana hareket.**' },
       { ikon: 'volume-2', metin: 'Sesi **ayrı bir cümlede** tarif et.' },
@@ -226,12 +212,6 @@ module.exports = {
     ] },
     { id: 'kling-sahne1', tur: 'istek', ust: 'Sahne 1: elementlerle', arac: 'Kling O1', kucuk: true, metin: KLING_SAHNE1 },
     { id: 'kling-sahne4', tur: 'istek', ust: 'Sahne 4: elementlerle', arac: 'Kling O1', kucuk: true, metin: KLING_SAHNE4 },
-    { id: 'yan-yana', tur: 'madde', ust: 'Tutarlılık testi', baslik: 'Dört sahneyi yan yana koy', maddeler: [
-      { ikon: 'smile', metin: '**Karakter:** Yüz, gözler, lavanta dalı ve boyut aynı mı?' },
-      { ikon: 'package', metin: '**Ürün:** Şekli, rengi ve deseni aynı mı?' },
-      { ikon: 'sun', metin: '**Dünya:** Işık, renkler ve yön birbirini tutuyor mu?' },
-      { ikon: 'users', metin: '**Göz testi:** Bilmeyen birine sor: "Hepsi aynı karakter mi?"' },
-    ] },
     // 8.8
     { id: 'b88', tur: 'bolum', no: '8.8', baslik: 'OpenArt\'ta Hailuo ve Seedance: aynı sahne, farklı modeller', sure: 8, araclar: 'OpenArt, CapCut' },
     { id: 'olcutler', tur: 'kartlar', ust: 'Nasıl karşılaştırırız?', baslik: 'Dört ölçüt', sutun: 4, kartlar: [
@@ -258,8 +238,6 @@ module.exports = {
       ['Ürün bozuluyor', 'Çok fazla hareket', '"Ürün sabit kalsın"'],
       ['Karakter değişiyor', 'Referans yok', 'Element ya da başlangıç karesi ekle'],
       ['Kamera savruluyor', 'Kamera tarif edilmedi', '"Kamera sabit"'],
-      ['Karakterler iç içe geçiyor', 'İlk karede çok yakınlar', 'Aradaki mesafeyi aç'],
-      ['Eller bozuluyor', 'Hareket karmaşık', 'Hareketi sadeleştir'],
       ['Işık her sahnede farklı', 'Stil tarifi yok', 'Stil tarifini ekle'],
       ['Yazı bozuk', 'Modeller yazıda zayıf', 'Yazıyı CapCut\'ta ekle'],
       ['İstenmeyen ses', 'Ses tarif edilmedi', '"Konuşma ve müzik yok"'],
@@ -425,7 +403,6 @@ module.exports = {
         ['goster', 'kelime-sure'],
         ['soyle', [
           `Seslendirme yazarken bir ölçü kullan: Türkçe konuşmada saniyede yaklaşık iki, iki buçuk kelime söyleriz. On altı saniyelik bir video için en fazla otuz, otuz beş kelime.`,
-          `Yazdığın metni mutlaka sesli oku ve telefonunun kronometresiyle süre tut. Kâğıtta kısa görünen bir cümle, sesli okununca sahneye sığmayabilir.`,
           `Ekrandaki yazı seslendirmenin aynısı olmasın; özeti olsun. Sesi kapalı izleyen de ana fikri anlasın.`,
           `Videoda bir karakter konuşacaksa söyleyeceği cümleyi kısa tut ve tırnak içinde yaz.`,
         ]],
@@ -434,7 +411,7 @@ module.exports = {
       ],
     },
     {
-      no: '8.4', baslik: 'Storyboard: plan, açı, süre, geçiş, aksiyon ve diyalog notları', sure: 11, araclar: 'Claude, Gemini, CapCut',
+      no: '8.4', baslik: 'Storyboard: plan, açı, süre, geçiş, aksiyon ve diyalog notları', sure: 9, araclar: 'Claude, Gemini',
       akis: [
         ['goster', 'b84'],
         ['soyle', [
@@ -496,30 +473,8 @@ module.exports = {
           { kosul: 'Storyboard anlaşılırsa:', soyle: `İşte videomuz, daha tek kredi harcamadan önümüzde. Dört kare, dört plan: yakın, orta, geniş ve detay. Sahneler birbirini izliyor ve Baloncuk her karede aynı. Bir sahneyi beğenmeseydim, şimdi değiştirmek çok ucuz olurdu.` },
           { kosul: 'Kareler karışıksa:', soyle: `Storyboard'un bir karesi senaryodan farklı olmuş. Sorun değil; storyboard bir taslak. Önemli olan sahnelerin sırasını ve planlarını görmek. Bu kareyi düzeltmek için tek bir düzeltme isteyebilirim.` },
         ]],
-        ['soyle', [
-          `İkinci sahnenin başlangıç karesini de hazırladım. Bu karede Baloncuk sabuna henüz sarılmadı; kollarını açmış, sarılmak üzere. Bilerek böyle istedim. Başlangıç karesinde hareket henüz başlamamış olmalı. Baloncuk sabuna çoktan sarılmış olsaydı, videoda sarılma hareketini gösteremezdik.`,
-          `Bu kareyi bir sonraki derste Google Flow'da videoya çevireceğiz. OpenArt'ın da hazır bir storyboard aracı var; senaryonu yapıştırıp kareleri orada da üretebilirsin.`,
-        ]],
-        ['goster', 'sesli-taslak'],
-        ['soyle', [
-          `Video üretmeye başlamadan önce son bir adım: sesli taslak. Profesyonel stüdyolar buna animatik der. Storyboard karelerini zaman çizelgesine dizip seslendirmeyi üstüne okuyoruz. Böylece videoyu daha tek kredi harcamadan izliyoruz.`,
-          `Bir: Kareleri ayır. Storyboard sayfasındaki dört kareyi ayrı dosyalar olarak kaydet.`,
-          `İki: CapCut'a diz. Her kareye, storyboard tablosundaki süresini ver: üç, beş, beş ve üç saniye.`,
-          `Üç: Sesli oku. Seslendirme metnini kendi sesinle, telefonla ya da bilgisayarın mikrofonuyla kaydet. Bu ses geçici; Modül 9'da gerçeğini yapacağız.`,
-          `Dört: İzle ve düzelt. Önce sesi kapatıp izle, sonra sesi açıp izle.`,
-        ]],
-        ['yap', { ekran: 'Masaüstü ve CapCut', adimlar: [
-          `Storyboard sayfasını aç; ekran alıntısıyla (Windows: **Win + Shift + S**, Mac: **Cmd + Shift + 4**) dört kareyi tek tek **kare-1.png … kare-4.png** olarak kaydet.`,
-          `CapCut'ta **Yeni proje** aç; dört kareyi **İçe aktar** ile ekle ve sırayla zaman çizelgesine sürükle.`,
-          `Her karenin sağ kenarını sürükleyerek süresini ayarla: **3 – 5 – 5 – 3 saniye** (toplam 16).`,
-          `Zaman çizelgesinin üstündeki **mikrofon** simgesiyle (Seslendirme kaydet) senaryodaki metni okuyarak kaydet. [KONTROL ET]`,
-          `Önce sesi kapalı, sonra sesi açık oynat.`,
-        ] }],
-        ['dal', [
-          { kosul: 'Taslak akıyorsa:', soyle: `Sesi kapalıyken bile ne olduğu anlaşılıyor: Baloncuk bakıyor, sabuna sarılıyor, banyo değişiyor, ürün görünüyor. Sesi açınca da seslendirme on altı saniyeye sığıyor. Bu plan videoya hazır.` },
-          { kosul: 'Bir sahne anlaşılmıyorsa:', soyle: `Sesi kapalı izlediğimde ikinci sahnede ne olduğunu anlamak zor; Baloncuk küçük kalmış. Bunu şimdi fark etmek büyük şans: Planı orta plandan yakına çevirmek bir cümlelik düzeltme. Video ürettikten sonra fark etseydim, her denemede kredi harcardım.` },
-        ]],
-        ['sonuc', `Storyboard tablosu (plan, açı, süre, aksiyon, ses ve yazı, geçiş), Gemini'de 4 karelik storyboard sayfası, sahne 2'nin başlangıç karesi (sahne2-kare.png) ve CapCut'ta 16 saniyelik sesli taslak.`],
+        ['soyle', `İkinci sahnenin başlangıç karesini de hazırladım. Bu kareyi bir sonraki derste Google Flow'da videoya çevireceğiz. OpenArt'ın da hazır bir storyboard aracı var; senaryonu yapıştırıp kareleri orada da üretebilirsin.`],
+        ['sonuc', `Storyboard tablosu (plan, açı, süre, aksiyon, ses ve yazı, geçiş), Gemini'de 4 karelik storyboard sayfası ve sahne 2'nin başlangıç karesi (sahne2-kare.png).`],
       ],
     },
     {
@@ -555,7 +510,7 @@ module.exports = {
       ],
     },
     {
-      no: '8.6', baslik: 'Google Flow ile Veo 3.1: yazıdan ve kareden sesli klip', sure: 10, araclar: 'Google Flow',
+      no: '8.6', baslik: 'Google Flow ile Veo 3.1: yazıdan ve kareden sesli klip', sure: 9, araclar: 'Google Flow',
       akis: [
         ['goster', 'b86'],
         ['goster', 'flow-modlar'],
@@ -582,16 +537,6 @@ module.exports = {
         ['soyle', [
           `Video hazırlanırken ikinci sahnenin isteğine bakalım. Bu kez başlangıç karesi elimizde: 8.4'te Gemini'de ürettiğimiz kare.`,
           `Kare olduğu için sahneyi, Baloncuk'u ve sabunu tekrar tarif etmeme gerek yok. Sadece ne olacağını yazıyorum: Baloncuk sabuna sarılıyor, köpükler yükseliyor. Bir de "sabunun şekli ve rengi değişmesin".`,
-        ]],
-        ['goster', 'video-formul'],
-        ['soyle', [
-          `Şu farkı aklında tut: Görsel istemi karenin nasıl göründüğünü anlatır. Video istemi ise o karede zamanla ne olacağını. Bir video istemi altı parçadan oluşur.`,
-          `Bir: İlk kare. Hareketten hemen önceki an; bizim karemizde Baloncuk sarılmak üzere.`,
-          `İki: Ana hareket. Tek bir hareket: sabuna sarılıyor.`,
-          `Üç: Tepki. Hareketin sonucu: köpükler yükseliyor, Baloncuk mutlulukla gözlerini kapatıyor.`,
-          `Dört: Kamera. Sabit, orta plan. Kamera ne kadar az hareket ederse karakter o kadar az bozulur.`,
-          `Beş: Ses. Köpük sesi, küçük bir "mmm"; müzik yok.`,
-          `Altı: Korunacak olan. Sabunun şekli ve rengi değişmesin.`,
         ]],
         ['soyle', `Üçüncü sahnemiz geldi; sesini açıyorum.`],
         ['dal', [
@@ -677,19 +622,7 @@ module.exports = {
         ['soyle', [
           `Dördüncü sahnede üç element birden var: Sabun, banyo ve Baloncuk. Sabunumuz mermer tezgâhta, kamera ona yavaşça yaklaşıyor ve Baloncuk göz kırpıyor.`,
           `Sabuna bakıyorum: şekli, rengi, deseni aynı mı? Bu sahne ürünümüzün son göründüğü yer; burada hata olmamalı.`,
-          `Artık dört sahnemiz de hazır: birinci ve dördüncü Kling'den, ikinci ve üçüncü Flow'dan.`,
-        ]],
-        ['goster', 'yan-yana'],
-        ['yap', { ekran: 'Masaüstü', adimlar: [
-          `Kliplerin olduğu klasörü aç; görünümü **Büyük simgeler** yap. Dört klibin küçük resimlerini yan yana göster.`,
-        ] }],
-        ['soyle', [
-          `Dört sahneyi farklı araçlarda ürettik. Şimdi yan yana koyup dört soru soruyoruz.`,
-          `Bir: Karakter aynı mı? Yüz, gözler, lavanta dalı ve boyut.`,
-          `İki: Ürün aynı mı? Şekli, rengi ve deseni.`,
-          `Üç: Dünya aynı mı? Işık, renkler ve hareket yönü birbirini tutuyor mu?`,
-          `Dört: Göz testi. Hikâyeyi bilmeyen birine göster ve sor: "Bu dört karedeki karakter aynı mı?" Tereddüt ediyorsa, neyin değiştiğini bul: Yüz mü, renk mi, aksesuar mı?`,
-          `Bir fark bulursan sadece o özelliği düzelt. Örneğin: "Baloncuk'un lavanta dalını referanstaki gibi yap; sahnenin geri kalanını koru." Bir sonraki derste aynı sahneyi farklı modellerde deneyip karşılaştıracağız.`,
+          `Artık dört sahnemizden üçü hazır: birinci, ikinci ve dördüncü. Üçüncüyü Flow'da üretmiştik. Bir sonraki derste aynı sahneyi farklı modellerde deneyip karşılaştıracağız.`,
         ]],
         ['sonuc', `Kling'de üç element (Baloncuk, Sabun, Banyo); elementlerle üretilmiş sahne 1 ve sahne 4 klipleri (sahne-1.mp4, sahne-4.mp4).`],
         ['dikkat', [
@@ -750,12 +683,10 @@ module.exports = {
         ]],
         ['goster', 'sorun-cozum'],
         ['soyle', [
-          `En sık karşılaşacağın sekiz sorun ve çözümü bu tabloda.`,
+          `En sık karşılaşacağın altı sorun ve çözümü bu tabloda.`,
           `Ürün bozuluyorsa genellikle çok fazla hareket istemişsindir; ürünü sabit tut, sadece çevresi hareket etsin.`,
           `Karakter değişiyorsa referans yoktur; element ya da başlangıç karesi ekle.`,
           `Kamera savruluyorsa kamerayı tarif etmemişsindir; "kamera sabit" ya da "çok yavaş yaklaşıyor" de.`,
-          `İki karakter ya da karakterle ürün birbirinin içine geçiyorsa, başlangıç karesinde çok yakın duruyorlardır; kareyi aralarında boşluk kalacak şekilde yeniden üret.`,
-          `Eller ya da kollar bozuluyorsa, hareket karmaşıktır; "el sallıyor, döner, zıplar" yerine tek ve sade bir hareket iste.`,
           `Işık sahneden sahneye farklıysa stil tarifini ekle.`,
           `Videodaki yazı bozuksa uğraşma; video modelleri yazıda zayıf. Yazıyı Modül 9'da CapCut'ta ekleyeceğiz.`,
           `İstemediğin bir konuşma ya da müzik varsa "konuşma ve müzik yok" yaz.`,
