@@ -129,6 +129,13 @@ ${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${
     const dugum = (d, i) => `<div class="sy-dugum" data-adim="${i + 2}">${ikonKutu(d.ikon)}<div><b>${md(d.ad)}</b><span>${md(d.metin)}</span></div></div>`;
     return `<div class="site-yolu"><div class="sy-tarayici"><div class="sy-ust"><i></i><i></i><i></i><div class="sy-adres"><span class="sy-kilit" data-adim="${n + 1}">${ikon('lock')}</span><span class="sy-url" data-adim="1" style="--h:${s.adres.length}">${esc(s.adres)}</span></div></div><div class="sy-govde"><i class="sy-bekle">• • •</i><div class="sy-sayfa" data-adim="${n + 1}"><b>${md(s.marka || 'Köpük Atölyesi')}</b><span>${md(s.slogan || 'El yapımı doğal sabunlar')}</span><i class="ug-sabun"><b>LAVANTA</b></i><em>${md(s.dugme || 'Sipariş ver')}</em></div></div></div><div class="sy-yol">${s.dugumler.map(dugum).join('')}</div></div>`;
   },
+  // Maskeleme: metindeki kişisel veriler adım adım etiketle değişir
+  maske: (s) => {
+    let k = 0;
+    const metin = s.parcalar.map((p) => typeof p === 'string' ? md(p)
+      : `<span class="mk-veri" data-adim="${++k}"><s>${esc(p.ham)}</s><b>${esc(p.maske)}</b></span>`).join('');
+    return `<div class="maske-sahne"><div class="mk-kart"><div class="mk-ust">${ikon(s.ikon || 'message-circle')}<span>${md(s.kaynak || 'Müşteri mesajı')}</span></div><p>${metin}</p></div><div class="mk-ok">${ikon('arrow-right')}</div><div class="mk-yz">${ikon('sparkles')}<b>${md(s.hedef || 'Yapay zekâ')}</b><span>${md(s.alt || 'Sadece işe yarayan bilgi gider')}</span></div></div>`;
+  },
   // Kurgu izleri: video, yazı, seslendirme ve müzik izleri adım adım eklenir; oynatma çizgisi gerçek sürede ilerler
   kurgu: (s) => {
     const T = s.toplam;
