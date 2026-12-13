@@ -123,6 +123,12 @@ ${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${
     }).join('');
     return `<div class="baglanti" style="width:${W}px;height:${H}px">${ogeler}<div class="bg-merkez" style="left:${cx}px;top:${cy}px">${ikon(s.ikon || 'sparkles')}<b>${md(s.merkez || 'Yapay zekâ')}</b><span>${md(s.alt || 'MCP')}</span></div></div>`;
   },
+  // Site nasıl açılır: adres yazılır, DNS adresi bulur, sunucu sayfayı gönderir, sayfa kilitle açılır
+  siteyolu: (s) => {
+    const n = s.dugumler.length;
+    const dugum = (d, i) => `<div class="sy-dugum" data-adim="${i + 2}">${ikonKutu(d.ikon)}<div><b>${md(d.ad)}</b><span>${md(d.metin)}</span></div></div>`;
+    return `<div class="site-yolu"><div class="sy-tarayici"><div class="sy-ust"><i></i><i></i><i></i><div class="sy-adres"><span class="sy-kilit" data-adim="${n + 1}">${ikon('lock')}</span><span class="sy-url" data-adim="1" style="--h:${s.adres.length}">${esc(s.adres)}</span></div></div><div class="sy-govde"><i class="sy-bekle">• • •</i><div class="sy-sayfa" data-adim="${n + 1}"><b>${md(s.marka || 'Köpük Atölyesi')}</b><span>${md(s.slogan || 'El yapımı doğal sabunlar')}</span><i class="ug-sabun"><b>LAVANTA</b></i><em>${md(s.dugme || 'Sipariş ver')}</em></div></div></div><div class="sy-yol">${s.dugumler.map(dugum).join('')}</div></div>`;
+  },
   // Kurgu izleri: video, yazı, seslendirme ve müzik izleri adım adım eklenir; oynatma çizgisi gerçek sürede ilerler
   kurgu: (s) => {
     const T = s.toplam;
