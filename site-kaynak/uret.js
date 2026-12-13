@@ -108,6 +108,19 @@ ${telefon(`<i class="durdu" data-adim="1"></i><div class="akis-serit">${soluk}${
   },
   // Plan türleri: aynı sahne, kamera giderek yaklaşır (geniş, orta, yakın, detay)
   planlar: (s) => `<div class="planlar">${s.ogeler.map((o, i) => `<div class="plan" data-adim="${i + 1}"><div class="plan-kare"><div class="plan-sahne" style="--k:${o.olcek};--x:${o.x || '50%'};--y:${o.y || '50%'}"><i class="ps-pencere"></i><i class="ps-tezgah"></i><i class="ps-balon"><i></i><i></i></i><i class="ug-sabun"><b>LAVANTA</b></i><i class="ug-dal"></i></div></div><b>${md(o.ad)}</b><small>${md(o.metin)}</small></div>`).join('')}</div>`,
+  // Kurgu izleri: video, yazı, seslendirme ve müzik izleri adım adım eklenir; oynatma çizgisi gerçek sürede ilerler
+  kurgu: (s) => {
+    const T = s.toplam;
+    const cizgiler = Array.from({ length: T + 1 }, (_, i) => `<i style="left:${(i / T) * 100}%">${i % 2 === 0 ? `<em>${i}</em>` : ''}</i>`).join('');
+    const iz = (z, i) => `<div class="kg-iz kg-${z.tur || 'video'}" data-adim="${i + 1}"><div class="kg-ad">${ikon(z.ikon)}<b>${md(z.ad)}</b></div><div class="kg-serit">${z.parcalar.map((p, k) => `<i class="kg-parca" style="left:${(p.bas / T) * 100}%;width:${((p.son - p.bas) / T) * 100}%;--k:${k}">${p.ad ? `<span>${md(p.ad)}</span>` : ''}</i>`).join('')}</div></div>`;
+    return `<div class="kurgu" style="--toplam:${T}s"><div class="kg-ust"><div></div><div class="kg-cetvel">${cizgiler}</div></div>${s.izler.map(iz).join('')}<div class="kg-alan"><i class="kg-oynat"></i></div></div>`;
+  },
+  // Çözünürlük: aynı 9:16 kare, piksel sayısına göre gerçek oranda büyür
+  cozunurluk: (s) => {
+    const enUzun = Math.max(...s.ogeler.map((o) => o.h)), H = 400;
+    const mp = (o) => (o.w * o.h / 1e6).toFixed(1).replace('.', ',');
+    return `<div class="cozunurluk">${s.ogeler.map((o, i) => `<div class="cz${o.vurgu ? ' vurgu' : ''}" data-adim="${i + 1}"><div class="cz-kutu" style="--w:${Math.round(H * o.w / enUzun)}px;width:${Math.round(H * o.w / enUzun)}px;height:${Math.round(H * o.h / enUzun)}px"><span>${esc(o.ad)}</span></div><b>${esc(o.w)} × ${esc(o.h)}</b><em>${mp(o)} milyon piksel</em><small>${md(o.metin)}</small></div>`).join('')}</div>`;
+  },
   // Video zaman çizgisi: oynatma çizgisi gerçek sürede ilerler, parçalar adım adım gelir
   zaman: (s) => {
     const T = s.toplam;
