@@ -1,6 +1,6 @@
 # Tek Kişilik Stüdyo: Yapay Zekâ ile Tasarım, Animasyon, Video Üretimi ve Sosyal Medya İçerik Tasarımı
 
-_Aşağıdaki program; yaklaşık 11 saat 36 dakika sürecek, 88 dersten oluşan bir video eğitim olarak hazırlanmıştır. ChatGPT, Claude ve yapay zekâ görsel, video ve ses araçları birlikte kullanılır; yapay zekâ ajanları eğitimiyle ortak olan konular bu eğitimin amacına göre uyarlanarak eklenmiştir. Eğitim en basit seviyede anlatılır; ön bilgi, program kurulumu ya da montaj bilgisi gerektirmez._
+_Aşağıdaki program; yaklaşık 11 saat 41 dakika sürecek, 88 dersten oluşan bir video eğitim olarak hazırlanmıştır. ChatGPT, Claude ve yapay zekâ görsel, video ve ses araçları birlikte kullanılır; yapay zekâ ajanları eğitimiyle ortak olan konular bu eğitimin amacına göre uyarlanarak eklenmiştir. Eğitim en basit seviyede anlatılır; ön bilgi, program kurulumu ya da montaj bilgisi gerektirmez._
 
 ## Eğitimin Amacı
 
@@ -13,7 +13,7 @@ Eğitim boyunca yapay zekânın ne olduğu, kısa tarihi ve yazı, görsel, vide
 | Başlık | Bilgi |
 |---|---|
 | Format | Kayıtlı video eğitim |
-| Toplam süre | 11 saat 36 dakika (696 dakika) |
+| Toplam süre | 11 saat 41 dakika (701 dakika) |
 | Ders sayısı | 88 ders; her ders 5–10 dakika |
 | Bölüm sayısı | Giriş ve 13 modül |
 | Seviye | Başlangıç; ön bilgi gerekmez |
@@ -82,7 +82,7 @@ Eğitim boyunca yapay zekânın ne olduğu, kısa tarihi ve yazı, görsel, vide
 
 ## Yapay Zekâ Ajanları Eğitimiyle Ortak Konular
 
-Bu eğitimin 696 dakikasının 167 dakikası (yaklaşık %24) daha önce hazırlanan yapay zekâ ajanları eğitimiyle ortaktır; kalan 529 dakika (yaklaşık %76) yeni konudur. Ders akışı tablolarındaki "Ortak" sütunu her dersin durumunu gösterir: "Aynı" konusu ve anlatımı aynı olan, "Benzer" aynı özelliği farklı örnekle anlatan dersleri belirtir.
+Bu eğitimin 701 dakikasının 167 dakikası (yaklaşık %24) daha önce hazırlanan yapay zekâ ajanları eğitimiyle ortaktır; kalan 534 dakika (yaklaşık %76) yeni konudur. Ders akışı tablolarındaki "Ortak" sütunu her dersin durumunu gösterir: "Aynı" konusu ve anlatımı aynı olan, "Benzer" aynı özelliği farklı örnekle anlatan dersleri belirtir.
 
 ### Konusu ve anlatımı aynı olan dersler (33 dk)
 
@@ -116,7 +116,7 @@ Bu eğitimin 696 dakikasının 167 dakikası (yaklaşık %24) daha önce hazırl
 | 12.6 | Siteyi yayınlamak, güncellemek ve Google'da görünmek | Modül 8: Uygulamayı yayımlama ve yayın sonrası güncelleme | 6 dk |
 | 13.5 | Maliyet: aylık bütçe ve araç seçimi | Modül 10: Abonelik ve araç maliyetleri | 6 dk |
 
-### Tamamen yeni konular (529 dk)
+### Tamamen yeni konular (534 dk)
 
 - Etkileşim odaklı içerik: çok beğeni alan görsel kuralları (6.1), çok izlenen animasyon ve video formatları (7.1, 8.1, 8.2), sonuçları ölçme (11.7)
 - Üretken yapay zekânın tarihi ve difüzyon teknolojisi (1.1, 1.3); prompt mühendisliği (3.1–3.6)
@@ -141,13 +141,13 @@ Bu eğitimin 696 dakikasının 167 dakikası (yaklaşık %24) daha önce hazırl
 | Modül 5 — Yapay Zekâ ile Görsel Üretimi ve Düzenleme | 72 dk | 8 |
 | Modül 6 — Sosyal Medya Tasarımı | 55 dk | 7 |
 | Modül 7 — Animasyon: Görselleri Hareketlendirmek | 49 dk | 6 |
-| Modül 8 — Video Öncesi Planlama ve Yapay Zekâ ile Video Üretimi | 72 dk | 9 |
-| Modül 9 — Ses, Kurgu ve Kalite: Videoyu Bitirmek | 66 dk | 8 |
+| Modül 8 — Video Öncesi Planlama ve Yapay Zekâ ile Video Üretimi | 75 dk | 9 |
+| Modül 9 — Ses, Kurgu ve Kalite: Videoyu Bitirmek | 68 dk | 8 |
 | Modül 10 — E-Ticaret İçin İçerik | 57 dk | 7 |
 | Modül 11 — Otomasyon: Yapay Zekâ Senin Yerine Çalışsın | 55 dk | 7 |
 | Modül 12 — Web Sitesi Kurmak ve Yayınlamak | 42 dk | 6 |
 | Modül 13 — Güvenlik, KVKK, Telif ve Etik | 35 dk | 5 |
-| **Toplam** | **696 dk** | **88** |
+| **Toplam** | **701 dk** | **88** |
 
 ## Giriş (10 dk)
 
@@ -279,7 +279,7 @@ Durağan tasarımlar, logolar, ürün fotoğrafları ve maskot karakteri seçile
 
 **Modül çıktısı:** Katılımcı, seçtiği stilde tasarımlarını, logosunu, ürün fotoğraflarını ve maskotunu yapay zekâ ile hareketlendirebilecektir.
 
-## Modül 8 — Video Öncesi Planlama ve Yapay Zekâ ile Video Üretimi (72 dk)
+## Modül 8 — Video Öncesi Planlama ve Yapay Zekâ ile Video Üretimi (75 dk)
 
 Hikâye fikri senaryoya ve storyboard'a dönüştürülür; sahneler Veo 3.1, Kling O1, Hailuo ve Seedance gibi video modelleriyle, karakter ve ortam tutarlılığı korunarak üretilir.
 
@@ -288,10 +288,10 @@ Hikâye fikri senaryoya ve storyboard'a dönüştürülür; sahneler Veo 3.1, Kl
 | 8.1 | Çok izlenen kısa video nasıl olur? | Instagram'ın sıralamada en çok baktığı sinyaller: izlenme süresi, beğeni ve arkadaşına gönderme. Platforma göre ideal süre; ilk saniyede kanca; tempo; sesi kapalı izleyenler için ekrana yazı; başa saran döngü sonu. | — | 7 dk |
 | 8.2 | Çok beğeni alan yapay zekâ video formatları | Konuşan ürün, yapay zekâ ASMR, minyatür dünyada ürün, ürünün malzemelerine ayrılması, önce/sonra dönüşüm ve her hafta aynı maskotla dizi; her format için hazır istek. | — | 8 dk |
 | 8.3 | Hikâye fikrinden senaryoya | Tek cümlelik fikri ChatGPT veya Claude ile kanca, gelişme ve kapanıştan oluşan kısa bir hikâyeye ve sahne sahne senaryoya dönüştürme; seslendirme ve diyalog metni. | — | 8 dk |
-| 8.4 | Storyboard: plan, açı, süre, geçiş, aksiyon ve diyalog notları | Her sahne için plan (geniş, orta, yakın), kamera açısı, süre, geçiş, aksiyon ve diyalog notlarından oluşan storyboard tablosu; storyboard karelerini Nano Banana veya ChatGPT ile görsel olarak hazırlama. | — | 9 dk |
+| 8.4 | Storyboard: plan, açı, süre, geçiş, aksiyon ve diyalog notları | Her sahne için plan (geniş, orta, yakın), kamera açısı, süre, geçiş, aksiyon ve diyalog notlarından oluşan storyboard tablosu; storyboard karelerini Nano Banana veya ChatGPT ile görsel olarak hazırlama; CapCut'ta kredi harcamadan sesli taslak (animatik). | — | 11 dk |
 | 8.5 | Video modelleri haritası: Veo 3.1, Kling O1, Hailuo, Seedance ve OpenArt | Hangi model ne için seçilir: sesli klip, referanslı üretim, hareket ve fizik, çok sahneli anlatım; kredi ve filigran koşulları; Sora 2'nin kapatılması ve araçların hızlı değişmesi. | — | 7 dk |
-| 8.6 | Google Flow ile Veo 3.1: yazıdan ve kareden sesli klip | Storyboard'daki sahneyi yazıdan ve başlangıç karesinden sesli videoya çevirme; kredi kullanımı; iyi sonuç için dikkat edilecekler. | — | 9 dk |
-| 8.7 | Kling O1 ile referanslı üretim: karakter, ortam ve sahne sürekliliği | Maskotu, ürünü ve mekânı referans (element) olarak kaydetme; aynı karakterle ardışık sahneler üretme; sahneler arası sürekliliği koruma. | — | 10 dk |
+| 8.6 | Google Flow ile Veo 3.1: yazıdan ve kareden sesli klip | Storyboard'daki sahneyi yazıdan ve başlangıç karesinden sesli videoya çevirme; video isteminin altı parçası (ilk kare, ana hareket, tepki, kamera, ses, korunacak olan); kredi kullanımı; iyi sonuç için dikkat edilecekler. | — | 10 dk |
+| 8.7 | Kling O1 ile referanslı üretim: karakter, ortam ve sahne sürekliliği | Maskotu, ürünü ve mekânı referans (element) olarak kaydetme; aynı karakterle ardışık sahneler üretme; sahneler arası sürekliliği koruma; dört sahneyi yan yana koyarak tutarlılık testi. | — | 10 dk |
 | 8.8 | OpenArt'ta Hailuo ve Seedance: aynı sahne, farklı modeller | Aynı sahne isteğini farklı modellerde üretip karşılaştırma; hareket, ışık ve ürün doğruluğuna göre seçim; Seedance'ın CapCut içindeki kullanımı. | — | 8 dk |
 | 8.9 | Beğenilmeyen klibi düzeltmek | Sorunun kaynağını bulma (hareket, kamera, ürün, ışık); isteği tek değişiklikle yeniden yazıp ürettirme; kredi tasarrufu. | — | 6 dk |
 
@@ -299,7 +299,7 @@ Hikâye fikri senaryoya ve storyboard'a dönüştürülür; sahneler Veo 3.1, Kl
 
 **Modül çıktısı:** Katılımcı, bir fikri senaryo ve storyboard'a dönüştürüp doğru video modelini seçerek tutarlı sahnelerden oluşan klipler üretebilecektir.
 
-## Modül 9 — Ses, Kurgu ve Kalite: Videoyu Bitirmek (66 dk)
+## Modül 9 — Ses, Kurgu ve Kalite: Videoyu Bitirmek (68 dk)
 
 Kliplere seslendirme, müzik ve konuşan karakter eklenir; video CapCut Pro'da kurgulanır ve Topaz ile kalitesi yükseltilir.
 
@@ -312,7 +312,7 @@ Kliplere seslendirme, müzik ve konuşan karakter eklenir; video CapCut Pro'da k
 | 9.5 | CapCut Pro ile temel kurgu: klipleri birleştirmek, tempo ve geçiş | Klipleri sıraya koyma, kesme ve kısaltma; tempo; geçiş ekleme; seslendirme ve müziği yerleştirme. | — | 10 dk |
 | 9.6 | CapCut Pro ile efekt, altyazı ve dışa aktarma | Otomatik altyazı, müziğin ritmine göre kesme, hazır efektler; dikey, kare ve yatay formatta dışa aktarma; kapak görseli. | — | 8 dk |
 | 9.7 | Topaz ile video kalitesini yükseltmek: 1080p, 2K, 4K | Yapay zekâ videosunu Topaz Astra ile netleştirme ve çözünürlüğünü yükseltme; hangi durumda gerektiği; kredi kullanımı. | — | 7 dk |
-| 9.8 | Uygulama: etkileşim almaya uygun 15–20 saniyelik ürün videosu | Senaryodan bitmiş videoya kadar tüm adımlar: kanca, sahneler, seslendirme, müzik, altyazı, döngü sonu ve kalite yükseltme. | — | 8 dk |
+| 9.8 | Uygulama: etkileşim almaya uygun 15–20 saniyelik ürün videosu | Senaryodan bitmiş videoya kadar tüm adımlar: kanca, sahneler, seslendirme, müzik, altyazı, döngü sonu ve kalite yükseltme; sessiz ve sesli izleme testi, bilmeyen izleyiciyle test. | — | 10 dk |
 
 **Uygulama:** Seslendirmeli, müzikli ve altyazılı 15–20 saniyelik dikey ürün videosunu bitirmek.
 

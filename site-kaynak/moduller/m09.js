@@ -47,7 +47,7 @@ module.exports = {
     `9.5 ve 9.6 aynı CapCut projesi üzerinde çekilir. 9.5'in sonunda projenin bir kopyasını al (**Kopyala**); 9.6 bir kesinti olursa o kopyadan başlar.`,
   ],
   slaytlar: [
-    { id: 'kapak', tur: 'kapak', ust: 'Modül 9', baslik: 'Ses, Kurgu ve Kalite: Videoyu Bitirmek', alt: 'Seslendirme, müzik, konuşan karakter, kurgu ve 4K', bilgi: '8 ders · 66 dakika' },
+    { id: 'kapak', tur: 'kapak', ust: 'Modül 9', baslik: 'Ses, Kurgu ve Kalite: Videoyu Bitirmek', alt: 'Seslendirme, müzik, konuşan karakter, kurgu ve 4K', bilgi: '8 ders · 68 dakika' },
     // 9.1
     { id: 'b91', tur: 'bolum', no: '9.1', baslik: 'ElevenLabs ile Türkçe seslendirme', sure: 8, araclar: 'ElevenLabs' },
     { id: 'ses-katman', tur: 'kartlar', ust: 'Videonun yarısı ses', baslik: 'Üç ses katmanı', sutun: 3, kartlar: [
@@ -216,7 +216,7 @@ module.exports = {
       { ikon: 'shield-check', metin: 'Ürün videosunda **aslına sadık** modu seç.' },
     ] },
     // 9.8
-    { id: 'b98', tur: 'bolum', no: '9.8', baslik: 'Uygulama: etkileşim almaya uygun 15–20 saniyelik ürün videosu', sure: 8, araclar: 'Bütün modül' },
+    { id: 'b98', tur: 'bolum', no: '9.8', baslik: 'Uygulama: etkileşim almaya uygun 15–20 saniyelik ürün videosu', sure: 10, araclar: 'Bütün modül' },
     { id: 'uretim-hatti', tur: 'akis', ust: 'Üretim sırası', baslik: 'Fikirden yayına', adimlar: [
       { ikon: 'file-text', baslik: 'Planla', metin: 'Senaryo ve storyboard' },
       { ikon: 'clapperboard', baslik: 'Üret', metin: 'Klipler, ses, müzik' },
@@ -230,6 +230,16 @@ module.exports = {
       { ikon: 'shield-check', metin: '**Ürün** baştan sona aynı mı?' },
       { ikon: 'stamp', metin: '**Filigran** ve ticari kullanım hakkı tamam mı?' },
       { ikon: 'repeat', metin: '**Son kare** ilk kareye bağlanıyor mu?' },
+    ] },
+    { id: 'iki-izleme', tur: 'karsilastir', ust: 'Kendin test et', baslik: 'İki kez izle, iki şey bul', orta: '+', ortaIkon: 'plus', sagVurgu: false,
+      sol: { ikon: 'volume-x', baslik: 'Sesi kapat, izle', maddeler: ['Görüntü tek başına anlatıyor mu?', 'Altyazı okunuyor mu?', 'Ürün net görünüyor mu?'] },
+      sag: { ikon: 'ear', baslik: 'Gözünü kapat, dinle', maddeler: ['Seslendirme net mi?', 'Müzik konuşmayı örtüyor mu?', 'Ses birden kesiliyor mu?'] } },
+    { id: 'izleyici-testi', tur: 'madde', ust: 'İzleyici testi', baslik: '"Beğendin mi?" diye sorma', maddeler: [
+      { ikon: 'users', metin: 'Videoyu **bilmeyen 2-3 kişiye** bir kez izlet.' },
+      { ikon: 'package', metin: '**"Bu video ne satıyor?"** Cevap ürün değilse, ürün az görünüyor.' },
+      { ikon: 'tag', metin: '**"Markanın adı neydi?"** Hatırlanmıyorsa, logo sonda daha uzun kalsın.' },
+      { ikon: 'hand', metin: '**"İlk saniyede ne gördün?"** Kanca fark edilmediyse, ilk saniyeyi güçlendir.' },
+      { ikon: 'pencil', metin: 'Cevaplardan **bir somut düzeltme** seç, sonra yayınla.' },
     ] },
     { id: 'uygulama', tur: 'kartlar', ust: 'Uygulama', baslik: 'Kendi ürün videonu bitir', sutun: 3, kartlar: [
       { ikon: 'mic', baslik: 'Ses', metin: 'Seslendirme ve müzik ekle' },
@@ -696,7 +706,7 @@ module.exports = {
       ],
     },
     {
-      no: '9.8', baslik: 'Uygulama: etkileşim almaya uygun 15–20 saniyelik ürün videosu', sure: 8, araclar: 'Bütün modül',
+      no: '9.8', baslik: 'Uygulama: etkileşim almaya uygun 15–20 saniyelik ürün videosu', sure: 10, araclar: 'Bütün modül',
       akis: [
         ['goster', 'b98'],
         ['soyle', `Modül 8 ve 9 boyunca bir videoyu fikirden bitmiş hâline kadar götürdük. Şimdi bitmiş videomuzu birlikte izleyelim.`],
@@ -727,6 +737,25 @@ module.exports = {
           `Altı: Son kare ilk kareye bağlanıyor mu?`,
           `Bir de yapay zekâ ile üretilmiş içerik etiketi var; Instagram'da paylaşırken bunu nasıl işaretleyeceğimizi Modül 13'te göreceğiz.`,
         ]],
+        ['goster', 'iki-izleme'],
+        ['soyle', [
+          `Listeyi bitirdikten sonra videonu iki kez daha izle; ama farklı bir şekilde.`,
+          `[>] Önce sesi kapat ve izle. Instagram'da videoların çoğu sessiz izleniyor. Görüntü ve altyazı tek başına hikâyeyi anlatıyor mu? Ürün net görünüyor mu?`,
+          `[>] Sonra gözlerini kapat ve sadece dinle. Seslendirme net mi? Müzik konuşmayı örtüyor mu? Bir yerde ses birden kesiliyor mu?`,
+          `İlk izleme görüntüdeki eksikleri, ikincisi sesteki sorunları ortaya çıkarır.`,
+        ]],
+        ['goster', 'izleyici-testi'],
+        ['soyle', [
+          `[>] Son test en değerlisi: Videoyu hikâyeyi bilmeyen iki üç kişiye bir kez izlet. Ama "Beğendin mi?" diye sorma; herkes nezaketen "evet" der. Bunun yerine üç soru sor.`,
+          `[>] Bir: "Bu video ne satıyor?" Cevap sabun değilse, ürünümüz yeterince görünmüyor demektir.`,
+          `[>] İki: "Markanın adı neydi?" Hatırlanmıyorsa, logo ve marka adı sonda biraz daha uzun kalmalı.`,
+          `[>] Üç: "İlk saniyede ne gördün?" Kancayı fark etmediyse, ilk saniyeyi güçlendir.`,
+          `[>] Ve cevaplardan sadece bir somut düzeltme seç. Her şeyi değiştirmeye çalışma; tek bir düzeltme yap ve yayınla.`,
+        ]],
+        ['dal', [
+          { kosul: 'İzleyici her şeyi anladıysa:', soyle: `Arkadaşıma sordum: "Lavanta sabunu satıyor, markanın adı Köpük Atölyesi, ilk saniyede kapıdan bakan bir köpük gördüm." Üç cevap da doğru. Videomuz yayına hazır.` },
+          { kosul: 'Marka adı hatırlanmadıysa:', soyle: `Arkadaşım ürünü hatırladı ama markanın adını hatırlamadı. Tek düzeltmem şu: Son sahnede logoyu bir saniye daha uzun tutuyorum.` },
+        ]],
         ['goster', 'uygulama'],
         ['soyle', [
           `Şimdi sıra sende. Modül 8'de kendi ürünün için ürettiğin dört klibi bitmiş bir videoya dönüştür.`,
@@ -739,7 +768,7 @@ module.exports = {
           `CapCut Pro'da videoyu kurguladık, ses seviyelerini ayarladık, altyazı ekleyip dışa aktardık. Topaz ile de sadece gereken klibi, kurgudan önce yükselttik.`,
           `Bir sonraki modülde öğrendiğimiz her şeyi doğrudan satışa çevireceğiz: e-ticaret için ürün açıklamaları, pazaryeri görselleri ve kampanya içerikleri.`,
         ]],
-        ['sonuc', `Seslendirmeli, müzikli, altyazılı, döngü sonlu ve gereken klibi yükseltilmiş 16 saniyelik ürün videosu; yayın öncesi kontrol listesi.`],
+        ['sonuc', `Seslendirmeli, müzikli, altyazılı, döngü sonlu ve gereken klibi yükseltilmiş 16 saniyelik ürün videosu; yayın öncesi kontrol listesi, iki izleme testi ve izleyici testinden çıkan bir düzeltme.`],
       ],
     },
   ],
